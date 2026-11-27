@@ -1,0 +1,538 @@
+# Verzeichnis der Kunstwerke und Künstler
+
+## Vorbemerkung
+
+Aufgeführt sind sämtliche erwähnten Kunstwerke und Künstler, mit Ausnahme einiger S. 38 Anmerkung 61 lediglich aufgezählter Glasmalereien. Einfache Zahlen verweisen auf die Seiten meiner Abhandlung, Zahlen mit einem davorgesetzten großen A auf die Nummern der Anmerkungen. Kursiv gedruckte Zahlen (also die im Druckbild kleiner erscheinenden Zahlen) sollen die betreffenden Stellen hervorheben. Demnach bedeuten z. B.:
+
+a) 14; 160-178 = Text Seite 14 und besonders Text Seite 160-178.
+
+b) 151 A. 308 = Anmerkung 308 auf Seite 151.
+
+c) 143 u. A. 297 = Seite 143 (Text) und Anmerkung 297 ebenda.
+
+## I. Anonyme Kunstwerke
+
+**Architektur**
+
+- Assisi, S. Francesco: 32-35; 43; 90; 237/38; 259; 260
+- Konstantinopel, Hagia Sophia: 44 A. 69; 45
+- Padua, Arenakapelle: 43
+- Rom, Pantheon: 45
+- Rom, S. Giovanni in Laterano: 46 A. 75
+- Salzburg, Dom (1127): 78
+- Trier, Thronsaal Konstantins („Basilika"): 46 A. 75
+- Venedig, S. Marco: 44 u. A. 69
+
+**Fensterverschlüsse**
+
+- Assisi, S. Francesco (Verglasung): 32-35 u. A. 56-58; 43
+- Farfa (Verglasung): 33 A. 56
+- Lyon, Basilika (gegen 450; gelbe Fenster): 48 A. 76 a
+- Lyon, Makkabäerkirche (Glasfenster): 48 A. 76 a
+- Messina, Dom (moderne Transennen): 44 A. 69
+- Montecassino, Kloster (Verglasung): 33 A. 56
+- Münster, Dom? (Glasfenster): 78
+- Palermo, S. Giovanni degli Eremitani (Transennen-Kopien): 44 A. 69
+- Ravenna: 45 A. 73 (Fenstergitter); 48 (Nachahmung von weißem Alabaster)
+  - S. Apollinare in Classe (Alte Fenstergitter): 46 A. 73; 47, Fig. 1
+  - S. Giovanni Evangelista (Glasfenster): 53 u. A. 81
+  - S. Vitale (Rundscheiben): 33 A. 56; 48; 52-55 u. Fig. 2 (Rekonstruktion). Nachahmung gelben Alabasters: 48
+  - Sog. Mausoleum der Galla Placidia (gelber Alabaster): 48
+- Rom, Alt-St. Peter (Transennen): 46 A. 74
+  - Basilika S. Giovanni in Laterano: 46 A. 75
+  - Sta. Maria in Trastevere (Glasfenster): 33 A. 56
+  - S. Paolo fuori le mura: 48, 52 (Alabaster); 48 (buntes Glas)
+  - Sta. Sabina (Marienglas): 48
+- Salzburg, Dom (Fenster, 1127): 78
+- Tahfa (Syrien, Hauran), Basilika (Fensterläden): 34 A. 56
+- Torcello, Dom (Fensterläden): 33 A. 56
+- Venedig, S. Marco (ehemals Transennen): 44 A. 69
+- Vézelay, Ste. Madeleine (Fenster ohne Verschluß?): 34 A. 56
+
+**Plastik**
+
+- Reims, Kathedrale, Heimsuchungsgruppe: 42
+- Rom, Lateran-Museum, frühchristlicher Sarkophag (4. Jh.): 45 A. 73
+
+**Wandmalerei**
+
+- Assisi, S. Francesco: 32-35; 130 A. 277; 259
+- Köln, Dom, Chorschranken: 23 A. 31
+- Neapel, Museo Nazionale, Europa auf dem Stier (Pompejanisch): 112 A. 241
+- Reichenau-Oberzell: 37 A. 59
+- Rom, Haus der Livia: 116 A. 251
+- S. Biagio bei Brindisi (1197): 116 A. 251
+- St. Savin: 31; 37 A. 59
+- Schwarzrheindorf: 31; 37 A. 59; 74-79 u. Fig. 4 (Transfiguration)
+
+**Tafelmalerei**
+
+- Frankfurt a. M., Paradiesgärtlein (mittelrheinisch, um 1420): 86; 254
+- Hamburg, Kunsthalle, Kreuzigungstriptychon (Kölner Schule, um 1350): 92 A. 205
+- Hohenfurth, Stiftskirche, Altartafeln (um 1340): 92 A. 204; 93 A. 209
+- Hohenfurth, Stiftskirche, Madonna (1. V. 15. Jh.): 99 A. 219
+- München, Bayr. Nat.Mus., Bamberger Altar (1429): 99 A. 218
+- München, Bayr. Nat.Mus. (Nr. 11/412), Christus vor Pilatus. Passionsaltar aus Klosterneuburg (um 1330): 93 A. 208
+- Paris, Louvre, „Parament von Narbonne" (französisch, um 1375): 116 A. 251
+- Wien, Privatbesitz, Diptychon: Madonna mit Schmerzensmann (böhmisch, kurz vor 1360): 93 A. 208
+
+**Buchmalerei (nach Zeiten)**
+
+- Codex Rossanensis (um 500), Rossano: 25 A. 36
+- Homilien Gregors von Nazianz (zw. 880 u. 886), Paris, Bibl. nat. Ms. grec. 510: 20 A. 20
+- Pariser Psalter (10. Jh.), Paris, Bibl. nat. Ms. grec. 129: 22 A. 26
+- Menologium Basiliogs' II. (um 1000), Vatikan, cod. graec. 1613: 20 A. 20
+- Stuttgarter Passionale (1. H. 12. Jhrh.), Stuttgart, Landesbibl. bibl. fol. 56-58: 30 A. 50
+- Antiphonar von St. Peter in Salzburg (Salzburg, M. 12. Jh.), Salzburg, Stiftsbibl. St. Peter, Cod. a. XII. 7 (seit 1937 Wien, Nat. Bibl.): 30 A. 50
+- Cutbercht-Evangeliar (wohl Salzburg, um 770), Wien, Nat.Bibl. Cod. 1224: 26 A. 38
+- Codex Egberti (um 980), Trier, Stadt-Bibl. (Cod. 24): 21 u. A. 25
+- Evangeliar Kaiser Ottos (E. 10. Jh.), Aachen, Münsterchatz: 22 u. A. 27
+- Hohes Lied und Traktat „De muliere forti" (E. 10. Jh.), Bamberg, Staatl. Bibl. Cod. bibl. 22: 26 u. A. 39; 74 A. 157
+- Sakramentar aus St. Gereon in Köln (E. 10. Jh.), Paris, Bibl. nat. Cod. lat. 817: 22 A. 26
+- Evangeliar Ottos III. (E. 10. Jh.), München, Clm. 4453: 22 A. 26; 26 A. 38; 76
+- Perikopenbuch Heinrichs II. (um 1007/1014), München, Clm. 4452 (vgl. Titelbild): 12; 14; 26 u. A. 38; 28 A. 45
+- Sakramentar Heinrichs II. (Regensburg, zw. 1002 u. 1014), München, Clm. 4456 (vgl. Abb. 2, nach S. 16): 22
+- Bamberger Apokalypse (um 1020), Bamberg, Staatl. Bibl. bibl. 140: 28 A. 45
+- Evangeliar aus dem Bamberger Domschatz (A. 11. Jh.), München, Clm. 4454: 21 u. A. 25
+- Apokalypse von St. Sever (spanisch, 11. Jh.), Paris, Bibl. nat. Ms. lat. 8878: 206 u. A. 377
+- Collectner aus Weingarten (um 1110/20), Fulda, Landesbibl. Aa 35: 31 A. 51
+- Evangelium aus Passau (Salzburg, 3. V. 12. Jh.), München, Clm. 16003: 30 A. 51
+- Liber scivias der hl. Hildegard von Bingen (zw. 1160 u. 1180), Wiesbaden, Stadtbibl. cod. 1: 71-73 u. Fig. 3
+- Sog. Gebetbuch der hl. Hildegard (mittelrhein., um 1190), München, Clm. 935: 30 A. 50
+- St. Ambrosius, Opera Varia (lombardisch, 12. Jh.), Mailand, S. Ambrogio: 30 A. 49
+- Exultet, Pergamentrolle aus Benevent (süditalienisch, 12. Jh.), Rom, Bibl. Casavanense Ms. 724/3: 30 A. 49
+- Landgrafenpsalter (thüring.-sächsisch, 1211/13), Stuttgart, Landesbibl. H. B. II. fol. 24: 29 A. 47
+- Liber Matutinalis des Conrad von Scheyern (zw. 1206 u. 1225), München, Clm. 17401: 30 A. 51
+- Psalter (englisch, vor 1222 in Gloucester), München, Clm. 835: 42 A. 68
+- Historia scholastica des Petrus Comestor (Scheyern, um 1241), München, Clm. 17405: 30 A. 49
+- Psalter Ludwigs des Heiligen und Blancas von Castilien (nordostfranzös., um 1230), Paris, Bibl. Ars. Ms. 1186: 38 A. 60
+- Bible moralisée (französ., M. 13. Jh.), Wien, Nat. Bibl. Cod. 1179: 37 A. 60
+- Legenda aurea des Jakobus de Voragine (französ., E. 14. Jh.), Paris, Bibl. Mazarine, Ms. 1729: 94 u. A. 210
+- Bible historiale des Guiart Desmoulins (französ., 1368), Berlin, Staatsbibl. Phill. 1906: 94 u. A. 211
+- Jagdbuch des Gaston Phoebus (um 1400), Paris, Bibl. nat. fr. 619: 122 A. 264
+- Gebetbuch der Brüder Limburg (um 1409/16), Chantilly: 122 A. 264
+- Le Livre du coeur d'amour épris des Königs René (um 1460/70), Wien, Nat. Bibl. Cod. 2597: 89 u. A. 218; 123 A. 267
+
+**Glasmalerei** (vgl. zusätzlich S. 38 Anm. 61)
+
+- Altenberg, Dom (13. u. 14. Jh.): 41 A. 65
+- Amiens, Kathedrale: 38 A. 61
+- Assisi, S. Francesco: 32-35 u. A. 56, 48
+- Assisi, Sta. Maria degli Angeli (1898 u. 1911): 39 A. 62
+- Basel, Münster (1857): 39 A. 62
+- Bourges, Kathedrale: 38 u. A. 61; 42 A. 67; 101 A. 222
+  - Medaillonfenster: 39. – Chorumgang: 39 A. 62; 40 A. 64, 41 A. 65. – Langhaus: 41 A. 65
+- Chartres, Kathedrale: 38 u. A. 61; 42 A. 67; 48; 101 A. 222. – Medaillonfenster (vgl. Abb. 3, nach S. 40): 39. – Südl. Seitenschiff: 40 A. 64. – Nordrose: 42; 116. – West: 42 A. 67; 80 A. 168 a. – Südl. Querschiff: 101 A. 223
+- Le Mans, Kathedrale: 37 A. 59; 38 A. 61; 42 A. 67. – Langhaus-Obergaden: 41 A. 65
+- Marburg, Elisabethkirche: 40 A. 64
+- Perugia, Dom (1873 u. 1920): 39 A. 62
+- Poitiers, Kathedrale: 38 A. 61; 41 A. 65; 42 A. 67
+- Reims, Kathedrale, Hochchor: 41 A. 65
+- Sens, Kathedrale: 38 A. 61. – Samariterfenster: 40 A. 64
+- St. Denis, Kathedrale: 42 A. 67
+- Straßburg, Münster: 101 A. 222
+- Tours, Kathedrale, Chorkapellen: 40 A. 64. – Hochchor: 41 A. 65
+- Vendôme, Ste. Trinité, Chor (14. Jh.): 101 A. 222
+
+**Mosaisken**
+
+- Cefalù, Dom (um 1150): 43; 74
+- Mailand, S. Aquilino (um 400?): 49
+- Monreale, Dom (um 1180/90): 43; 74; 80 A. 168 a; 123 A. 267
+- Neapel, Baptisterium (um 400?): 49
+- Palermo: 123 A. 266
+  - Cappella Palatina (um 1150): 43; 44 u. A. 69; 74; 79/80 A. 168 a (Transfiguration)
+  - La Martorana (um 1150; vgl. Abb. 5, S. 75): 43; 44 u. A. 69; 74
+- Ravenna, S. Apollinare in Classe (M. 6. Jh.): 50
+  - S. Apollinare Nuovo (A. 6. Jh.): 45/46 A. 73; 49; 50
+  - Baptisterium der Arianer (A. 6. Jh.): 50
+  - Baptisterium der Orthodoxen (um 400?): 49 u. A. 78, 50
+  - Sog. Mausoleum der Galla Placidia (um 450): 50
+  - S. Vitale (M. 6. Jh.; vgl. Abb. 4, S. 51): 50
+- Rom, S. Clemente, Apsismosaik (12. Jh.): 43
+  - SS. Cosma e Damiano (6. Jh.): 25 A. 36
+  - Sta. Costanza (4. Jh.): 49
+  - Sta. Maria Maggiore, Langhaus (4. Jh.?): 25 A. 35; 28 A. 45; 49 u. A. 78. – Apsis (Torriti, um 1295): 44; 96 A. 216
+  - Sta. Maria in Trastevere (12. Jh.), Apsismosaik: 43
+  - S. Paolo fuori le mura, Fassenmosaik (19. Jh.): 45 A. 69
+  - Alt St. Peter, Fassadenmosaik: 45 A. 69
+  - Sta. Pudenziana (um 400): 49
+- Torcello, Dom (12. Jh.): 43; 74. Jüngstes Gericht: 128
+- Venedig, S. Marco (12. u. 13. Jh.): 43; 44 A. 69; 74
+
+**Bildteppiche**
+
+- Apokalypse von Angers, Angers (E. 14. Jh.): 101
+- Marienteppiche Madrid (um 1500; vgl. Abb. 7, S. 102): 104 A. 229
+- Orientteppiche: 103/04 A. 228
+
+## II. Die Künstler und ihre Werke
+
+- Alberti: s. Literaturverzeichnis
+- Altdorfer: 108; 131
+  - Alexanderschlacht, München: 120; 123; 124 A. 270; 131; 149
+  - Passionsaltar, St. Florian: 132 A. 278. Auferstehung Christi: 131
+- Angelico, Fra: 96, 100
+  - Fresken Orvieto, Dom: 74 A. 157
+  - Krönung Mariä, Paris: 98
+- Antonello da Messina: 119
+  - Verkündigungsmaria, Palermo: 119; 132; 176/77 u. A. 341
+- Barocci: 15 A. 10; 134 A. 281
+  - Kupferstiche: 193
+- Bartolommeo, Fra: 15 A. 10
+- Baumeister: 214 A. 391
+- Beccafumi: 133
+- Beckmann: 211 A. 389; 245
+- Bellini, Giovanni: 99; 119
+  - Madonna mit Hl. Elisabeth und Johannes, Frankfurt: 133 A. 279
+  - ? Verkündigung, Venedig: 133 A. 279
+- Berlinghieri
+  - Stigmatisation des hl. Franz, Florenz: 130 A. 277
+- Bernini
+  - Cathedra Petri, Rom: 173
+- Blechen: 191
+- Bonnard: 211 A. 389
+- Bosch: 120
+- Botticelli: 50 A. 10; 118 A. 257; 121
+- Bouts (s. a. Meister der Münchner Gefangennahme): 87; 120
+- Bouts, Dieric d. J. (?)
+  - „Perle von Brabant", München: 121 A. 263. Christopherus-Flügel: 123 u. A. 268
+- Bracque: 200
+- Breughel: 120; 132
+- Bronzino: 15 A. 10
+- Brunelleschi: 48; 88
+- Campin: 85 u. A. 184; 86; 116 A. 251
+- Capelle: 151
+- Caravaggio: 111; 112; 135-143, 144-149 passim; 154; 156; 157 A. 316, 170; 176; 177; 180; 185
+  - Wandbilder Cerasi-Kapelle, Rom: 140 A. 294
+    - Kreuzigung Petri: 138
+    - Bekehrung Pauli: 136 A. 288; 137 u. A. 290; 142; 143
+  - Wandbilder Contarelli-Kapelle, Rom: 90; 138
+    - Berufung des Matthäus (Abb. 11, S. 139): 135 A. 285; 138 u. A. 292-293, 142
+  - Madonna di Loreto, Rom, S. Agostino: 136 A. 288; 142
+  - Rosenkranzmadonna, Wien: 135 A. 285; 138
+  - Madonna dei Palafrenieri, Rom, Gall. Borghese: 142
+  - Auferweckung des Lazarus, Messina: 140; 142 u. A. 298
+  - Geißelung Christi, Neapel: 142
+  - Grablegung Christi, Vatikan: 138; 142
+  - Ungläubiger Thomas, Potsdam: 137; 142
+  - Tod Mariä, Paris: 142
+  - Evangelist Matthäus, Berlin: 137 u. A. 290
+  - Enthauptung Johannes d. T., Malta: 142
+  - Begräbnis der hl. Lucia, Syrakus: 140 u. A. 294; 142; 156
+- Carus: 190 u. A. 357-358
+  - Mondnacht am Meer, Basel: 190 A. 357
+  - Goethedenkmal, Hamburg: 190 A. 357
+- Cavallini: 85
+- Cézanne: 197 A. 367 a; 199; 209
+- Chagall: 211 A. 389
+- Champaigne
+  - Flucht nach Ägypten, Senlis: 208 u. A. 382
+- Chardin: 161; 214 A. 391
+- Chereau, F. J. d. J. (Stecher): 193 A. 362
+- Christus, Petrus: 120
+- Cimabue: 85
+  - Madonna aus Sta. Trinità, Florenz: 92 A. 204
+- Claude Lorrain: 108; 109; 111; 124; 149 f.; 153; 173; 191; 215; 259
+- Constable: 162; 191; 254
+- Correggio: 15 A. 10; 132
+  - Judith, Straßburg: 120; 124
+  - Heilige Nacht, Dresden: 126; 154; 155; 180
+- Courbet: 254
+- Crabeth, Wouter Pietersz, II
+  - Ungläubiger Thomas, Amsterdam: 144 A. 302
+- Cuyp, Aelbert: 151
+- Daddi
+  - Fresken Florenz, Sta. Croce: 90
+- David, Gerard: 120
+- David, Jacques Louis: 162; 190
+  - Bildnis der Madame Sériziat, Paris: 195
+- Delacroix: 190; 254
+- Domenico Veneziano: 121
+  - Lucia-Altar, Florenz: 122 A. 264
+- Dorigny, Nic. (Stecher): 193 A. 362
+- Duccio: 85
+  - Madonna Rucellai, Florenz: 92 A. 204
+- Dürer: 108
+  - Geburt Christi (Paumgärtner-Altar), München: 131
+  - Graphik: 105/06 u. A. 234-233
+  - Apokalypse: 105 u. A. 232-233. Erzengel Michael (B. 72): 105 A. 233
+  - Große Holzschnittpassion: 105. Ölberg (B. 6): 105 A. 231. Christus in der Vorhölle (B. 14): 105
+  - Marienleben: 105. Heimsuchung (B. 84): 105 A. 233
+  - Gefangennahme Christi (B. 5): 124
+  - Dreifaltigkeit (B. 122): 105
+  - Hieronymus im Gehäus (B. 60): 106
+  - Madonna mit Engeln (B. 101): 105
+- Elsheimer: 149; 173; 185
+  - Flucht nach Ägypten, München: 149; 181
+- van Eyck, Brüder und Jan: 86; 87; 99; 100 A. 221; 116 A. 251; 117; 119 u. A. 259; 120; 121; 122 A. 264
+  - Genter Altar: 96; 100 A. 221
+  - Vermählung Arnolfini, London: 119
+- van Eyck, Hubert: 119; 120
+- Fleischmann, Andreas (Stecher): 193 A. 362
+- Fouquet: 99 u. A. 219
+- Fragonard: 161; 214 A. 391
+- Friedrich, C. D.: 151 A. 307; 162; 173; 190; 191; 216
+  - Der Abendstern, Frankfurt (Abb. 17, S. 213): 212-214
+- Gaddi, Taddeo
+  - Verkündung an die Hirten, Fresko, Florenz, Sta. Croce (Abb. 9, S. 129): 128; 178
+  - Hl. Franz im feurigen Wagen, Florenz, Akad.: 130 A. 277
+- Gainsborough: 161
+- Geertgen: 120
+  - Geburt Christi, London (Abb. 8, S. 125): 120; 124/26 u. A. 274; 130; 132; 155; 180
+- Gentile da Fabriano: 100; 207 A. 380
+  - Predellenbilder, Florenz: 126 A. 274
+- Ghirlandajo: 15 A. 10
+  - Fresken Florenz, Sta. Maria Novella: 36 A. 58
+- Giotto: 85; 89
+  - Fresken Padua, Arena-Kapelle: 37 A. 58; 43; 94 A. 213; 95 A. 214; 115 A. 251; 123 A. 266
+  - Fresken Florenz, Sta. Croce: 88; 90; 130 A. 277
+  - ? Fresken, Florenz, Sta. Croce, Bardi-Kapelle: 86 A. 186
+  - Madonna Ognissanti, Florenz: 92 A. 204
+- Giotto-Schüler: 140
+- Giorgione: 15 A. 10
+- Giusto da Menabuoi (Justus von Padua)
+  - Fresken Padua, Baptisterium: 73 A. 154
+- van Gogh: 190; 196; 197-200 passim; 211
+- Goltzius
+  - Kupferstiche: 193
+- Gossaert
+  - Ölberg, Berlin: 123; 131
+- Goya: 162; 210 A. 384 a
+- Goyen, Jan van: 150 A. 307; 151
+- Greco: 132; 133; 134/35; 176; 193
+- Grien, Baldung
+  - Geburt Christi, Freiburg i. Br.: 126 A. 274
+- Grünewald: 108; 131
+  - Erasmus und Mauritius, München: 98
+  - Auferstehung Christi, Kolmar: 120; 126; 130; 154; 176; 180
+  - Kreuzigung, Kolmar: 132
+  - Kreuzigung, Karlsruhe: 132
+- Guardi: 161
+- Guiart Desmoulins
+  - Bible historiale, Berlin: 94 u. A. 211
+- Hals, Frans: 181 A. 347
+- Handmann, Emanuel
+  - Musikstunde, Basel: 195 A. 365
+- Holbein d. J.
+  - Geburt Christi, Freiburg i. Br.: 126; 180
+  - Passionstafeln, Basel: 127
+  - Leichnam Christi, Basel: 176
+- Honthorst: 145; 175
+- Ingres: 181 A. 347
+- Kalf: 151
+- Kersting: 195
+- Kirchner: 200
+- Klee: 200; 211 A. 389
+- Kobell, Franz von: 191
+- Koerbecke
+  - Geburt Christi, Nürnberg: 122 A. 264
+- Konrad von Soest
+  - Wildunger Altar: 96
+- Lanfranco
+  - Madonna in der Glorie mit dem Hl. Antonius und Jakobus, Wien: 153
+  - Vision der hl. Margarete von Cortona, Florenz: 153
+- La Tour, Georges de: 145-148; 154; 170; 173
+  - Verehrung des Christkindes durch die Hirten, Paris: 145
+  - Das Neugeborene (Verehrung des Christkindes durch die hl. Anna), Rennes (Abb. 12, S. 146): 145
+  - Der Engel erscheint Joseph im Traum, Nantes: 145
+  - Joseph als Zimmermann mit Jesusknaben, Paris: 145
+  - Pflege des hl. Sebastian, Berlin: 145; 170
+- Leonardo (s. a. Literatur-Verzeichnis): 15 A. 10; 108; 132; 161 A. 321
+  - Abendmahl, Mailand: 89
+  - Johannes d. T. in halber Figur, Paris: 119
+  - Anna Selfdritt, Paris: 120
+  - Mona Lisa, Paris: 120
+- Limburg, Brüder: 123 A. 267
+  - Gebetbuch, Chantilly: 122 A. 264
+- Lippi, Filippo: 161 A. 321
+- Lochner: 85
+  - Dreikönigsaltar, Köln, Verkündigung: 96
+  - Apostelmartyrien, Frankfurt: 85 A. 184
+- Lomazzo: s. Literaturverzeichnis
+- Lorenzetti, Pietro
+  - Madonnen-Fresko Assisi, S. Francesco: 94 A. 213
+- Manet: 254
+  - Der Balkon, Paris: 211
+- Mantegna: 15 A. 10; 99; 119
+  - Fresken Padua, Eremitani-Kirche: 89
+  - Triumphzug Caesars, Hampton Court: 116 A. 251
+  - Cristo in scurto, Mailand: 119
+  - Darstellung Christi, Berlin: 132
+- Marées: 190; 254
+- Maso di Banco
+  - Fresken Florenz, Sta. Croce: 90; 91 u. A. 202
+- Masaccio: 86; 87; 119 u. A. 259
+  - Fresken Florenz, Brancacci-Kapelle: 37 A. 58; 86 u. A. 188 (Schattenheilung); 89
+  - Fresko Florenz, Sta. Maria del Carmine, Klosterhof: 116 A. 251
+  - ? Schneewunder, Neapel: 98/99; 127 A. 274
+- Masolino
+  - Fresken Castiglione d'Olona: 89 u. A. 198
+- Massys
+  - Annenaltar, Brüssel: 123 A. 265
+  - ? Entwurf für Marienteppiche (Madrid): 104 A. 229 (und Abb. 7)
+- Matisse: 200; 255
+- Meister Bertram: 85 A. 185
+  - Buxtehuder Altar, Hamburg, Krönung Mariä: 23 A. 31
+- Meister von Flémalle: s. Campin
+- Meister Francke: 85
+- Meister des Hausbuchs
+  - Kreuzigungsaltar, Freiburg i. Br., Christus vor Kaiphas: 123 A. 268; 124
+- Meister des Königs René
+  - Le Livre du cœur d'amour épris, Wien: 98/99 A. 218; 123 A. 267
+- Meister der Lindauer Beweinung
+  - Kreuzigungstafel, Utrecht: 93 A. 208
+- Meister der Münchner Gefangennahme
+  - Gefangennahme, München: 123 A. 267
+- Meister des Paradiesgärtleins
+  - Paradiesgärtlein, Frankfurt: 86; 254
+- Meister der Verkündigung von Aix
+  - Verkündigung, Aix: 98
+- Meister von Wittingau: 85
+- Memling
+  - Altar Lübeck: 123 A. 267
+- Menzel
+  - Balkonzimmer, Berlin: 114 A. 244; 195
+  - Flötenkonzert, Berlin: 195
+  - Théâtre Gymnase, Berlin: 195
+  - Bon soir, messieurs!, Hamburg: 195
+- Michelangelo: 15 A. 10; 108; 161 A. 321
+  - Sixtinische Kapelle: 37 A. 58. Deckengemälde: 185. Jüngstes Gericht: 134 A. 281
+- Moretti/Caselli (Glasmaler): 39 A. 62
+- Morghen, Raphael (Stecher): 193 A. 362
+- Moser
+  - Altar Tiefenbronn: 84; 98 u. A. 218
+- Mostaert
+  - Ecce-Homo, Hamburg: 127
+- Murillo
+  - Immaculata (allgemein): 155; 162; 173
+  - Engelsküche, Paris: 155
+  - Vision des hl. Antonius, Sevilla: 155
+- Nay: 200; 214 A. 391
+- Neer, Aert van der: 124; 149; 150 A. 307; 151 A. 308
+  - Mondscheinlandschaft, Hamburg: 150
+- Nolde
+  - Marschlandschaft, Basel: 211 A. 389
+- Overbeck: 191
+  - Anbetung der Könige, Hamburg: 191
+- Parmigianino: 15 A. 10; 133; 134 A. 281
+- Perugino: 15 A. 10; 118 A. 257; 119
+  - Madonna erscheint dem hl. Bernhard, München: 87
+- Picasso: 200
+- Piero della Francesca: 15 A. 10; 119; 121; 161 A. 321; 207 A. 380
+  - Fresken Arezzo, Dom: 37 A. 58. Traum Konstantins: 126 A. 274
+  - Madonna mit zwei Engeln, Urbino: 122 A. 264
+  - Predella des Altars in Perugia: 130 A. 277
+- Piombo, Sebastiano del
+  - Beweinung Christi, Viterbo: 177 u. A. 342
+- Pisanello: 100; 161 A. 321
+- Pontormo: 15 A. 10; 133; 134 A. 281
+  - Fresken Certosa di Val d'Ema: 134 A. 283
+- Poussin: 108; 207 u. A. 381
+- Pozzo: 163 A. 325
+- Proccaccini
+  - Anbetung der Hirten, Mailand: 126
+- Raphael: 15 A. 10; 118 A. 257
+  - Stanza della Segnatura, Vatikan: 37 A. 58
+  - Disputà: 130
+  - Befreiung Petri: 113 A. 242; 120; 124
+  - Sixtinische Madonna, Dresden (Abb. 10, nach S. 136): 106; 122; 130; 131; 133; 155; 181; 185
+  - Madonna mit dem Fisch: 119/20
+  - Madonna del Granduca, Florenz: 132
+  - Vision des Hesekiel, Florenz: 130; 173
+  - Transfiguration, Vatikan: 193 A. 362
+  - Stiche nach Raphael: 192/93 u. A. 362
+- Rembrandt: 111; 112; 117; 141; 143; 145; 150 A. 307; 153; 156-160; 161; 162; 165; 170; 173; 185; 214 A. 391; 260 A. 448
+  - Auferstehung Christi, München: 157
+  - Emmaus, Louvre (Abb. 14, S. 159): 111; 158-160
+  - Christus und Magdalena, Braunschweig: 155
+  - Nachtwache, Amsterdam: 156
+  - Mann mit dem Goldhelm, Berlin: 156
+  - Staalmeesters, Amsterdam: 248 A. 432
+- Reni, Guido
+  - Aurora, Rom: 155
+- Renoir
+  - Im Luxembourg-Garten: 211 A. 388
+- Ribera: 141 u. A. 297; 145
+- Rogier van der Weyden: 87; 96; 99; 121
+  - Kreuzabnahme, Escorial: 96; 99
+  - Madonna, New York, Slg. Huntington: 96
+- Rosso Fiorentino: 15 A. 10; 133; 134 A. 281
+- Rottmann
+  - Griechische Landschaften, München: 263 A. 453
+- Rouault: 211 A. 389
+- Rousseau: 211 A. 389
+- Rubens: 117; 120; 124; 143; 145; 149; 150; 152 A. 310; 153; 173; 191
+  - Simson und Delila, Hamburg (Slg. Neuerburg): 172 A. 331
+  - Flucht nach Ägypten, Kassel (Abb. 13, nach S. 156): 154/55; 173; 180
+  - Bethlehemitischer Kindermord, München: 191 u. A. 360
+  - Christus und die vier reuigen Sünder, München: 152
+  - Ungläubiger Thomas, Antwerpen: 144 A. 302
+  - Stigmatisation des hl. Franziskus, Köln: 155; 173
+  - Landschaften: 149
+- Ruisdael, Jakob van: 108
+- Ruisdael, Salomon van: 150 A. 307
+- Runge (s. a. Literaturverzeichnis): 162; 173; 190; 215; 216; 217-218
+  - Die Vier Zeiten (Radierungen): 217
+  - Der Kleine Morgen, Hamburg (Abb. 18, nach S. 216): 215; 217-218
+  - Der Große Morgen, Hamburg: 217
+- Salimbeni
+  - Fresken Urbino, S. Giovanni Battista: 128/30 u. A. 277
+- Sarto, Andrea del: 15 A. 10
+  - Fresken Chiostro dello Scalzo, Florenz: 116 A. 251
+- Schick
+  - Bildnis der Frau Dannecker, Berlin: 190
+- Schmidt-Rottluff: 200
+- Schongauer
+  - Graphik: 105
+  - Madonna im Hofe (L. 38): 105
+  - Gefangennahme (B. 10): 124
+- Schwind
+  - Morgenstunde, München: 195
+- Signorelli: 119
+  - Großer Pan, früher Berlin (Abb. 1, S. 13): 11/12; 14
+  - Fresken Orvieto, Dom: 74 A. 157; 94 A. 213
+- Spinello Aretino
+  - Zwei Tafeln mit fünf Heiligen, München: 23 A. 31; 96 u. A. 217
+- Stomer: 147
+  - Emmaus, Neapel: 147 A. 304
+- Terborch: 151
+- Tiepolo, Gianbattista: 153; 161; 162; 163-166; 214 A. 391
+  - Gewölbefresko Palazzo Rezzonico, Venedig (Abb. 15, S. 164): 163-165
+  - Fresken Villa Pisani, Strà: 163 A. 325
+  - Fresken Treppenhaus der Residenz Würzburg: 166
+  - Madonna mit drei Dominikanerinnen, Venedig: 162 u. A. 322
+  - Mythologische Bilder: 162/63
+- Tiepolo, Giandomenico: 162
+- Tintoretto: 15 A. 10; 133; 134 A. 281
+  - Enthauptung des hl. Christoph, Venedig (Abb. 16, S. 174): 173 u. A. 335
+  - Anbetung des goldenen Kalbes, Venedig: 173 A. 335
+- Tizian: 15 A. 10; 117; 135 A. 284; 197; 198; 214 A. 391
+  - Tempelgang Mariä, Venedig: 89
+  - Assunta, Venedig: 131
+- Torriti
+  - Apsismosaik Sta. Maria Maggiore, Rom: 44; 96 A. 216
+- Uccello
+  - Fresken Florenz, Sta. Maria Novella: 116 A. 251
+- Vanni, Lippo: 115 A. 251
+- Vasari: 135 A. 284
+  - Amor und Psyche, Berlin: 124
+- Velde, Esaias van de: 150 A. 307
+- Velazquez: 107; 117; 120; 143; 145; 150; 153
+  - Reiterbild des Don Balthasar Carlos, Madrid: 111
+  - Anbetung der Könige, Madrid: 141 A. 297
+- Vermeer: 108; 151 A. 308, 265
+- Veronese: 15 A. 10; 161 u. A. 321
+- Vuillard: 211 A. 389
+- Waldmüller: 190
+- Watteau: 153; 161; 214 A. 391
+  - Fêtes galantes: 163
+- Witz: 87 u. A. 190; 100
+  - Heilsspiegelaltar, Basel: 84. Sabothai und Benaja (Abb. 6, S. 97): 96/98
+- Zuccari, Taddeo
+  - Bekehrung des Paulus, Rom, Gall. Doria: 143 A. 300
+- Zucchi, Jacopo
+  - Amor und Psyche, Rom, Gall. Borghese: 111 u. A. 240; 124
+- Zurbaran: 141; 145
+  - Papstwahl durch den hl. Bonaventura, Dresden: 153
+  - Apostel Lukas vor dem Gekreuzigten, Madrid: 153

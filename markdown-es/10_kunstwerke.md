@@ -1,0 +1,540 @@
+# Índice de obras de arte y artistas
+
+## Nota preliminar
+
+Se consignan todas las obras de arte y artistas mencionados, con excepción de algunas vidrieras meramente enumeradas en S. 38, nota 61. Las cifras simples remiten a las páginas de mi tratado; las cifras precedidas de una A mayúscula, a los números de las notas. Las cifras impresas en cursiva (esto es, las cifras que en la composición tipográfica aparecen más pequeñas) tienen por objeto destacar los pasajes correspondientes. En consecuencia, significan, p. ej.:
+
+a) 14; 160-178 = texto página 14 y especialmente texto páginas 160-178.
+
+b) 151 A. 308 = nota 308 en la página 151.
+
+c) 143 y A. 297 = página 143 (texto) y nota 297 ibídem.
+
+## I. Obras de arte anónimas
+
+**Arquitectura**
+
+- Asís, S. Francesco: 32-35; 43; 90; 237/38; 259; 260
+- Constantinopla, Santa Sofía: 44 A. 69; 45
+- Padua, Capilla de la Arena: 43
+- Roma, Panteón: 45
+- Roma, S. Giovanni in Laterano: 46 A. 75
+- Salzburgo, Catedral (1127): 78
+- Tréveris, Salón del Trono de Constantino («Basílica»): 46 A. 75
+- Venecia, S. Marco: 44 y A. 69
+
+**Cerramientos de ventanas**
+
+- Asís, S. Francesco (acristalamiento): 32-35 y A. 56-58; 43
+- Farfa (acristalamiento): 33 A. 56
+- Lyon, Basílica (hacia 450; ventanas amarillas): 48 A. 76 a
+- Lyon, iglesia de los Macabeos (ventanas de vidrio): 48 A. 76 a
+- Mesina, Catedral (transenas modernas): 44 A. 69
+- Montecassino, monasterio (acristalamiento): 33 A. 56
+- Münster, ¿Catedral? (ventanas de vidrio): 78
+- Palermo, S. Giovanni degli Eremitani (copias de transenas): 44 A. 69
+- Rávena: 45 A. 73 (celosías de ventana); 48 (imitación de alabastro blanco)
+  - S. Apollinare in Classe (antiguas celosías de ventana): 46 A. 73; 47, Fig. 1
+  - S. Giovanni Evangelista (ventanas de vidrio): 53 y A. 81
+  - S. Vitale (discos redondos): 33 A. 56; 48; 52-55 y Fig. 2 (reconstrucción). Imitación de alabastro amarillo: 48
+  - Llamado Mausoleo de Gala Placidia (alabastro amarillo): 48
+- Roma, antigua basílica de San Pedro (transenas): 46 A. 74
+  - Basílica de S. Giovanni in Laterano: 46 A. 75
+  - Sta. Maria in Trastevere (ventanas de vidrio): 33 A. 56
+  - S. Paolo fuori le mura: 48, 52 (alabastro); 48 (vidrio policromado)
+  - Sta. Sabina (espejuelo): 48
+- Salzburgo, Catedral (ventanas, 1127): 78
+- Tahfa (Siria, Haurán), Basílica (contraventanas): 34 A. 56
+- Torcello, Catedral (contraventanas): 33 A. 56
+- Venecia, S. Marco (antiguamente transenas): 44 A. 69
+- Vézelay, Ste. Madeleine (¿ventanas sin cerramiento?): 34 A. 56
+
+**Escultura**
+
+- Reims, Catedral, grupo de la Visitación: 42
+- Roma, Museo Lateranense, sarcófago paleocristiano (s. IV): 45 A. 73
+
+**Pintura mural**
+
+- Asís, S. Francesco: 32-35; 130 A. 277; 259
+- Colonia, Catedral, canceles del coro: 23 A. 31
+- Nápoles, Museo Nazionale, Europa sobre el toro (pompeyano): 112 A. 241
+- Reichenau-Oberzell: 37 A. 59
+- Roma, Casa de Livia: 116 A. 251
+- S. Biagio cerca de Bríndisi (1197): 116 A. 251
+- St. Savin: 31; 37 A. 59
+- Schwarzrheindorf: 31; 37 A. 59; 74-79 y Fig. 4 (Transfiguración)
+
+**Pintura de tabla**
+
+- Fráncfort del Meno, Paradiesgärtlein (Renania Media, hacia 1420): 86; 254
+- Hamburgo, Kunsthalle, Tríptico de la Crucifixión (escuela de Colonia, hacia 1350): 92 A. 205
+- Hohenfurth, iglesia abacial, tablas de altar (hacia 1340): 92 A. 204; 93 A. 209
+- Hohenfurth, iglesia abacial, Madonna (1.er cuarto del s. XV): 99 A. 219
+- Múnich, Bayr. Nat.Mus., Retablo de Bamberg (1429): 99 A. 218
+- Múnich, Bayr. Nat.Mus. (Nr. 11/412), Cristo ante Pilato. Retablo de la Pasión procedente de Klosterneuburg (hacia 1330): 93 A. 208
+- París, Louvre, «Paramento de Narbona» (francés, hacia 1375): 116 A. 251
+- Viena, colección particular, Díptico: Virgen con Varón de Dolores (bohemio, poco antes de 1360): 93 A. 208
+
+**Iluminación de libros (por épocas)**
+
+- Codex Rossanensis (hacia 500), Rossano: 25 A. 36
+- Homilías de Gregorio Nacianceno (entre 880 y 886), París, Bibl. nat. Ms. grec. 510: 20 A. 20
+- Salterio de París (s. X), París, Bibl. nat. Ms. grec. 129: 22 A. 26
+- Menologio de Basilio II (hacia 1000), Vaticano, cod. graec. 1613: 20 A. 20
+- Pasionario de Stuttgart (1.ª mitad del s. XII), Stuttgart, Landesbibl. bibl. fol. 56-58: 30 A. 50
+- Antifonario de San Pedro en Salzburgo (Salzburgo, mediados del s. XII), Salzburgo, Stiftsbibl. St. Peter, Cod. a. XII. 7 (desde 1937 Viena, Nat. Bibl.): 30 A. 50
+- Evangeliario de Cutbercht (probablemente Salzburgo, hacia 770), Viena, Nat.Bibl. Cod. 1224: 26 A. 38
+- Codex Egberti (hacia 980), Tréveris, Stadt-Bibl. (Cod. 24): 21 y A. 25
+- Evangeliario del emperador Otón (finales del s. X), Aquisgrán, tesoro de la catedral: 22 y A. 27
+- Cantar de los Cantares y tratado «De muliere forti» (finales del s. X), Bamberg, Staatl. Bibl. Cod. bibl. 22: 26 y A. 39; 74 A. 157
+- Sacramentario de San Gereón en Colonia (finales del s. X), París, Bibl. nat. Cod. lat. 817: 22 A. 26
+- Evangeliario de Otón III (finales del s. X), Múnich, Clm. 4453: 22 A. 26; 26 A. 38; 76
+- Leccionario (Perikopenbuch) de Enrique II (hacia 1007/1014), Múnich, Clm. 4452 (cf. frontispicio): 12; 14; 26 y A. 38; 28 A. 45
+- Sacramentario de Enrique II (Ratisbona, entre 1002 y 1014), Múnich, Clm. 4456 (cf. Abb. 2, después de S. 16): 22
+- Apocalipsis de Bamberg (hacia 1020), Bamberg, Staatl. Bibl. bibl. 140: 28 A. 45
+- Evangeliario del tesoro de la catedral de Bamberg (principios del s. XI), Múnich, Clm. 4454: 21 y A. 25
+- Apocalipsis de St. Sever (español, s. XI), París, Bibl. nat. Ms. lat. 8878: 206 y A. 377
+- Colectario de Weingarten (hacia 1110/20), Fulda, Landesbibl. Aa 35: 31 A. 51
+- Evangelio de Passau (Salzburgo, 3.er cuarto del s. XII), Múnich, Clm. 16003: 30 A. 51
+- Liber scivias de santa Hildegarda de Bingen (entre 1160 y 1180), Wiesbaden, Stadtbibl. cod. 1: 71-73 y Fig. 3
+- Llamado Libro de oraciones de santa Hildegarda (Renania Media, hacia 1190), Múnich, Clm. 935: 30 A. 50
+- San Ambrosio, Opera Varia (lombardo, s. XII), Milán, S. Ambrogio: 30 A. 49
+- Exultet, rollo de pergamino de Benevento (sur de Italia, s. XII), Roma, Bibl. Casavanense Ms. 724/3: 30 A. 49
+- Salterio del Landgrave (turingio-sajón, 1211/13), Stuttgart, Landesbibl. H. B. II. fol. 24: 29 A. 47
+- Liber Matutinalis de Conrad von Scheyern (entre 1206 y 1225), Múnich, Clm. 17401: 30 A. 51
+- Salterio (inglés, anterior a 1222 en Gloucester), Múnich, Clm. 835: 42 A. 68
+- Historia scholastica de Petrus Comestor (Scheyern, hacia 1241), Múnich, Clm. 17405: 30 A. 49
+- Salterio de san Luis y Blanca de Castilla (noreste de Francia, hacia 1230), París, Bibl. Ars. Ms. 1186: 38 A. 60
+- Bible moralisée (francesa, mediados del s. XIII), Viena, Nat. Bibl. Cod. 1179: 37 A. 60
+- Legenda aurea de Jakobus de Voragine (francesa, finales del s. XIV), París, Bibl. Mazarine, Ms. 1729: 94 y A. 210
+- Bible historiale de Guiart Desmoulins (francesa, 1368), Berlín, Staatsbibl. Phill. 1906: 94 y A. 211
+- Libro de caza de Gaston Phoebus (hacia 1400), París, Bibl. nat. fr. 619: 122 A. 264
+- Libro de oraciones de los hermanos Limburg (hacia 1409/16), Chantilly: 122 A. 264
+- Le Livre du coeur d'amour épris del rey René (hacia 1460/70), Viena, Nat. Bibl. Cod. 2597: 89 y A. 218; 123 A. 267
+
+**Vidrieras** (cf. además S. 38, nota 61)
+
+- Altenberg, Catedral (s. XIII y XIV): 41 A. 65
+- Amiens, Catedral: 38 A. 61
+- Asís, S. Francesco: 32-35 y A. 56, 48
+- Asís, Sta. Maria degli Angeli (1898 y 1911): 39 A. 62
+- Basilea, Catedral (1857): 39 A. 62
+- Bourges, Catedral: 38 y A. 61; 42 A. 67; 101 A. 222
+  - Vidrieras de medallones: 39. – Girola: 39 A. 62; 40 A. 64, 41 A. 65. – Nave longitudinal: 41 A. 65
+- Chartres, Catedral: 38 y A. 61; 42 A. 67; 48; 101 A. 222. – Vidrieras de medallones (cf. Abb. 3, después de S. 40): 39. – Nave lateral sur: 40 A. 64. – Rosetón norte: 42; 116. – Oeste: 42 A. 67; 80 A. 168 a. – Transepto sur: 101 A. 223
+- Le Mans, Catedral: 37 A. 59; 38 A. 61; 42 A. 67. – Claristorio de la nave longitudinal: 41 A. 65
+- Marburgo, Elisabethkirche: 40 A. 64
+- Perusa, Catedral (1873 y 1920): 39 A. 62
+- Poitiers, Catedral: 38 A. 61; 41 A. 65; 42 A. 67
+- Reims, Catedral, coro alto: 41 A. 65
+- Sens, Catedral: 38 A. 61. – Vidriera del Samaritano: 40 A. 64
+- St. Denis, Catedral: 42 A. 67
+- Estrasburgo, Catedral: 101 A. 222
+- Tours, Catedral, capillas del coro: 40 A. 64. – Coro alto: 41 A. 65
+- Vendôme, Ste. Trinité, coro (s. XIV): 101 A. 222
+
+**Mosaicos**
+
+- Cefalú, Catedral (hacia 1150): 43; 74
+- Milán, S. Aquilino (¿hacia 400?): 49
+- Monreale, Catedral (hacia 1180/90): 43; 74; 80 A. 168 a; 123 A. 267
+- Nápoles, Baptisterio (¿hacia 400?): 49
+- Palermo: 123 A. 266
+  - Cappella Palatina (hacia 1150): 43; 44 y A. 69; 74; 79/80 A. 168 a (Transfiguración)
+  - La Martorana (hacia 1150; cf. Abb. 5, S. 75): 43; 44 y A. 69; 74
+- Rávena, S. Apollinare in Classe (mediados del s. VI): 50
+  - S. Apollinare Nuovo (principios del s. VI): 45/46 A. 73; 49; 50
+  - Baptisterio de los Arrianos (principios del s. VI): 50
+  - Baptisterio de los Ortodoxos (¿hacia 400?): 49 y A. 78, 50
+  - Llamado Mausoleo de Gala Placidia (hacia 450): 50
+  - S. Vitale (mediados del s. VI; cf. Abb. 4, S. 51): 50
+- Roma, S. Clemente, mosaico del ábside (s. XII): 43
+  - SS. Cosma e Damiano (s. VI): 25 A. 36
+  - Sta. Costanza (s. IV): 49
+  - Sta. Maria Maggiore, nave longitudinal (¿s. IV?): 25 A. 35; 28 A. 45; 49 y A. 78. – Ábside (Torriti, hacia 1295): 44; 96 A. 216
+  - Sta. Maria in Trastevere (s. XII), mosaico del ábside: 43
+  - S. Paolo fuori le mura, mosaico de fachada (s. XIX): 45 A. 69
+  - Antigua basílica de San Pedro, mosaico de fachada: 45 A. 69
+  - Sta. Pudenziana (hacia 400): 49
+- Torcello, Catedral (s. XII): 43; 74. Juicio Final: 128
+- Venecia, S. Marco (s. XII y XIII): 43; 44 A. 69; 74
+
+**Tapices**
+
+- Apocalipsis de Angers, Angers (finales del s. XIV): 101
+- Tapices de la Virgen, Madrid (hacia 1500; cf. Abb. 7, S. 102): 104 A. 229
+- Tapices orientales: 103/04 A. 228
+
+## II. Los artistas y sus obras
+
+- Alberti: v. Bibliografía
+- Altdorfer: 108; 131
+  - Batalla de Alejandro, Múnich: 120; 123; 124 A. 270; 131; 149
+  - Retablo de la Pasión, St. Florian: 132 A. 278. Resurrección de Cristo: 131
+- Angelico, Fra: 96, 100
+  - Frescos de Orvieto, catedral: 74 A. 157
+  - Coronación de la Virgen, París: 98
+- Antonello da Messina: 119
+  - Virgen de la Anunciación, Palermo: 119; 132; 176/77 y A. 341
+- Barocci: 15 A. 10; 134 A. 281
+  - Grabados en cobre: 193
+- Bartolommeo, Fra: 15 A. 10
+- Baumeister: 214 A. 391
+- Beccafumi: 133
+- Beckmann: 211 A. 389; 245
+- Bellini, Giovanni: 99; 119
+  - Madonna con santa Isabel y san Juan, Fráncfort: 133 A. 279
+  - ? Anunciación, Venecia: 133 A. 279
+- Berlinghieri
+  - Estigmatización de san Francisco, Florencia: 130 A. 277
+- Bernini
+  - Cathedra Petri, Roma: 173
+- Blechen: 191
+- Bonnard: 211 A. 389
+- Bosch: 120
+- Botticelli: 50 A. 10; 118 A. 257; 121
+- Bouts (v. t. Maestro del Prendimiento de Múnich): 87; 120
+- Bouts, Dieric el Joven (?)
+  - «Perla de Brabante», Múnich: 121 A. 263. Ala de san Cristóbal: 123 y A. 268
+- Bracque: 200
+- Breughel: 120; 132
+- Bronzino: 15 A. 10
+- Brunelleschi: 48; 88
+- Campin: 85 y A. 184; 86; 116 A. 251
+- Capelle: 151
+- Caravaggio: 111; 112; 135-143, 144-149 passim; 154; 156; 157 A. 316, 170; 176; 177; 180; 185
+  - Pinturas murales de la Capilla Cerasi, Roma: 140 A. 294
+    - Crucifixión de san Pedro: 138
+    - Conversión de san Pablo: 136 A. 288; 137 y A. 290; 142; 143
+  - Pinturas murales de la Capilla Contarelli, Roma: 90; 138
+    - Vocación de san Mateo (Abb. 11, S. 139): 135 A. 285; 138 y A. 292-293, 142
+  - Madonna di Loreto, Roma, S. Agostino: 136 A. 288; 142
+  - Virgen del Rosario, Viena: 135 A. 285; 138
+  - Madonna dei Palafrenieri, Roma, Gall. Borghese: 142
+  - Resurrección de Lázaro, Messina: 140; 142 y A. 298
+  - Flagelación de Cristo, Nápoles: 142
+  - Entierro de Cristo, Vaticano: 138; 142
+  - La incredulidad de santo Tomás, Potsdam: 137; 142
+  - Muerte de la Virgen, París: 142
+  - San Mateo evangelista, Berlín: 137 y A. 290
+  - Degollación de san Juan Bautista, Malta: 142
+  - Entierro de santa Lucía, Siracusa: 140 y A. 294; 142; 156
+- Carus: 190 y A. 357-358
+  - Noche de luna junto al mar, Basilea: 190 A. 357
+  - Monumento a Goethe, Hamburgo: 190 A. 357
+- Cavallini: 85
+- Cézanne: 197 A. 367 a; 199; 209
+- Chagall: 211 A. 389
+- Champaigne
+  - Huida a Egipto, Senlis: 208 y A. 382
+- Chardin: 161; 214 A. 391
+- Chereau, F. J. el Joven (grabador): 193 A. 362
+- Christus, Petrus: 120
+- Cimabue: 85
+  - Madonna de Sta. Trinità, Florencia: 92 A. 204
+- Claude Lorrain: 108; 109; 111; 124; 149 s.; 153; 173; 191; 215; 259
+- Constable: 162; 191; 254
+- Correggio: 15 A. 10; 132
+  - Judit, Estrasburgo: 120; 124
+  - Noche Santa, Dresde: 126; 154; 155; 180
+- Courbet: 254
+- Crabeth, Wouter Pietersz, II
+  - La incredulidad de santo Tomás, Ámsterdam: 144 A. 302
+- Cuyp, Aelbert: 151
+- Daddi
+  - Frescos de Florencia, Sta. Croce: 90
+- David, Gerard: 120
+- David, Jacques Louis: 162; 190
+  - Retrato de Madame Sériziat, París: 195
+- Delacroix: 190; 254
+- Domenico Veneziano: 121
+  - Retablo de santa Lucía, Florencia: 122 A. 264
+- Dorigny, Nic. (grabador): 193 A. 362
+- Duccio: 85
+  - Madonna Rucellai, Florencia: 92 A. 204
+- Dürer: 108
+  - Nacimiento de Cristo (Retablo Paumgärtner), Múnich: 131
+  - Obra gráfica: 105/06 y A. 234-233
+  - Apocalipsis: 105 y A. 232-233. Arcángel san Miguel (B. 72): 105 A. 233
+  - Gran Pasión xilográfica: 105. Monte de los Olivos (B. 6): 105 A. 231. Cristo en el limbo (B. 14): 105
+  - Vida de la Virgen: 105. Visitación (B. 84): 105 A. 233
+  - Prendimiento de Cristo (B. 5): 124
+  - Trinidad (B. 122): 105
+  - San Jerónimo en su estudio (B. 60): 106
+  - Madonna con ángeles (B. 101): 105
+- Elsheimer: 149; 173; 185
+  - Huida a Egipto, Múnich: 149; 181
+- van Eyck, hermanos y Jan: 86; 87; 99; 100 A. 221; 116 A. 251; 117; 119 y A. 259; 120; 121; 122 A. 264
+  - Retablo de Gante: 96; 100 A. 221
+  - Matrimonio Arnolfini, Londres: 119
+- van Eyck, Hubert: 119; 120
+- Fleischmann, Andreas (grabador): 193 A. 362
+- Fouquet: 99 y A. 219
+- Fragonard: 161; 214 A. 391
+- Friedrich, C. D.: 151 A. 307; 162; 173; 190; 191; 216
+  - La estrella vespertina, Fráncfort (Abb. 17, S. 213): 212-214
+- Gaddi, Taddeo
+  - Anunciación a los pastores, fresco, Florencia, Sta. Croce (Abb. 9, S. 129): 128; 178
+  - San Francisco en el carro de fuego, Florencia, Acad.: 130 A. 277
+- Gainsborough: 161
+- Geertgen: 120
+  - Nacimiento de Cristo, Londres (Abb. 8, S. 125): 120; 124/26 y A. 274; 130; 132; 155; 180
+- Gentile da Fabriano: 100; 207 A. 380
+  - Pinturas de la predela, Florencia: 126 A. 274
+- Ghirlandajo: 15 A. 10
+  - Frescos de Florencia, Sta. Maria Novella: 36 A. 58
+- Giotto: 85; 89
+  - Frescos de Padua, Capilla de la Arena: 37 A. 58; 43; 94 A. 213; 95 A. 214; 115 A. 251; 123 A. 266
+  - Frescos de Florencia, Sta. Croce: 88; 90; 130 A. 277
+  - ? Frescos, Florencia, Sta. Croce, Capilla Bardi: 86 A. 186
+  - Madonna Ognissanti, Florencia: 92 A. 204
+- Giotto, discípulo de: 140
+- Giorgione: 15 A. 10
+- Giusto da Menabuoi (Justus de Padua)
+  - Frescos de Padua, Baptisterio: 73 A. 154
+- van Gogh: 190; 196; 197-200 passim; 211
+- Goltzius
+  - Grabados en cobre: 193
+- Gossaert
+  - Monte de los Olivos, Berlín: 123; 131
+- Goya: 162; 210 A. 384 a
+- Goyen, Jan van: 150 A. 307; 151
+- Greco: 132; 133; 134/35; 176; 193
+- Grien, Baldung
+  - Nacimiento de Cristo, Friburgo de Brisgovia: 126 A. 274
+- Grünewald: 108; 131
+  - San Erasmo y san Mauricio, Múnich: 98
+  - Resurrección de Cristo, Colmar: 120; 126; 130; 154; 176; 180
+  - Crucifixión, Colmar: 132
+  - Crucifixión, Karlsruhe: 132
+- Guardi: 161
+- Guiart Desmoulins
+  - Bible historiale, Berlín: 94 y A. 211
+- Hals, Frans: 181 A. 347
+- Handmann, Emanuel
+  - Lección de música, Basilea: 195 A. 365
+- Holbein el Joven
+  - Nacimiento de Cristo, Friburgo de Brisgovia: 126; 180
+  - Tablas de la Pasión, Basilea: 127
+  - Cristo muerto, Basilea: 176
+- Honthorst: 145; 175
+- Ingres: 181 A. 347
+- Kalf: 151
+- Kersting: 195
+- Kirchner: 200
+- Klee: 200; 211 A. 389
+- Kobell, Franz von: 191
+- Koerbecke
+  - Nacimiento de Cristo, Núremberg: 122 A. 264
+- Konrad von Soest
+  - Retablo de Wildungen: 96
+- Lanfranco
+  - Madonna en la gloria con san Antonio y Santiago, Viena: 153
+  - Visión de santa Margarita de Cortona, Florencia: 153
+- La Tour, Georges de: 145-148; 154; 170; 173
+  - Adoración del Niño Jesús por los pastores, París: 145
+  - El recién nacido (Adoración del Niño Jesús por santa Ana), Rennes (Abb. 12, S. 146): 145
+  - El ángel se aparece a san José en sueños, Nantes: 145
+  - San José carpintero con el Niño Jesús, París: 145
+  - Cuidado de san Sebastián, Berlín: 145; 170
+- Leonardo (v. t. Bibliografía): 15 A. 10; 108; 132; 161 A. 321
+  - Última Cena, Milán: 89
+  - San Juan Bautista de medio cuerpo, París: 119
+  - Santa Ana, la Virgen y el Niño, París: 120
+  - Mona Lisa, París: 120
+- Limburg, hermanos: 123 A. 267
+  - Libro de horas, Chantilly: 122 A. 264
+- Lippi, Filippo: 161 A. 321
+- Lochner: 85
+  - Retablo de los Reyes Magos, Colonia, Anunciación: 96
+  - Martirios de los Apóstoles, Fráncfort: 85 A. 184
+- Lomazzo: v. Bibliografía
+- Lorenzetti, Pietro
+  - Fresco de la Madonna de Asís, S. Francesco: 94 A. 213
+- Manet: 254
+  - El balcón, París: 211
+- Mantegna: 15 A. 10; 99; 119
+  - Frescos de Padua, iglesia de los Eremitani: 89
+  - Triunfo de César, Hampton Court: 116 A. 251
+  - Cristo in scurto, Milán: 119
+  - Presentación de Cristo, Berlín: 132
+- Marées: 190; 254
+- Maso di Banco
+  - Frescos de Florencia, Sta. Croce: 90; 91 y A. 202
+- Masaccio: 86; 87; 119 y A. 259
+  - Frescos de Florencia, Capilla Brancacci: 37 A. 58; 86 y A. 188 (Curación con la sombra); 89
+  - Fresco de Florencia, Sta. Maria del Carmine, claustro: 116 A. 251
+  - ? Milagro de la nieve, Nápoles: 98/99; 127 A. 274
+- Masolino
+  - Frescos de Castiglione d'Olona: 89 y A. 198
+- Massys
+  - Retablo de santa Ana, Bruselas: 123 A. 265
+  - ? Diseño para tapices marianos (Madrid): 104 A. 229 (y Abb. 7)
+- Matisse: 200; 255
+- Maestro Bertram: 85 A. 185
+  - Retablo de Buxtehude, Hamburgo, Coronación de la Virgen: 23 A. 31
+- Maestro de Flémalle: v. Campin
+- Maestro Francke: 85
+- Maestro del Hausbuch
+  - Retablo de la Crucifixión, Friburgo de Brisgovia, Cristo ante Caifás: 123 A. 268; 124
+- Maestro del Rey René
+  - Le Livre du cœur d'amour épris, Viena: 98/99 A. 218; 123 A. 267
+- Maestro de la Lamentación de Lindau
+  - Tabla de la Crucifixión, Utrecht: 93 A. 208
+- Maestro del Prendimiento de Múnich
+  - Prendimiento, Múnich: 123 A. 267
+- Maestro del Jardincillo del Paraíso
+  - Jardincillo del Paraíso, Fráncfort: 86; 254
+- Maestro de la Anunciación de Aix
+  - Anunciación, Aix: 98
+- Maestro de Wittingau: 85
+- Memling
+  - Retablo de Lübeck: 123 A. 267
+- Menzel
+  - Habitación con balcón, Berlín: 114 A. 244; 195
+  - Concierto de flauta, Berlín: 195
+  - Théâtre Gymnase, Berlín: 195
+  - Bon soir, messieurs!, Hamburgo: 195
+- Michelangelo: 15 A. 10; 108; 161 A. 321
+  - Capilla Sixtina: 37 A. 58. Pinturas de la bóveda: 185. Juicio Final: 134 A. 281
+- Moretti/Caselli (pintores de vidrieras): 39 A. 62
+- Morghen, Raphael (grabador): 193 A. 362
+- Moser
+  - Retablo de Tiefenbronn: 84; 98 y A. 218
+- Mostaert
+  - Ecce-Homo, Hamburgo: 127
+- Murillo
+  - Immaculata (en general): 155; 162; 173
+  - Cocina de los ángeles, París: 155
+  - Visión de san Antonio, Sevilla: 155
+- Nay: 200; 214 A. 391
+- Neer, Aert van der: 124; 149; 150 A. 307; 151 A. 308
+  - Paisaje a la luz de la luna, Hamburgo: 150
+- Nolde
+  - Paisaje de marismas, Basilea: 211 A. 389
+- Overbeck: 191
+  - Adoración de los Reyes, Hamburgo: 191
+- Parmigianino: 15 A. 10; 133; 134 A. 281
+- Perugino: 15 A. 10; 118 A. 257; 119
+  - Aparición de la Virgen a san Bernardo, Múnich: 87
+- Picasso: 200
+- Piero della Francesca: 15 A. 10; 119; 121; 161 A. 321; 207 A. 380
+  - Frescos de Arezzo, catedral: 37 A. 58. Sueño de Constantino: 126 A. 274
+  - Madonna con dos ángeles, Urbino: 122 A. 264
+  - Predela del retablo de Perugia: 130 A. 277
+- Piombo, Sebastiano del
+  - Lamentación sobre Cristo muerto, Viterbo: 177 y A. 342
+- Pisanello: 100; 161 A. 321
+- Pontormo: 15 A. 10; 133; 134 A. 281
+  - Frescos de la Certosa di Val d'Ema: 134 A. 283
+- Poussin: 108; 207 y A. 381
+- Pozzo: 163 A. 325
+- Proccaccini
+  - Adoración de los pastores, Milán: 126
+- Raphael: 15 A. 10; 118 A. 257
+  - Stanza della Segnatura, Vaticano: 37 A. 58
+  - Disputà: 130
+  - Liberación de san Pedro: 113 A. 242; 120; 124
+  - Madonna Sixtina, Dresde (Abb. 10, tras S. 136): 106; 122; 130; 131; 133; 155; 181; 185
+  - Virgen del Pez: 119/20
+  - Madonna del Granduca, Florencia: 132
+  - Visión de Ezequiel, Florencia: 130; 173
+  - Transfiguración, Vaticano: 193 A. 362
+  - Grabados según Raphael: 192/93 y A. 362
+- Rembrandt: 111; 112; 117; 141; 143; 145; 150 A. 307; 153; 156-160; 161; 162; 165; 170; 173; 185; 214 A. 391; 260 A. 448
+  - Resurrección de Cristo, Múnich: 157
+  - Emaús, Louvre (Abb. 14, S. 159): 111; 158-160
+  - Cristo y la Magdalena, Braunschweig: 155
+  - Ronda de noche, Ámsterdam: 156
+  - El hombre del casco de oro, Berlín: 156
+  - Staalmeesters, Ámsterdam: 248 A. 432
+- Reni, Guido
+  - Aurora, Roma: 155
+- Renoir
+  - En el jardín de Luxemburgo: 211 A. 388
+- Ribera: 141 y A. 297; 145
+- Rogier van der Weyden: 87; 96; 99; 121
+  - Descendimiento de la cruz, El Escorial: 96; 99
+  - Madonna, Nueva York, Col. Huntington: 96
+- Rosso Fiorentino: 15 A. 10; 133; 134 A. 281
+- Rottmann
+  - Paisajes griegos, Múnich: 263 A. 453
+- Rouault: 211 A. 389
+- Rousseau: 211 A. 389
+- Rubens: 117; 120; 124; 143; 145; 149; 150; 152 A. 310; 153; 173; 191
+  - Sansón y Dalila, Hamburgo (Col. Neuerburg): 172 A. 331
+  - Huida a Egipto, Kassel (Abb. 13, tras S. 156): 154/55; 173; 180
+  - Matanza de los Inocentes, Múnich: 191 y A. 360
+  - Cristo y los cuatro pecadores arrepentidos, Múnich: 152
+  - La incredulidad de santo Tomás, Amberes: 144 A. 302
+  - Estigmatización de san Francisco, Colonia: 155; 173
+  - Paisajes: 149
+- Ruisdael, Jakob van: 108
+- Ruisdael, Salomon van: 150 A. 307
+- Runge (v. t. Bibliografía): 162; 173; 190; 215; 216; 217-218
+  - Las cuatro horas del día (aguafuertes): 217
+  - La pequeña mañana, Hamburgo (Abb. 18, tras S. 216): 215; 217-218
+  - La gran mañana, Hamburgo: 217
+- Salimbeni
+  - Frescos de Urbino, S. Giovanni Battista: 128/30 y A. 277
+- Sarto, Andrea del: 15 A. 10
+  - Frescos del Chiostro dello Scalzo, Florencia: 116 A. 251
+- Schick
+  - Retrato de la señora Dannecker, Berlín: 190
+- Schmidt-Rottluff: 200
+- Schongauer
+  - Obra gráfica: 105
+  - Madonna en el patio (L. 38): 105
+  - Prendimiento (B. 10): 124
+- Schwind
+  - Hora matinal, Múnich: 195
+- Signorelli: 119
+  - Gran Pan, antes en Berlín (Abb. 1, S. 13): 11/12; 14
+  - Frescos de Orvieto, catedral: 74 A. 157; 94 A. 213
+- Spinello Aretino
+  - Dos tablas con cinco santos, Múnich: 23 A. 31; 96 y A. 217
+- Stomer: 147
+  - Emaús, Nápoles: 147 A. 304
+- Terborch: 151
+- Tiepolo, Gianbattista: 153; 161; 162; 163-166; 214 A. 391
+  - Fresco de bóveda del Palazzo Rezzonico, Venecia (Abb. 15, S. 164): 163-165
+  - Frescos de Villa Pisani, Strà: 163 A. 325
+  - Frescos de la escalera de la Residencia de Wurzburgo: 166
+  - Madonna con tres dominicas, Venecia: 162 y A. 322
+  - Cuadros mitológicos: 162/63
+- Tiepolo, Giandomenico: 162
+- Tintoretto: 15 A. 10; 133; 134 A. 281
+  - Degollación de san Cristóbal, Venecia (Abb. 16, S. 174): 173 y A. 335
+  - Adoración del becerro de oro, Venecia: 173 A. 335
+- Tizian: 15 A. 10; 117; 135 A. 284; 197; 198; 214 A. 391
+  - Presentación de la Virgen en el Templo, Venecia: 89
+  - Assunta, Venecia: 131
+- Torriti
+  - Mosaico absidal de Sta. Maria Maggiore, Roma: 44; 96 A. 216
+- Uccello
+  - Frescos de Florencia, Sta. Maria Novella: 116 A. 251
+- Vanni, Lippo: 115 A. 251
+- Vasari: 135 A. 284
+  - Amor y Psique, Berlín: 124
+- Velde, Esaias van de: 150 A. 307
+- Velazquez: 107; 117; 120; 143; 145; 150; 153
+  - Retrato ecuestre de don Baltasar Carlos, Madrid: 111
+  - Adoración de los Reyes, Madrid: 141 A. 297
+- Vermeer: 108; 151 A. 308, 265
+- Veronese: 15 A. 10; 161 y A. 321
+- Vuillard: 211 A. 389
+- Waldmüller: 190
+- Watteau: 153; 161; 214 A. 391
+  - Fêtes galantes: 163
+- Witz: 87 y A. 190; 100
+  - Retablo del Espejo de la Salvación, Basilea: 84. Sabothai y Benaja (Abb. 6, S. 97): 96/98
+- Zuccari, Taddeo
+  - Conversión de san Pablo, Roma, Gall. Doria: 143 A. 300
+- Zucchi, Jacopo
+  - Amor y Psique, Roma, Gall. Borghese: 111 y A. 240; 124
+- Zurbaran: 141; 145
+  - Elección del papa por san Buenaventura, Dresde: 153
+  - El apóstol san Lucas ante el Crucificado, Madrid: 153
+
+

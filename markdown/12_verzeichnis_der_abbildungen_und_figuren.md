@@ -1,0 +1,33 @@
+# Verzeichnis der Abbildungen und Figuren
+
+- Titelbild (Farbtafel). Die Himmelfahrt Christi. Miniatur (etwa 28×21 cm, Größe des gesamten Pergamentblatts etwa 40×30 cm) aus dem Perikopenbuch Heinrichs II. München, Bayer. Staatsbibl. Clm 4452. Aus dem Domschatz zu Bamberg. Reichenauer Malerschule, zwischen 1007 und 1014.
+- Abb. 1 (S. 13). Signorelli: Der große Pan. 194×257 cm, um 1490. Früher Berlin, Gemäldegalerie (1945 verbrannt).
+- Abb. 2 (Farbtafel nach S. 16). Christus am Kreuz. Miniatur (etwa 20 cm hoch) aus dem Sakramentar Heinrichs II. München, Bayer. Staatsbibl. Clm 4456. Aus dem Domschatz zu Bamberg. Regensburger Malerschule, zwischen 1002 und 1014.
+- Abb. 3 (Farbtafel nach S. 40). Christus als der barmherzige Samariter, als Erlöser. Ausschnitt (etwa 265×190 cm) aus einem Glasfenster des südlichen Seitenschiffs der Kathedrale von Chartres (um 1210, Delaporte-Houvet Nr. 6, Gesamtgröße des Fensters etwa 820×235 cm).
+- Abb. 4 (S. 51). Christus als Herr der Welt. Apsismosaik (um 550). Ravenna, San Vitale.
+- Abb. 5 (S. 75). Christus als Licht der Welt. Kuppelmosaik (um 1150). Palermo, La Martorana.
+- Abb. 6 (S. 97). Konrad Witz: Sabothai und Benaja, König David Wasser bringend. 100×80 cm, um 1435, Tafel aus dem Heilspiegelaltar. Basel, Gemäldegalerie.
+- Abb. 7 (S. 102). Der praeexistente Christus im Schoße Mariae. Ausschnitt (etwa 45×35 cm) aus einem Teppich mit der Verkündigung an Maria (Gesamtgröße etwa 330×380 cm). Um 1500, Entwurf von Quentin Metsys? Madrid, Schloß.
+- Abb. 8 (S. 125). Geertgen tot Sint Jans: Die Geburt Christi. 34×25 cm, gegen 1485. London, National Gallery.
+- Abb. 9 (S. 129). Taddeo Gaddi: Die Verkündung an die Hirten. Fresko (etwa 2,5 m hoch), um 1328. Florenz, Sta. Croce, Baroncelli-Kapelle.
+- Abb. 10 (Farbtafel nach S. 136). Raphael: Die Sixtinische Madonna. 265×196 cm, um 1512/13. Dresden, Gemäldegalerie.
+- Abb. 11 (S. 139). Caravaggio: Die Berufung des Matthäus. Wandbild, 328×348 cm, um 1600. Rom, S. Luigi dei Francesi, Contarelli-Kapelle.
+- Abb. 12 (S. 146). Georges de la Tour: Das Neugeborene. 76×91 cm, um 1645. Rennes, Museum.
+- Abb. 13 (Farbtafel nach S. 156). Rubens: Die Flucht nach Ägypten. 40×53 cm, 1614. Kassel, Gemäldegalerie.
+- Abb. 14 (S. 159). Rembrandt: Emmaus. 68×65 cm, 1648. Paris, Louvre.
+- Abb. 15 (S. 164). Tiepolo: Apollo führt die Braut dem Hause Rezzonico zu. Gewölbefresko, etwa 10 m breit, 1758. Venedig, Palazzo Rezzonico.
+- Abb. 16 (S. 174). Tintoretto: Das Martyrium des heiligen Christoph. Etwa 4 m hoch, um 1560. Venedig, Sta. Maria dell'Orto.
+- Abb. 17 (S. 213). C. D. Friedrich: Der Abendstern. 32,5×45 cm, um 1820/30. Frankfurt a. M., Goethehaus.
+- Abb. 18 (Farbtafel nach S. 216). Philipp Otto Runge: Der Kleine Morgen. 106×81 cm, 1808. Hamburg, Kunsthalle.
+- Fig. 1 (S. 47). Hölzerne Fenstergitter aus Ravenna.
+- Fig. 2 (S. 54). Rekonstruktionsvorschlag für ein Apsisfenster mit farbigen Rundscheiben in San Vitale zu Ravenna.
+- Fig. 3 (S. 72). Die Trinität, Liber Scivias der hl. Hildegard von Bingen (Umzeichnung).
+- Fig. 4 (S. 77). Die Verklärung Christi, Schwarzrheindorf (Umzeichnung).
+- Fig. 5 (S. 169). Bildlichtfigur der Malerei des 15.-18. Jahrhunderts.
+- Fig. 6 (S. 189). Bildlichtfigur der Malerei um 1800.
+- Fig. a) (S. 224). Farbenkreis mit zwölf gleichabständigen Farbgruppen, nach Wilhelm v. Bezold (Umzeichnung).
+- Fig. b) (S. 225). Farbendreieck, nach Bouma (Umzeichnung).
+- Fig. c) (S. 226). Farbenkörper, nach Bernays (Umzeichnung).
+- Fig. d) (S. 228). Farbenmischungsfünfeck mit Grauachse, nach Frieling (Umzeichnung).
+- Fig. e) und f) (S. 230). Figuren zur Veranschaulichung der Qualitäten Schwarz, Weiß, Grau (nach Bernays).
+- Fig. g) (S. 230). Figur zur Veranschaulichung der Lage von Braun zwischen Bunt und Unbunt (Schöne).

@@ -1,0 +1,336 @@
+# Bibliografía (a la vez índice de autores)
+
+## Advertencia preliminar
+
+El repertorio combina la enumeración de los autores y títulos con la indicación de los pasajes en los que se mencionan los trabajos correspondientes en mi tratado. Es, por consiguiente, a la vez bibliografía (relación de autores) e índice bibliográfico (de autores). Los escritores antiguos y medievales (I) aparecen citados únicamente por su nombre; los títulos de sus trabajos pueden consultarse en las notas indicadas de mi tratado. Bajo la bibliografía moderna (II) se encuentra registrada íntegramente la literatura mencionada por mí, a excepción de aquellas obras que se citan únicamente como referencias de ilustraciones.
+
+Un asterisco (\*) delante de la letra inicial del autor significa que el trabajo correspondiente se extiende íntegra o predominantemente a aquellas cuestiones que examino en el Apéndice.
+
+Las indicaciones de pasajes figuran en cada caso al final de los títulos, separadas de estos por un guion. Los números simples remiten a las páginas de mi tratado; los números precedidos de una A mayúscula, a los números de las notas. Los números impresos en cursiva (es decir, los números que en la composición tipográfica aparecen más pequeños) tienen por objeto destacar los pasajes correspondientes. Según esto, significan, por ejemplo:
+
+a) 14; 160-178 = texto página 14 y especialmente texto páginas 160-178.
+
+b) 151 A. 308 = nota 308 en la página 151.
+
+c) 143 u. A. 297 = página 143 (texto) y nota 297 ibídem.
+
+## I. Escritores antiguos y medievales
+
+- Antiguo Testamento:
+  - Exodus 33,20: 173 A. 335
+  - Malachias 4,2 (en Luther 3,20): 78 u. A. 164
+- Nuevo Testamento:
+  - Ev. Joh. 1,4-5: 59 A. 91
+  - 1,8-9: 59 A. 91
+  - 1,9: 74 A. 156
+  - 3,19: 74 A. 156
+  - 3,21: 59 A. 91
+  - 4,24: 58
+  - 8,12: 74 u. A. 156
+  - 9,5: 74 A. 156
+  - 12,46: 59 A. 91; 74 A. 156
+  - 1. Tim. 6,16: 59; 67; 81 A. 169
+  - 1. Joh. 1,5: 59
+  - Jak. 1,17: 59
+- Albertus Magnus: 61 u. A. 104
+- Aristoteles: 69 A. 147
+- Augustinus: 59/60 u. A. 93, 94, 96, 99; 61; 62; 63; 71; 80; 183 A. 351
+- Avencebrol: 62
+- Bonaventura: 61; 62-63 u. A. 112-117; 66 A. 132; 67; 69 A. 147; 79
+- Dante:
+  - Divina Commedia: 10 u. A. 1; 67/68 u. A. 146; 178
+  - Convivio: 67 u. A. 143
+- Dietrich von Freiberg: 69 A. 147
+- Dionysius Areopagita: 60 u. A. 99; 61 A. 104; 63
+- Durandus von Mende: 77
+- Thomas Gallus (Thomas von Vercelli): 61 A. 104
+- Grosseteste, Robert: 56 A. 85; 61 u. A. 104; 62 A. 113; 63; 66 A. 129; 67; 69 A. 147
+- Hildegard von Bingen: 68 A. 147; 71-74
+- Johannes Saracenus: 61 A. 104
+- Johannes Scotus Eriugena: 60 u. A. 99; 61 A. 104; 70 A. 150
+- «Liber de intelligentiis»: 56 A. 85; 59 A. 96; 61; 63-64; 66 u. A. 133; 67; 68 A. 146; 79; 118 A. 256
+- Novatian: 59 A. 92
+- Origines: 77
+- Petrus Lombardus: 81 A. 170
+- Pierre de Roissy: 77
+- Philo von Alexandrien: 58
+- Platon: 58
+- Plotin: 58; 65 A. 127
+- Proklus: 58
+- Prokop: 45 (Hagia Sophia)
+- Prudentius: 48 A. 77
+- Pseudo-Dionysius Areopagita: véase Dionysius Areopagita
+- Robert Grosseteste: 56 A. 85; 61 u. A. 104; 62 A. 113; 63; 66 A. 129; 67; 69 A. 147
+- Rupert von Deutz: 60
+- Theophilus von Antiochien: 59 A. 92
+- Thomas von Aquin: 61 A. 104; 79-81
+- Thomas Gallus (Thomas von Vercelli): 61 A. 104
+- Ulrich von Straßburg: 56 A. 85; 61; 66 u. A. 130; 69 A. 147
+- Vinzenz von Beauvais: 62
+- Wilhelm von Auvergne: 61
+- Witelo (véase también «Liber de Intelligentiis»): 61; 63 u. A. 121
+
+## II. Bibliografía moderna
+
+- Exposición «Ars Sacra», Múnich 1950, catálogo: véase Boeckler, Albert
+- Exposición «Trésors des Bibliothèques d'Italie IVe-XVIe siècles» (catálogo), París, Bibliothèque Nationale, 1950. — 30 A. 49
+- Exposición «La Vierge dans l'Art français» (catálogo), París 1950. — 94 y A. 210; 208 A. 382
+- Absil, Theodor: Das Sein Gottes in Dantes Göttlicher Komödie. En: Deutsches Dante-Jahrbuch, vol. XVIII, N. F. IX, 1936, S. 148-165. — 68 A. 146; 81 A. 169
+- Alberti, Leon Battista: Della Pittura ... Libri tre. Drei Bücher über die Malerei. Kleinere kunsttheoretische Schriften, editado, traducido, comentado, etc. por Hubert Janitschek. Quellenschriften für Kunstgeschichte, vol. XI, Viena 1877. — 16 A. 12; 89; 100 y A. 220; 114-116 passim, 196; 208 A. 383
+- \*von Allesch, G. Johannes: Die aesthetische Erscheinungsweise der Farben. Berlín 1925. [Publicado también en la revista: Psychologische Forschung, VI, 1925, S. 1-91, 215-281]. — 222; 231; 235; 239/40, 250; 254 A. 439; 262, 263
+- \*von Allesch, G. Johannes: [Reseña de] David Katz, Der Aufbau der Farbwelt. Leipzig 1930. En: Zeitschrift für Aesthetik und allgemeine Kunstwissenschaft, XXVI, 1932, S. 313-314. — 221 A. 394
+- Baeumker, Clemens: Witelo, ein Philosoph und Naturforscher des 13. Jahrhunderts. Münster i. W. 1908. — 56-68 passim; 79-81
+- Baeumker, Clemens: Der Platonismus im Mittelalter. Festrede gehalten in der öffentlichen Sitzung der K. Akademie der Wissenschaften am 18. März 1916. Múnich 1916. — 56 A. 85
+- Baeumker, Clemens: Zur Frage nach Abfassungszeit und Verfasser des irrtümlich Witelo zugeschriebenen Liber de intelligentiis. En: Miscellanea Fr. Ehrle, I. Múnich 1924, S. 87-102. — 63 A. 121
+- Baillet, Louis: Les miniatures du «Scivias» de Sainte Hildegarde conservé à la Bibliothèque à Wiesbaden. En: Monuments Piot, XIX, París 1911, S. 49-149. — 72 A. 152; 73 y A. 155
+- Battke, Heinz: Über Farbe und Raum in der Malerei. En: Das Kunstwerk, III, 1949, S. 33-45.
+- Bauch, Kurt: Die Kunstgeschichte und die heutige Philosophie. En: Martin Heideggers Einfluß auf die Wissenschaften. Berna 1949, S. 88-93. — 18 A. 15
+- Baumgart, Fritz: «Falschspieler» Caravaggios. En: Das Werk des Künstlers, año I, 1939/40, S. 482-524. — 137 A. 291
+- Baur, Ludwig: Das Licht in der Naturphilosophie des Robert Grosseteste. En: Abhandlungen aus dem Gebiete der Philosophie und ihrer Geschichte. Eine Festgabe zum 70. Geburtstag Georg Freiherren von Hertling gewidmet. Friburgo de Brisgovia 1913, S. 41-55. — 56 A. 85; 62 A. 113; 66 A. 129; 67 A. 137, 139, 140; 69 A. 147
+- Bayer, Ramond: Léonard de Vinci et l'Académie platonicienne. En: Résumés des Communications présentées en Section au XIVe Congrès internationale d'Histoire de l'Art 1936. Actes du Congrès, I, S. 96-97 (informe esquemático de la ponencia).
+- Beck, Maria: Zur Herleitung und Verarbeitung der italienischen Motive im Frühwerk Rembrandts. Tesis doctoral Bonn 1949 (mecanografiada). [Sobre la luz, esp. S. 30-33, 142-158]. — 141 A. 297
+- Beenken, Hermann: Das neunzehnte Jahrhundert in der deutschen Kunst. Aufgaben und Gehalte. Versuch einer Rechenschaft. Múnich 1944. — 187 y A. 356
+- von der Bercken, Erich: Untersuchungen zur Geschichte der Farbengebung in der venezianischen Malerei. Parte I. Parchim 1914 (tesis doctoral Friburgo de Brisgovia 1912). — 15 y A. 9; 23 A. 31; 82 A. 172; 121 A. 263
+- von der Bercken, Erich: Über einige Grundprobleme der Geschichte des Kolorismus in der Malerei. En: Münchner Jahrbuch der bildenden Kunst, N. F. V, 1928, S. 311-326. — 209 y A. 384, 244/45 y A. 429
+- von der Bercken, Erich, y Mayer, August L.: Jacopo Tintoretto. Múnich 1923 (capítulo IV: Farbe und Lichtwirkung, S. 109-160). — 134 A. 281
+- \*Berger, Ernst: Goethes Farbenlehre und die modernen Theorien. En: Die Kunst, XXIII, 1911, S. 133-141.
+- \*Bernays, Adolphe: Versuch einer neuen Farbenordnung. En: Vierteljahrsschrift der Naturforschenden Gesellschaft in Zürich, año 82, 1937, S. 161-196. — 203 A. 374; 226; 227 y A. 409 y 412; 229; 230
+- Berstl, Hans: Das Raumproblem in der altchristlichen Malerei. Bonn y Leipzig 1920. — 25 A. 35 y 36
+- Bettini, Sergio: Il Battistero della Cattedrale. En: Felix Ravenna, 3.ª serie, cuaderno 1 (LII), marzo de 1950, S. 41-59. — 49 A. 78
+- \*von Bezold, Wilhelm: Die Farbenlehre im Hinblick auf Kunst und Kunstgewerbe. (1.ª ed. 1874). 2.ª ed., completamente reelaborada y ampliada por W. Seitz. Braunschweig 1921. — 224 y A. 403
+- Birch-Hirschfeld, Karl: Die Lehre von der Malerei im Cinquecento. Roma 1912. — 89 A. 196; 113 A. 242
+- von Bodenhausen, Eberhard: Introducción a: R. A. M. Stevenson, Velasquez. Múnich 1904, S. 1-28. — 120 y A. 261; 141 y A. 297
+- von Bodenhausen, Eberhard: Gerard David und seine Schule. Múnich 1905. (Capítulo V: «Die Farbe» S. 56-65, capítulo VI: «Das Licht» S. 66-75). — 82 A. 172
+- Bodmer, Heinrich: Lodovico Carracci. Burg cerca de Magdeburgo 1939. — 136 y A. 289
+- Bodonyi, Josef: Entstehung und Bedeutung des Goldgrundes in der spätantiken Bildkomposition (Ein Beitrag zur Sinndeutung der spätantiken Kunstsprache). Tesis doctoral Viena 1932 [mecanografiada; copias con idéntica paginación actualmente en el Zentralinstitut für Kunstgeschichte de Múnich y en los Seminarios de Historia del Arte de Colonia y Hamburgo]. — 23 A. 28 y 31, 24 A. 32; 25 A. 35; 28 A. 45; 57 A. 85
+- Bodonyi, Josef: Entstehung und Bedeutung des Goldgrundes in der spätantiken Bildkomposition [publicación abreviada de la tesis doctoral]. En: Archaeologiai Értesítő, XLVI, 1932/33.
+- Boeckler, Albert: Katalog der Ausstellung «Ars Sacra». Kunst des frühen Mittelalters. Múnich 1950. — 22 A. 26; 26 A. 38 y 39; 30 A. 50 y 51; 37 A. 60; 42 A. 68
+- \*Boller (Ernst), Brinkmann (Donald) y Walter (Emil J.): Einführung in die Farbenlehre. Berna 1947 (Sammlung Dalp, vol. 10). — 257 A. 442
+- Borinski, K.: Die Rätsel Michelangelos. 1908. — 57 A. 86
+- \*Bouma, P. J.: Farbe und Farbwahrnehmung. Einführung in das Studium der Farbreize und Farbempfindungen. Edición alemana, Eindhoven 1951. — 225 y A. 404
+- Bousset, Wilhelm: Kyrios Christos. Geschichte des Christusglaubens von den Anfängen des Christentums bis Irenaeus. 2.ª ed., Gotinga 1921. — 56 A. 85; 58 A. 90
+- Bovini, Giuseppe: Guida del Museo Nazionale di Ravenna. Rávena 1951. — 53 A. 81
+- Braunfels, Wolfgang: Nimbus und Goldgrund. En: Das Münster, III, 1950, S. 321-334. — 23 A. 28 y 30; 57 A. 85; 93 A. 207; 99 y A. 219; 100 y A. 221
+- \*Brinkmann, Donald: Psychologie der Farbe. En: Ernst Boller, Donald Brinkmann y Emil J. Walter, Einführung in die Farbenlehre. Berna 1947. — 231 A. 416
+- de Bruyne, Edgar: Etudes d'esthétique médiévale, I, II, III. Brujas 1946. — 56 A. 85, 61 A. 104; 62 A. 110 y 113; 64 A. 127, 66 A. 129, 132 y 133; 67 A. 137, 138, 141, 144; 68 A. 147; 69 A. 147, 70 A. 149; 81 A. 169
+- de Bruyne, Edgar: L'Esthétique du Moyen Age. Lovaina 1947 [resumen de los tres volúmenes de Etudes d'esthétique médiévale de 1946; ya no utilizado por mí].
+- \*Buenten, Gunter: Farbe und Seele; Farben-Erscheinung und Farben-Erleben. Tesis doctoral Bonn 1948 (mecanografiada). [El autor es psicólogo. El trabajo carece de sustancia y se mueve además, en lo que respecta al gusto, en un nivel espantosamente bajo, cfr., por ejemplo, S. 17 arriba]
+- \*Bühler, Karl: Die Erscheinungsweisen der Farben. Jena 1922. — 221; 232 A. 419; 236; 237; 242; 243/44, 253 A. 437; 262
+- \*Bühler, Karl: Gegenbemerkungen (sobre la crítica de David Katz al libro de Bühler «Die Erscheinungsweisen der Farben», Jena 1922). En: Psychologische Forschung, V, 1924, S. 182-188. — 237 A. 424
+- Bultmann, Rudolf: Zur Geschichte der Lichtsymbolik im Altertum. En: Philologus, vol. 97, 1948, S. 1-36. — 56 A. 85; 58 A. 90; 60 A. 99; 66 A. 131
+- Bultmann, Rudolf: Das Evangelium des Johannes. 11.ª ed., Gotinga 1950. — 58 A. 90
+- Cabrol-Leclerq: Dictionnaire d'archéologie chrétienne et de liturgie, Tome V, 1. París 1922. — 34 A. 56; 48 A. 76 a
+- Cabrol-Leclerq: véase también Leclerq
+- Cecchelli, Carlo: [Sobre los discos redondos de San Vitale]. En: Felix Ravenna, 1930, cuaderno XXXV. — 53 A. 81
+- Cecchelli, Carlo: [Sobre los mosaicos de S. Aquilino junto a San Lorenzo en Milán]. En: Calderini, Chierici y Cecchelli: La Basilica di San Lorenzo Maggiore in Milano. Milán s. f. (1952), S. 201-277. — 49 A. 78
+- Cennini, Cennino: Das Buch von der Kunst oder Tractat der Malerei, traducido por Albert Ilg. Viena 1888. — 85; 88 y A. 193, 94 A. 212
+- Chorus, Hildegard: Gesetzmäßigkeiten der Farbgebung in der ottonischen Buchmalerei. Tesis doctoral Colonia 1930. Bonn 1933. — 21 A. 22
+- Coomaraswamy, Ananda K.: Mediaeval Aesthetic. En: Art Bulletin XVII, 1935, S. 31-47 (I. Dionysius the Pseudo-Aeropagite, and Ulrich Engelberti of Straßburg) y XX, 1938, S. 66-77 (II. St. Thomas Aquinas on Dionysius, and a Note on the Relation of Beauty to Truth).
+- \*Cramer, Thea: Über die Beziehung des Zwischenmediums zu den Transformations- und Kontrasterscheinungen. Zeitschrift für Sinnespsychologie, vol. 54, 1922. Reimpresión en: Jaensch y colaboradores, Über Grundfragen der Farbenpsychologie, Leipzig 1930, S. 282-309. — 236/37 y A. 423; 258 y A. 446
+- Curtius, Ernst Robert: Europäische Literatur und lateinisches Mittelalter. Berna 1948. — 65 A. 127
+- Dannenberg, Hildegard: Die farbige Behandlung des Tafelbildes in der altdeutschen Malerei von etwa 1340 bis 1460 unter besonderer Berücksichtigung des Mittelrheins. Tesis doctoral Fráncfort 1926. Impresión: Karag 1929. — 23/24 A. 31; 82 A. 172; 84 A. 181; 93 A. 206; 96 A. 216
+- Deichmann, Friedrich Wilhelm: Frühchristliche Kirchen in Rom. Basilea 1948. — 45 y A. 71
+- Demus, Otto: The Mosaics of Norman Sicily. Londres 1949. — 74 A. 157; 79/80 A. 168 a; 123 A. 266
+- Deschamps, Paul: La peinture murale à l'époque romane. París 1950. Musée National des Monuments français, Guide du Visiteur. — 32 A. 53
+- von Dobschütz, E.: Die Bekehrung des Paulus. En: Repertorium für Kunstwissenschaft, L, 1929, S. 87-111. — 137 A. 290; 143 A. 300
+- Dölger, Franz Joseph: Die Sonne der Gerechtigkeit und der Schwarze. Eine religionsgeschichtliche Studie zum Taufgelöbnis. Münster i. W. 1918. (Liturgiegeschichtliche Forschungen, cuaderno 2). — 78 A. 164
+- Dölger, Franz Joseph: Sol Salutis. Gebet und Gesang im christlichen Altertum. Mit besonderer Rücksicht auf die Ostung in Gebet und Liturgie. Münster i. W. 1920. (Liturgiegeschichtliche Forschungen, cuadernos 4-5). — 78 A. 164
+- Dölger, Franz Joseph: Lumen Christi. Untersuchungen zum abendlichen Licht-Segen in Antike und Christentum. Die Deo-gratias-Lampen von Selinunt in Sizilien und Cuicul in Numidien. En: Antike und Christentum (ed. Dölger), V, Münster i. W. 1936, S. 1-43. — 78 A. 164
+- Dölger, Franz Joseph: Das Sonnengleichnis in einer Weihnachtspredigt des Bischofs Zeno in Verona. Christus als wahre und ewige Sonne. En: Antike und Christentum (ed. Dölger), VI, Münster i. W. 1950, S. 1-56. — 78 A. 165
+- Dölger, Franz Joseph, y Schneider, Alfons Maria: Byzanz. Berna 1952. — 45 A. 71
+- \*Ehrenstein, Walter: Beiträge zur ganzheitspsychologischen Wahrnehmungslehre. Leipzig 1942. — 224 A. 402
+- Engels, Matthias T.: Zur Problematik der mittelalterlichen Glasmalerei. Berlín 1937. — 57 A. 85; 77 A. 163; 185 A. 354
+- von Erffa, Hans Martin Freiherr: Die Verwendung des Glasfensters im frühen deutschen Kirchenbau. Tesis doctoral Múnich 1951 (mecanografiada). — 31 A. 52, 32 A. 54; 33 y 34 A. 56; 46 A. 74; 47 A. 76; 48 A. 77; 76; 78 y A. 168
+- \*Fiedler, Kurt: Das Schwarz/Weiß-Problem. En: «Licht und Farbe», Neue psychologische Studien, II, editado por Felix Krueger y August Kirschmann. Múnich 1926, S. 343-409. — 241 A. 428
+- Filarete: — 117 A. 253
+- Flechsig, Eduard: Die Lichtführung, ein nicht beachtetes Hilfsmittel der Forschung. Zeitschrift für Kunstgeschichte VIII, 1939, S. 41-51. — 89 A. 197
+- Focillon, Henri: Le style monumentale dans l'art de Jean Fouquet. Gazette des Beaux Arts, 78, 1936 I, S. 17-32. — 116 A. 251
+- Francastel, Pierre: Le réalisme de Caravage. Gazette des Beaux Arts, vol. 80, 1938 II, S. 45-62. — 137 A. 291
+- \*Frankl, Paul: Das System der Kunstwissenschaft. Brno y Leipzig 1938. [Contiene, entre otras cosas, en S. 243-263 interesantes exposiciones sobre la teoría del color que, sin embargo, ya no pude incorporar.]
+- Frey, Dagobert: Der Realitätscharakter des Kunstwerkes [versión ampliada del artículo del volumen homenaje a Wölfflin de 1936]. En: D. Frey, Kunstwissenschaftliche Grundfragen. Viena 1946, S. 107-149. — 38 A. 62; 40 A. 64; 57 A. 85; 74-79 passim, 158 A. 318, 173 y A. 336; 183 A. 350
+- Friedlaender, Walter: Nicolas Poussin. Die Entwicklung seiner Kunst. Múnich 1914. — 208 A. 381
+- Friedlaender, Walter: Der antimanieristische Stil um 1590 und sein Verhältnis zum Übersinnlichen. Vorträge der Bibliothek Warburg, 1928/29. Leipzig 1930, S. 214-243. — 143 A. 300
+- \*Frieling, Heinrich: Die Sprache der Farben. Vom Wesen des Lichts und der Farben in Natur und Kunst. Múnich y Berlín 1939. — 227 y A. 411; 228, 230 A. 415
+- Fromentin, Eugène: Die Alten Meister, Belgien-Holland (1876). Traducido al alemán por Eberhard von Bodenhausen. Berlín 1903. — 157 A. 316; 261 y A. 449
+- Ganz, Paul Leonhard: Das Wesen der französischen Kunst im späten Mittelalter (1350-1500). Ein Versuch. Fráncfort del Meno 1938 [sobre el color ante todo S. 25-35, 77-78]. — 83 A. 172
+- Geisberg, Max: Geschichte der deutschen Graphik vor Dürer. Berlín 1939. — 104 A. 230
+- Geyer, Bernhard: véase Überweg(-Geyer), Grundriß der Geschichte der Philosophie, vol. II.
+- Görres, Joseph: — 100 A. 221
+- \*Goethe: Farbenlehre, editado por Günther Ipsen. Leipzig, Insel-Verlag, s. f. (1926/27). [La edición contiene reproducciones de las láminas de color de Goethe, etc.]. — 10 y A. 2; 24; 116; 117 A. 253; 196 A. 366; 208 y A. 383; 231 A. 416
+- Goethe: Farbenlehre, editado por S. Kalischer (1878). En: Hempels Ausgabe, Berlín, s. f., vol. 35/36. — En él, vol. 36, S. 93, la sentencia de Goethe citada por mí en S. 19 y A. 16.
+- \*Goldschmidt, Victor: Farben in der Kunst. Eine Studie. En: Heidelberger Kunstgeschichtliche Abhandlungen, editado por Carl Neumann, vol. IV. Heidelberg 1919.
+- Gombrich, Ernst: (Reseña de) Josef Bodonyi, Entstehung und Bedeutung des Goldgrundes in der spätantiken Bildkomposition, tesis doctoral Viena 1932 [con exposición detallada]. En: Kritische Berichte zur kunstgeschichtlichen Literatur, 1932/33, S. 65-76. — 23 A. 28; 24 A. 32
+- Grabmann, Martin: Des Ulrich Engelberti O. Pr. († 1277) Abhandlung De pulchro, Untersuchungen und Texte. Sitzungsberichte der Bayerischen Akademie der Wissenschaften, Phil.-hist. Klasse, año 1925, 5.ª memoria. Múnich 1926. — 56 A. 85; 64 A. 104; 66 A. 130
+- Graef, Heinz: Wunder des Lichts. Friburgo de Brisgovia 1953. — 19 A. 16 a; 81 A. 171; 126 A. 274
+- Grodecki, Louis: Le vitrail et l'architecture au XIIe et au XIIIe siècles. Gazette des Beaux Arts, VIe période, tome XXXVI, 1949 ², S. 5-24 (aparecido en 1952). — 34 A. 56; 40 A. 64; 41 A. 65; 42 A. 67
+- Gross, Werner: Die abendländische Architektur um 1300. Stuttgart 1948. — 46 A. 73; 85 A. 183; 101 A. 222
+- Guardini, Romano: Der Engel in Dantes Göttlicher Komödie. 2.ª ed., Múnich 1951. — 67 A. 142
+- Haeberlein, Fritz: Grundzüge einer nachantiken Farbenikonographie. En: Römisches Jahrbuch für Kunstgeschichte, III, 1939, S. 75-126. — 52 A. 80
+- Haupt, Gottfried: Die Farbensymbolik in der sakralen Kunst des abendländischen Mittelalters (Ein Beitrag zur mittelalterlichen Form- und Geistesgeschichte). Tesis doctoral Leipzig 1940. Dresde 1941. — 21 A. 24; 23 A. 28 y 31; 25 A. 36; 50/51 A. 80; 57 A. 85; 70 A. 148; 73 A. 154; 116 A. 252
+- Hegel, Georg Wilhelm Friedrich: Vorlesungen über die Aesthetik, capítulo: Die Malerei. En: Hegels Sämtliche Werke, ed. Hermann Glockner, vol. XIV. Stuttgart 1928 [Sobre la luz y el color ante todo S. 23-26 y 63-76]. — 152 A. 309; 167; 196 A. 366, 248 A. 432
+- Hegemann, Hans W.: Giovanni Battista Tiepolo. Berlín 1940. [S. 86-92: Tiepolo en la evolución de la luz en la pintura]. — 163 A. 325
+- Heidegger, Martin: Vom Wesen des Grundes. Halle 1929. — 184 A. 352
+- Heidegger, Martin: Kant und das Problem der Metaphysik. Bonn 1929. — 170 A. 330
+- Heise, Carl Georg: Persönliche Erinnerungen an Aby Warburg. Nueva York 1947. — 52 A. 80 a [Adición: La sentencia «El buen Dios habita en el detalle» se remonta al menos hasta Heinrich Brunn].
+- \*Heiss, Robert, y Hiltmann, Hildegard: Der Farbpyramiden-Test nach Max Pfister. Eine Gemeinschaftsarbeit aus dem Institut für Psychologie und Charakterologie an der Universität Freiburg i. Br. Berna 1951. — 227 A. 412
+- Hellinghaus, O.: Quellen und Forschungen zur Geschichte der Stadt Münster, I. Münster i. W. 1898. — 78 A. 168
+- \*von Helmholtz, Hermann: Optisches über Malerei [reelaboración de conferencias pronunciadas entre 1871 y 1873]. En: Helmholtz, Vorträge und Reden, vol. II. Braunschweig 1884, S. 95-137. — 108 A. 235, 190 A. 357; 221; 222; 235; 242
+- Hempel, Eberhard: Der Realitätscharakter des kirchlichen Wandbildes im Mittelalter. En: Kunstgeschichtliche Studien, editado por Hans Tintelnot, Dagobert Frey zum 23. IV. 1943. Breslavia 1943, S. 106-120. — 74; 75 y A. 159
+- Hempel, Eberhard: (Reseña de) Hans Sedlmayr, Die Entstehung der Kathedrale, 1950. En: Deutsche Literaturzeitung, año 73, 1952, columna 26-33. — 38 A. 62; 74 A. 159
+- \*Hering, Ewald: — 227 A. 408
+- \*Hering, Ewald: Zur Lehre vom Lichtsinne. Sechs Mitteilungen an die K. Akademie der Wissenschaften in Wien. 2.ª impresión, Viena 1878. — 221; 229 y A. 413
+- \*Hering, Ewald: Grundzüge zur Lehre vom Lichtsinne. En: Graefe-Sämisch: Handbuch der gesamten Augenheilkunde, parte I, capítulo 12. Leipzig 1905 y 1907 [a continuación, tirada aparte en forma de libro, Berlín 1920]. — 201; 221; 222; 257 (y 223; 227 y A. 408)
+- Hess, Jacob: The chronology of the Contarelli Chapel. En: Burlington Magazine XCIII, 1951, S. 186-201. — 138 A. 292
+- Hess, Walter: Das Problem der Farbe in den Selbstzeugnissen moderner Maler. Múnich 1953. — 266, pero ya no utilizado por mí.
+- Hetzer, Theodor: Giotto. Seine Stellung in der europäischen Kunst. Fráncfort del Meno 1941. [S. 146-175: «Die Farbe»]. — 83 A. 172; 85 A. 183; 118 A. 256
+- Hetzer, Theodor: Claude Lorrain. Fráncfort del Meno 1947. — 175 y A. 337; 191 A. 359; 194 y A. 364
+- Hetzer, Theodor: Tizian. Geschichte seiner Farbe. 2.ª ed., Fráncfort del Meno 1948. — 19; 83 A. 172; 85 A. 183; 87 A. 191; 117 A. 254; 135 A. 284; 137 A. 290; 141 A. 296; 209 A. 384; 210 y A. 385; 214/15 A. 391
+- Heydenreich, Ludwig Heinrich: Quellenkritische Untersuchungen zu Leonardos Malereitraktat. Ponencia en el 3.er Congreso Alemán de Historiadores del Arte en Berlín, septiembre de 1951. En: Kunstchronik IV, 1951, S. 255-258. — 83 A. 173
+- Hildebrand, Adolf von: — 243
+- Hoffmann, Ernst: Platonismus und Mittelalter. En: Vorträge der Bibliothek Warburg, 1923/24. Leipzig y Berlín 1926, S. 17-82. — 56 A. 85
+- Holtzinger: Die altchristliche Architektur in systematischer Darstellung. Stuttgart 1889. — 48 A. 77
+- \*Huber, Kurt: (Reseña de) Johannes von Allesch, Die aesthetische Erscheinungsweise der Farben. En: Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, XXII, 1928, S. 360-361.
+- Huch, Ricarda: Farbenfenster großer Kathedralen des XII. und XIII. Jahrhunderts. Meisterwerke mittelalterlicher Glasmalerei. 19 láminas en color según fotografías originales. Leipzig 1937. — 37 A. 59; 38 A. 61; 40 A. 64
+- \*Jaensch, E. R.: Die Raumwahrnehmung des Auges. Leipzig 1911. — 236; 237 y A. 424; 238 A. 426
+- \*Jaensch, E. R.: Über impressionistisches Sehen und impressionistische Weltansicht [adición al trabajo de Thea Cramer]. Zeitschrift für Sinnesphysiologie, 54, 1922. Reimpresión en: Jaensch y colaboradores, Über Grundfragen der Farbenpsychologie, Leipzig 1930, S. 310-317. — 258 y A. 444 y 445; 259
+- \*Jaensch, E. R., y colaboradores: Über Grundfragen der Farbenpsychologie, zugleich ein Beitrag zur Theorie der Erfahrung. Leipzig 1930. — 237 A. 424
+- Jamot, Paul: Georges de la Tour. París 1942. — 145 A. 303
+- Jantzen, Hans: — 244-247 y A. 431 (controversia sobre el concepto de doble color superficial); 247/248 A. 432 (plano óptico)
+- Jantzen, Hans: Über Prinzipien der Farbengebung in der Malerei. Conferencia en el Congreso de Estética y Ciencia General del Arte en Berlín, octubre de 1913. Actas del congreso, Stuttgart 1914, S. 322-329. Reimpresión en: Hans Jantzen, Über den gotischen Kirchenraum und andere Aufsätze. Berlín 1951, S. 61-67 [sin las observaciones de la discusión]. — 14; 21 A. 23; 205 y A. 376; 209; 248 A. 432; 249; 250 A. 434
+- Jantzen, Hans: Über den gotischen Kirchenraum. Friburgo de Brisgovia 1928. (Reimpresión en Jantzen: Über den gotischen Kirchenraum und andere Aufsätze, Berlín 1951). — 40 («estructura diáfana»)
+- Jantzen, Hans: Ottonische Kunst. Múnich 1947. — 21 A. 24; 22 A. 27; 23 y A. 29; 25 y A. 34; 26 A. 37; 29 A. 46
+- Isermeyer, Christian Adolf: Philipp Otto Runge. Berlín 1940. — 217 A. 393
+- Kassner, Rudolf: Die Ethik der Teppiche (1900). Primera publicación en: Rudolf Kassner, Motive, Essays. Berlín s. f. — 101/103 y A. 226
+- \*Katz, David: Experimentelle Psychologie und Gemäldekunde. Informe sobre el 5.º Congreso de Psicología Experimental en Berlín, abril de 1912. Leipzig 1912, S. 165-169.
+- \*Katz, David: Psychologisches zur Frage der Farbengebung. Conferencia en el Congreso de Estética y Ciencia General del Arte en Berlín, octubre de 1913. Actas del congreso, Stuttgart 1914, S. 314-321. — 113 A. 243; 221; 242/43
+- \*Katz, David: (Reseña de) Karl Bühler, Die Erscheinungsweisen der Farben, Jena 1922. En: Psychologische Forschung, V, 1924, S. 171-182. — 221 A. 395; 237 y A. 424
+- \*Katz, David: Sammelreferate aus dem Gebiet der Farbenwahrnehmung. En: Psychologische Forschung, XI, 1928, S. 133-156, y XII, 1929, S. 260-278.
+- \*Katz, David: Der Aufbau der Farbwelt. 2.ª ed. completamente reelaborada de: Die Erscheinungsweisen der Farben und ihre Beeinflussung durch die individuelle Erfahrung (1911). Zeitschrift für Psychologie, vol. suplementario 7. Leipzig 1930. — 6; 86 A. 187; 90 y A. 199; 199 A. 370; 221/225, 231-244 passim, 253; 256-258; 260; 261-262
+- Kauffmann, Hans: Rembrandts Bildgestaltung. Ein Beitrag zur Analyse seines Stils. Stuttgart 1922. — 160 A. 319
+- Kauffmann, Hans: Die Farbenkunst des Aert van der Neer. En: Festschrift für Adolph Goldschmidt. Leipzig 1923, S. 106-110. — 150 A. 307, 151 y A. 308
+- Kauffmann, Hans: Jan van Eycks Arnolfinihochzeit. En: Geistige Welt, IV, 1950, S. 45-53. — 122 A. 264
+- Keiser, Herbert Wolfgang: Die deutsche Hinterglasmalerei. Múnich 1937. — 101 A. 225
+- \*Kirschmann, August: Über das Kolorit. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, II, 1907, S. 25-45. — 263 A. 453
+- Kittel: Wörterbuch zum Neuen Testament, II, 1935, S. 286-318 (artículo «dynamis», redactado por Grundmann). — 58 A. 89
+- Kittel: Wörterbuch zum Neuen Testament, III, 1938, S. 894 (artículo «Kosmos», redactado por Sasse). — 74 A. 156
+- Klein, Adalbert: Farbe in der Malerei. 2.ª ed. mejorada, Wurzburgo 1944 [carente de sustancia, pero con un buen índice de la bibliografía sobre el ámbito del color]. — 15 A. 10; 19 y A. 17
+- Kommerell, Max: Schiller als Gestalter des handelnden Menschen. Fráncfort del Meno 1934. — 184 A. 353
+- Kömstedt, Rudolf: Vormittelalterliche Malerei. Augsburgo 1929. — 25 y A. 35; 46 A. 73
+- Krebs, Engelbert: Meister Dietrich (Theodoricus Teutonicus de Vriberg). Sein Leben, seine Werke, seine Wissenschaft. Münster 1906. — 69 A. 147
+- Krücke, Adolf: Zwei Beiträge zur Ikonographie des frühen Mittelalters. En: Marburger Jahrbuch für Kunstgeschichte, X, 1937, S. 1-36 (en él, II.: Über einige angebliche Darstellungen Gott-Vaters im frühen Mittelalter, S. 5-36). — 76 A. 160
+- Landsberger, Franz: Die künstlerischen Probleme der Renaissance. Halle 1922. — 89 A. 195; 116 A. 251
+- Lange, Julius: Ein Blatt aus der Geschichte des Kolorits (1893). En: Julius Lange's Ausgewählte Schriften (1886-1897), II. Estrasburgo 1912, S. 129-150. — 23 A. 28 y 31; 24 A. 33; 38 y A. 61; 100 A. 221
+- Leclerq, H.: Fenêtre. En: Cabrol-Leclerq, Dictionnaire d'archéologie chrétienne et de liturgie, vol. V I. París 1922, col. 1357-1363 (9 figuras). — 48 A. 76 a.
+- Lehmann-Brockhaus, Otto: Schriftquellen zur Kunstgeschichte des 11. und 12. Jahrhunderts für Deutschland, Lothringen und Italien. Berlín 1938. — 33 A. 56; 68 A. 147; 78 A. 167
+- Leidinger, Georg: Meisterwerke der Buchmalerei. Múnich 1920. — 26 A. 38; 35 A. 58
+- Leonardo da Vinci: Das Buch von der Malerei. Editado, traducido y comentado por Heinrich Ludwig. En: Eitelbergers Quellenschriften für Kunstgeschichte, vols. XV-XVII. Vols. I-II: texto, vol. III: comentario. Viena 1882. — 10 y A. 3; 83-85 passim, 86 A. 187; 90; 109-114 passim; 115 A. 250; 116; 117 A. 253; 120 y A. 260; 196; 207; 208 A. 383
+- Leonardo da Vinci: Das Buch von der Malerei, Neues Material, editado por Heinrich Ludwig. Stuttgart 1885. — 83 A. 117
+- Liebeschütz, Hans: Das allegorische Weltbild der Heiligen Hildegard von Bingen. Studien der Bibliothek Warburg, vol. XVI. Leipzig y Berlín 1930. — 74 A. 155
+- Lomazzo, Giovanni Paolo: Trattato dell'arte della pittura, scoltura e architettura. Milán 1585. — 89 y A. 196; 112 A. 242
+- López-Rey, José: El Greco's Baroque light and form. En: Gazette des Beaux Arts, vol. 85 1943 ², S. 73-88
+- Lorenzetti, Giulio: San Marco. Venecia 1952. Tirada aparte de: Lorenzetti, Venezia e il suo estuario. — 44 A. 69
+- Ludwig, Heinrich: véase Leonardo, Buch von der Malerei
+- Mänz, Harry: Die Farbgebung in der italienischen Malerei des Protobarock und Manierismus. Versuch einer Stiluntersuchung. Tesis doctoral Múnich 1933. Berlín 1933. — 15/16 y A. 10 y 13; 40 A. 64; 82 A. 172; 95 A. 215; 103 A. 228; 118 A. 257; 134 A. 281 y 283; 149 A. 306; 161 A. 321, 206 A. 378; 208 A. 383; 245 A. 429, 247 A. 430 y 432
+- \*Marty, Anton: Die Frage nach der geschichtlichen Entwicklung des Farbensinnes. Leipzig 1878, Viena 1879.
+- Meder, Joseph: Die Handzeichnung. Ihre Technik und Entwicklung. 2.ª ed. mejorada, Viena 1923. — 112/13 A. 242; 152 A. 310
+- Meiss, Millard: Light as form and symbol in some fifteenth-century paintings. En: Art Bulletin XXVII, 1945, S. 175-181. — 86 A. 188; 130 A. 277
+- Meyer, Peter: Europäische Kunstgeschichte. II. Von der Renaissance bis zur Gegenwart. Zúrich 1948. — 134 A. 283
+- Michalski, Ernst: [Sobre la iluminación y la luminosidad propia en el manierismo, ¿hacia 1930?]. — 133 A. 280
+- Mortet, Victor, y Deschamps, Paul: Recueil de textes relatifs à l'histoire de l'architecture et à la condition des architectes en France, au Moyen-Age, XIIe-XIIIe siècles. París 1929. — 77 A. 162
+- Moser, Ludwig: Vormittelalterliche Malerei. En: Kritische Berichte zur kunstgeschichtlichen Literatur, 1930/31, S. 58-64. — 65 A. 128
+- Münz, Ludwig: (Reseña de) Arthur von Schneider, Caravaggio und die Niederländer. En: Kritische Berichte zur kunstgeschichtlichen Literatur, VI, 1937, S. 60-68. — 137 A. 291; 141 A. 296
+- N. N. [¿Giovanni Mensini?]: I vetri dei monumenti Ravennati. En: Felix Ravenna, 3.ª serie, cuaderno 4 (LV), abril de 1951, S. 63-66. — 53 A. 81
+- Neumann, Carl: Rembrandt. Berlín y Stuttgart 1902. — 160 A. 319
+- Neuß, Wilhelm: Die Kunst der alten Christen. Augsburgo 1926. — 46 A. 75
+- Nordström, Carl-Otto: Ravennastudien. Estocolmo 1953. — 49 A. 78
+- Oertel, Robert: Die Frühwerke des Masaccio. En: Marburger Jahrbuch für Kunstwissenschaft, vol. VII, 1933, S. 191-289. — 89 y A. 198
+- Oertel, Robert: Neapolitanische Malerei des 17.-19. Jahrhunderts. En: Pantheon XXII, 1938, S. 225-232. — 142 A. 298 [Caravaggio]
+- Oertel, Robert: Wende der Giotto-Forschung. Zeitschrift für Kunstgeschichte, XI, 1943/44, S. 1-27. — 86 A. 186; 95 A. 214
+- Oidtmann, Heinrich: Geschichte der Glasmalerei. Colonia 1898. — 38 A. 62
+- Oidtmann, Heinrich: Die rheinischen Glasmalereien vom 12. bis zum 16. Jahrhundert. Düsseldorf, vol. I, 1912, II, 1929. — 33 A. 56; 37 A. 59; 47 A. 76; 48 A. 76 a
+- Ortega y Gasset: 10 y A. 4
+- \*Ostwald, Wilhelm: — 21 A. 22; 223; 226 A. 405; 231 A. 415
+- \*Ostwald, Wilhelm: Die Farbenfibel. 1917.
+- \*Ostwald, Wilhelm: Die Harmonie der Farben. Leipzig 1918.
+- \*Ostwald, Wilhelm: Einführung in die Farbenlehre. Leipzig 1919.
+- \*Ostwald, Wilhelm: Die Farbenlehre. I, II. Leipzig 1918 y 1919.
+- \*Ostwald, Wilhelm: Farbenatlas. — 231 A. 415
+- Paatz, Walter: Von den Gattungen und vom Sinn der gotischen Rundfigur. Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Phil.-hist. Klasse, año 1951, 3.ª memoria. Heidelberg 1951. — 65 A. 127
+- Pacht, Otto: Gestaltungsprinzipien der westlichen Malerei des 15. Jahrhunderts. En: Kunstwissenschaftliche Forschungen, vol. II, Berlín 1933, S. 75-100. — 248 A. 432
+- Panofsky, Erwin: «Idea». Ein Beitrag zur Begriffsgeschichte der älteren Kunsttheorie. Leipzig y Berlín 1924. — 57 A. 85; 64 A. 127
+- Panofsky, Erwin: Zum Problem der Beschreibung und Inhaltsdeutung von Werken der bildenden Kunst. En: Logos XXI, 1932, S. 103-119. — 167 A. 326; 170 A. 330
+- Panofsky, Erwin: Abbot Suger on the Abbey Church of St. Denis and its art treasures (edited, translated and annotated). Princeton 1946. — 57 A. 85; 67 A. 147; 70 A. 150
+- Pariset, François-Georges: Georges de la Tour. París 1948. — 145 A. 303
+- Pevsner, Nikolaus, y Grautoff, Otto: Barockmalerei in den romanischen Ländern, parte I: Die italienische Malerei ... (Pevsner), parte II: Die Malerei ... in Frankreich und Spanien (Grautoff). Handbuch der Kunstwissenschaft. Wildpark-Potsdam 1928. — 137 y A. 290
+- Pfuhl, Ernst: Malerei und Zeichnung der Griechen, vols. I-III. Múnich 1923. — 25 A. 35; 112 A. 241
+- Reitzenstein, Richard: Die hellenistischen Mysterienreligionen. 3.ª ed., Leipzig y Berlín 1927.
+- Reschke, Christa Maria: Das Licht in der Reproduktionsgraphik nach Raphael. Trabajo de seminario de Hamburgo, verano de 1951 (manuscrito). — 193 A. 362
+- Richter, Henry: Day-light, a recent discovery in the art of painting. Londres 1817. — 195 A. 364 a
+- \*Richter, Manfred: Grundriß der Farbenlehre der Gegenwart. Dresde y Leipzig 1940. — 223 A. 401; 227 A. 410; 230 A. 415; 236 A. 422; 257/58 A. 443; 259 A. 447
+- Riegl, Alois: Die spätrömische Kunstindustrie. Viena 1901, nueva edición Viena 1927. — 25 y A. 35
+- Riegl, Alois: Das holländische Gruppenporträt (1902), nueva edición Viena 1931. — 14; 247 y A. 432
+- Rilke, R. M.: — 117 A. 255
+- Roosen-Runge, Heinz: Die Gestaltung der Farbe bei Quentin Metsys. Múnich 1940. — 15 A. 10; 83 A. 172; 87 A. 191; 118 A. 256; 119 A. 259; 121 A. 263; 122 A. 265; 123 A. 268
+- Roth, Alfred: Die Gestirne in der Landschaftsmalerei des Abendlandes. Berner Schriften zur Kunst, III. Berna 1945. — 123 A. 267
+- \*Rubin, Edgar: Visuell wahrgenommene Figuren. Copenhague 1921. — 252 y A. 435
+- Ruegg, August: Die Jenseitsvorstellungen vor Dante und die übrigen literarischen Voraussetzungen der «Divina Commedia». Ein quellenkritischer Kommentar. Vol. I: Die Vorgeschichte der Divina Commedia Dantes. Vol. II: Das Verhältnis Dantes zu seinen Quellen. Einsiedeln, Colonia 1945. — 68 A. 146
+- Rumpf, Andreas: Diligentissime mulieres pinxit. En: Jahrbuch des Deutschen Archäologischen Instituts, vol. 49, 1934, S. 6-23. [Sobre la luz de la imagen en la Antigüedad]
+- \*Runge, Philipp Otto: Farben-Kugel oder Construction des Verhältnisses aller Mischungen der Farben zu einander, und ihrer vollständigen Affinität, mit angehängtem Versuch einer Ableitung der Harmonie in den Zusammenstellungen der Farben. Hamburgo 1810. — 170; 223; 226 A. 407
+- Runge, Philipp Otto: Hinterlassene Schriften. Editado por su hermano Daniel Runge, vols. I y II. Hamburgo 1840, 1841. [Sobre el color y la luz, I, S. 17, 58/59, 77-82, 84-170, II, S. 434, 506-510]. — 19 y A. 18; 196 A. 366; 197 A. 367; 217 A. 393
+- Ruskin, John: — 195 A. 364 a
+- Ruskin, John: Modern painters, vol. IV. 2.ª ed., Londres 1892 (parte V, capítulo III: «Of Turnerian light», escrito en 1856). — 236 A. 421 a
+- Sauer, Joseph: Symbolik des Kirchengebäudes und seiner Ausstattung in der Auffassung des Mittelalters. 2.ª ed. ampliada, Friburgo de Brisgovia 1924. — 78 A. 164
+- Schlosser, Julius von: Die Kunstliteratur. Ein Handbuch zur Quellenkunde der neueren Kunstgeschichte. Viena 1924. — 64 A. 127
+- Schmidt, H.: Die Farbenlehre Ph. O. Runges und seine Bildgestalt. Tesis doctoral Kiel 1924. [Mecanografiada; único ejemplar completo en el Seminario de Historia del Arte de la Universidad de Kiel].
+- \*Schmidt, J. Heinrich: Zur Farbenlehre Goethes. Zeitschrift für Kunstgeschichte, I, 1932, S. 109-124.
+- Schmitz, Hermann: Bildteppiche. Berlín 1919. — 103 A. 227
+- Schneider, Alfons Maria: Die Hagia Sophia. Berlín 1939. — 45 A. 70
+- Schneider, Alfons Maria: véase Dölger y Schneider, Byzanz
+- Schneider-Jena, Friedrich: Dante, sein Leben und sein Werk. 4.ª ed. nuevamente ampliada, Weimar 1947. — 67 A. 142
+- Schöne, Wolfgang: Die Madrider Teppiche in Genf. Deutsche Allgemeine Zeitung, 6 de agosto de 1939. — 104 A. 229
+- \*Schopenhauer, Arthur: Über das Sein und die Farben. 1.ª ed., Leipzig 1816. 2.ª ed. modificada, Leipzig 1854. En: Schopenhauers Sämtliche Werke, editado por Paul Deussen, vol. VI. Múnich 1923, S. 3-56 (1.ª ed.) y S. 115-210 (2.ª ed.).
+- Schudt, Ludwig: Caravaggio. Viena 1942. — 138 A. 292; 140 A. 294
+- Schüller-Piroli: 2000 Jahre St. Peter. Olten 1952. — 46 A. 74
+- Schweitzer, Bernhard: Gedanken zur Bewertung der römischen Kunst. En: Neue Beiträge deutscher Forschung, Wilhelm Worringer zum 60. Geburtstag. Königsberg 1943. — 50 y A. 79
+- Sedlmayr, Hans: (Informe sobre) G. Johannes von Allesch, Die ästhetische Erscheinungsweise der Farbe, Berlín 1925. En: Kritische Berichte zur kunstgeschichtlichen Literatur, año 1931/32, S. 214-224. [Informe detallado]. — 222 A. 396; 239 A. 427; 263
+- Sedlmayr, Hans: Die Entstehung der Kathedrale. Zúrich 1950. — 38 A. 62; 40 A. 64; 42 A. 66 y 67; 57 A. 85; 100 A. 221; 101 A. 224; 175 A. 338; 183 A. 350; 191 A. 361
+- von Seidlitz, Woldemar: Über Farbengebung. Stuttgart y Berlín 1900. — 121 A. 263; 150 A. 307
+- Siebenhüner, Herbert: Über den Kolorismus der Frührenaissance, vornehmlich dargestellt an dem «trattato della pittura» des L. B. Alberti und an einem Werke des Piero della Francesca. Tesis doctoral Leipzig 1935. Schramberg 1935. — 16 A. 12; 82 A. 172; 88/89; 114/115; 116 A. 253; 119 A. 259; 122 A. 264; 126 A. 274; 207 A. 380; 208 A. 383
+- Simmel, Georg: Rembrandt, ein philosophischer Versuch. 2.ª ed., Leipzig 1919 (1.ª ed. 1916). — 15 y A. 8; 141 A. 297; 157 A. 316; 160 A. 319; 162 y A. 324
+- Sjöblom, Axel: Die koloristische Entwicklung in der niederländischen Malerei des 15. und 16. Jahrhunderts. Berlín 1928. — 83 A. 173
+- Speiser, Andreas: Das Raumende und das Jenseits. Dante. En: Speiser, Klassische Stücke der Mathematik. Zúrich y Leipzig 1925, S. 53-58. — 68 A. 146
+- Stechow, Wolfgang: Ikonographisches und Methodisches zu Caravaggio. Zeitschrift für bildende Kunst, N. F. 41, 1931/32, S. 194-199. — 137 A. 291
+- \*Steinfels, Wilhelm: Farbe und Dasein. Grundzüge zu einem symbolischen Weltbild. Jena 1926. — 226 A. 405
+- Stengel, Walter: Eine Freilicht-Prophezeiung. En: Kunst und Künstler, IV, 1905/06, S. 204-210. — 195 A. 364 a
+- \*Sterzinger, Othmar: Die Gemäldeoptik des inneren Auges. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, XXIV, 1930, S. 310-317. — 250 A. 434
+- Strauss, Ernst: Untersuchungen zum Kolorit in der spätgotischen deutschen Malerei (ca. 1460 bis ca. 1510) an Beispielen der schwäbischen, fränkischen und bayerischen Schule. Tesis doctoral Múnich 1927. Múnich 1928. — 14 y A. 7; 82 A. 172; 107 A. 234; 247 A. 432; 254 A. 438
+- Tikkanen, Johann Jakob: Studien über die Farbengebung in der mittelalterlichen Buchmalerei. Helsingfors 1933. — 22 A. 27; 23 A. 28 y 31; 29 A. 48; 52 A. 80; 116 A. 252
+- Töwe, Christian: Die Formen der entwickelnden Kunstgeschichtsschreibung. Zugleich ein Beitrag zur Deutung des Entwicklungsbegriffs. Berlín 1939. — 17 y A. 14
+- von Tschudi, Hugo: — 195 A. 364 a
+- Ueberwasser, Walter: Deutsche Architekturdarstellung um das Jahr 1000. En: Festschrift für Hans Jantzen, Berlín 1951, S. 45-68. — 28 A. 45
+- Underhill, Evelyn: Mystik; eine Studie über die Natur und Entwicklung des religiösen Bewußtseins im Menschen. Traducido del inglés por Helene Meyer-Franck y Heinrich Meyer-Benfey. Múnich 1928. — 60 A. 99
+- \*Utitz, Emil: Kritische Vorbemerkungen zu einer ästhetischen Farbenlehre. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, III, 1908, S. 337-360.
+- \*Utitz, Emil: Grundzüge der ästhetischen Farbenlehre. Stuttgart 1908.
+- Valla, Laurentius (1407-57): — 61 A. 104
+- Verbeek, Albert: Schwarzrheindorf. Die Doppelkirche und ihre Wandgemälde. Düsseldorf 1953. — 79 A. 168 a
+- Viollet-le-Duc, M.: Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle. Vol. V (artículo «fenêtre»), París 1868. — 34 A. 56
+- Vossler, Karl: Die Göttliche Komödie. 2.ª ed., Heidelberg 1925. — 67 A. 142
+- Waetzoldt, Stephan: Philipp Otto Runges «Vier Zeiten». Tesis doctoral Hamburgo 1951 (mecanografiada). — 217 A. 392
+- \*Waetzoldt, Wilhelm: (Reseña de) Emil Utitz, Grundzüge der ästhetischen Farbenlehre, Stuttgart 1908. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, IV, 1909, S. 277 a 186. [Contiene, además de la reseña, exposiciones propias de Waetzoldt sobre el tema de la «vinculación entre la consideración de los fenómenos cromáticos como vivencias psíquicas y la consideración del color como medio de configuración artística»: S. 281-286].
+- von Waldburg-Wolfegg, Johannes Graf: Lukas Moser. Berlín 1939. — 98 A. 218
+- Wallach, Robert Wolfgang: Stil. Wie wurde und wird dies Wort angewendet und was bedeutet es? Ein Beitrag zur Klärung ästhetischer Terminologie. Tesis doctoral Wurzburgo 1919. Múnich 1920. — 186 A. 355
+- Warburg, Aby: — 52 y A. 80 a. [Adición: La sentencia citada de Aby Warburg «El buen Dios habita en el detalle» se remonta, según averiguaciones de mi discípulo Eckart v. Borries, al menos hasta Heinrich Brunn]
+- Weise, Georg: Italien und die geistige Welt der Gotik. Halle 1939. — 183 A. 350
+- \*Weissenborn, Fritz: Die Lage der Qualitäten im Farbenkreis und ihre Komplementärverhältnisse, nach der Schwellenmethode untersucht. En: Licht und Farbe; Neue psychologische Studien, II, editado por Felix Krüger y August Kirschmann. Múnich 1926, S. 309-342. — 224 A. 403
+- Wentzel, Hans: Meisterwerke der Glasmalerei. Berlín 1951. — 41 A. 65
+- Wentzel, Hans: Die ältesten Farbfenster in der Oberkirche von S. Francesco zu Assisi und die deutsche Glasmalerei des XIII. Jahrhunderts. En: Wallraf-Richartz-Jahrbuch, XIV, 1952, S. 45-72. — 33 A. 56
+- \*Wessely, Karl: Goethes und Schopenhauers Stellung in der Geschichte der Lehre von den Gesichtsempfindungen. Berlín 1922.
+- \*Wessely, Karl: Welche Wege führen noch heute zu Goethes Farbenlehre? En: Goethe als Seher und Erforscher der Natur, editado por Johannes Walther, Halle 1930, S. 157-184. — 223 A. 399
+- Wetter, Gillis P.: Phos, eine Untersuchung über hellenistische Frömmigkeit, zugleich ein Beitrag zum Verständnis des Manichäismus. Uppsala-Leipzig 1915. — 56 A. 85; 58 A. 90; 66 A. 131
+- Wind, Edgar: — 167 A. 326
+- Wölfflin, Heinrich: — 199 A. 370
+- Wölfflin, Heinrich: Die Kunst Albrecht Dürers. 1.ª ed., Múnich 1905. — 105 A. 233
+- Wulff, Oskar: Tizians Kolorit in seiner Entfaltung und Nachwirkung. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, XXXI, 1937, S. 117-142, 225-243. — 118 A. 257; 137 A. 290
+- Zinn, Ernst: — 173 A. 335; 183 A. 351
+- Zola, Emile: Mes haines, sección «Proudhon et Courbet». En: Œuvres complètes, volumen «Mes haines». París s. f. (1928). — 198 y A. 369
+

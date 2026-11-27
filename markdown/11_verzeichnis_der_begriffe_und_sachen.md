@@ -1,0 +1,930 @@
+# Verzeichnis der Begriffe und Sachen
+
+## Vorbemerkung
+
+Ein Stern (\*) vor einem Wort oder Begriff bedeutet, daß dieses Wort (Begriff) als Stichwort ins Register aufgenommen ist und an seiner Stelle im Alphabet nachgeschlagen werden kann. Einfache Zahlen verweisen auf die Seiten meiner Abhandlung, Zahlen mit einem davorgesetzten großen A auf die Nummern der Anmerkungen. Kursiv gedruckte Zahlen (also die im Druckbild kleiner erscheinenden Zahlen) sollen die betreffenden Stellen hervorheben. Demnach bedeuten z. B.:
+
+a) 14; 160-178 = Text Seite 14 und besonders Text Seite 160-178.
+
+b) 151 A. 308 = Anmerkung 308 auf Seite 151.
+
+c) 143 u. A. 297 = Seite 143 (Text) und Anmerkung 297 ebenda.
+
+- Abbild: 58
+- Abbildungen: s. \*Reproduktionen, \*Photographien
+- Adaptation, farbige: 257 A. 443
+- Äquivalenz: 71; 106; 178
+- Ästhetische Erscheinungsweise der Farben: s. \*Farbe/Erscheinungsweisen
+- Aggregatzustand, Farbe als A. des Lichts (Münz): 15
+- Alltagslicht: 191
+- Analogie, analog: 12; 58; 62; 64; 70; 71; 80; 106; 117 A. 254
+- Antikes Bildlicht: s. \*Licht/Antike Malerei
+- Appliziertes Licht (Körperlicht): 83/84 u. A. 174, 179 (Begriff Leonardos)
+- Architektur (Raumverkürzung durch farbiges Standortlicht): 257
+- Arten des Leuchtlichts: s. \*Licht/Leuchtlichtarten
+- Atelierlicht: 133; 138; 141 A. 297
+- Auftrittsweisen des Lichts: s. \*Licht/Auftrittsweisen
+- Aufmerksamkeit: s. \*Wechsel im Aufmerksamkeitsakt
+- Auge, farbige Umstimmung des: 257 A. 443
+  - psychische Gestimmtheit: 199 A. 370; 260
+  - Augengrau, subjektives: 232; 233
+- Ausdruckswert der Farbe: s. \*Farbe/Werte
+- Ausgeprägtheit der Farbe: 233; 257 (Änderung bei herabgesetzter Beleuchtung)
+- Außenraumlicht: 133 A. 279
+- Ausstrahlung: s. \*Emanation
+- Auszehrung der Bildfarben (Manierismus): 134 A. 281; 135 A. 284
+- Bedeutungswerte der Farben: s. \*Farbe/Werte (Ausdruckswert)
+- Beleuchtung und Farbe (Verhältnis): 14; 15; 235/236, 241, 242 f.; 249
+  - „normale" Beleuchtung: 223; 256; 264
+  - tonfreie Beleuchtung: 256/257, 264
+  - buntfarbige Beleuchtung: 199 A. 370; 256, 257-259; 264/265
+- Beleuchtung (Erleuchtungsweise) des leeren Raumes: 86 A. 187; 236-239, 241, 258/259
+- Beleuchtungsarten in der Malerei (s. a. \*Licht/Leuchtlichtarten): 242/243 (Katz)
+- Beleuchtungseindruck: 235/236, 241; 242; 249; 255
+- Beleuchtungsfarbe: 113; 118 u. A. 257, 200; 207; 235/236, 241; 249; 254
+- Beleuchtungslicht (s. a. \*Fremdlicht): 14 (Begriffsbildung); 15; 16; 81; 82-106 passim (14./15. Jh.); 84 u. A. 178 (Begriff Leonardos); 109-119 (grundsätzlich); 119-132 passim (15./16. Jh.); 132 (elementares B.); 132-135 (16. Jh.); 135-166 passim (17./18. Jh.), bes. 143, 166; 196 u. 209 (Ende); 211 u. A. 389; 215
+  - und Farbe (Verhältnis): 147, 206-208, 242/243; 249
+- Beleuchtungslichtrelief (s. a. \*Modellierung): 85
+- Bildfläche: s. \*Malgrundfläche
+- Bildgröße (Unterschied zwischen großen und kleinen Bildern): 108 u. A. 235
+- Bildgrund: s. u. \*Grund
+- Bildgegenstand (-darstellung, -inhalte) und Licht/Farbe (Verhältnis): 148; 242
+- Bildlicht, als ausschließlich künstlerisches Phänomen: 18 u. 252
+  - im eigentlichen Sinne: 12; 14 (Begriffsbildung); 17; 70; 71 A. 151, 135 (Manierismus); 136 (Caravaggio); 158 (Rembrandt); 249
+  - und Kolorit: 147, 206-208, 242/243, 249
+  - und Lichtquelle/Leuchtlicht (Zusammenhang): s. u. \*Lichtquelle
+  - und Maltechnik: 130, 145-147 u. A. 304
+  - und Naturlicht (Beziehung im MA.): 74-79 u. A. 161a, 168a
+  - und Standortlicht (reziprokes Verhältnis): 49; 88
+  - weltlicher Darstellungen: 163
+- Bildlichtfigur (Leuchtlichtdreieck): 168-171, 181; 188-190
+- Bildraum: s. u. \*Raum
+- Bildteppiche (Bildwirkerei): 101-104
+- Bildwert der Farbe (= Wirkungsform, Bühler): 243
+- Braun: s. u. \*Farbe/Einzelne Farben
+- Brillen: 260 A. 448 (Standortlichtbrillen); 265 A. 456 (Brillenglas)
+- Brokate (Goldbrokate): 95/96 u. A. 216
+- Buchmalerei (s. a. \*Federzeichnungsstil)
+  - Byzantinisch: 20 A. 20; 22 A. 26; 52 A. 80
+  - Frühchristlich: 25 A. 36; 52 A. 80
+  - Karolingisch: 24/25; 52 A. 80; 91/92
+  - Ottonisch: 20-28, 29 A. 46; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 166; 205; 206; 251-253
+  - Romanisch: 28-31; 36 u. A. 58; 71-73; 91/92; 115; 206
+  - 13. Jahrh.: 37 u. A. 60; 42 A. 68
+  - 14. und 15. Jahrh.: 92; 94; 98 u. A. 218 Absatz 2; 122 A. 264
+  - und Glasmalerei (Beziehung): 37 u. A. 60; 92
+  - und Raumbegriff: 25-26; 28 A. 45; 36 A. 58
+  - und Standortlicht: 35/36 A. 58; 256
+- Bündelung des Lichts: 110-111 (grundsätzlich); 119; 132 (16. Jh.); 136/137 u. 144/145 (Caravaggio); 149; 150; 156 (Rembrandt)
+- Buntheit: 199; 202; 203; 204; 207; 209/210; 225; 227-230; 256/257; 263; 265 A. 454
+- Butzenscheiben: 36 A. 58
+- Changeant (im Manierismus): 134 A. 281
+- circulus non vitiosus: 167 A. 326
+- Darstellung der Erscheinungsweisen der Farbe in der Malerei: 243; 244; 255 A. 441
+  - von Lichtmotiven im MA.: 22 A. 26; 123 u. A. 266; 128; 130 A. 277
+- Darstellungswert der Farbe: s. \*Farbe/Werte
+- Diaphane Struktur: 39; 40 A. 64; 41; 251
+- „Diaphane Struktur mit autophanem Licht": 40 u. A. 64 (Begriffsbildung); 92; 100
+- Diapositive, farbige: 210 A. 387
+- Druckgraphik: s. \*Graphik
+- Dualismus Licht/Finsternis (Licht und Dunkel): 22; 60 A. 99; 84 (Leonardo); 85; 109; 115; 132 (15./16. Jh.); 141 (Caravaggio); 144 (Caravaggio-Folger); 157/158 u. A. 316 (Rembrandt); 161 (18. Jh.); 182 (Sinnfrage); 199 u. 211 (Impressionismus); 206 (16./18. Jh.); 200, 210, 211 (20. Jh.)
+- Dunkel (Dunkelheit, s. a. \*Finsternis)
+  - Darstellung (Nachtlicht): s. \*Nacht
+  - Dunkle Farbtöne im MA.: 21-22 u. A. 26; 29
+  - als Lichtwert im MA.: 21-22; 30
+  - Eigendunkel (Dunkelwert des Lichts im MA.): 22 (Begriffsbildung); 30; 31; 60 A. 99
+  - Sendedunkel: 22 (Begriffsbildung); 30; 32
+  - Dunkelllicht (Neuzeit): 140, 142 (Caravaggio); 156/157 u. A. 316 (Rembrandt, Caravaggio); 161 (18. Jh.)
+  - \*Helldunkel
+  - Göttliches Dunkel (Dionysius Areopagita): 60 A. 99
+- Durchkreuzung (der Beziehung Bildwelt/Betrachter durch den Lichteinfall): 11/12 (Signorelli, Begriffsbildung); 87 (15. Jh.); 142 (Caravaggio); 165 (Tiepolo); 180 (Sinnfrage)
+- Durchsichtige Oberflächen- und Flächenfarben: s. \*Farbe/Erscheinungsweisen
+- δύναμις (Dynamis): 58 u. A. 89, 90
+- Ebene, optische: s. \*Optische Ebene
+- Edelsteine: 68 u. A. 147; 70 A. 148; 118 A. 256
+- Eigendunkel (Dunkelwert des Lichts im MA.): 22 (Begriffsbildung); 30; 31; 60 A. 99
+- Eigenfarbe (Eigenwertfarbe): 30; 31; 206
+- Eigenglanz (s. a. \*Goldglanz, \*Glanz): 24 (Begriffsbildung); 27; 28; 29; 31; 39; 43/44; 93; 184/185; 206
+- Eigenglanzfarblicht (Kathedralfenster): 39 (Begriffsbildung); 42 A. 68; 55 A. 84; 101; 178
+- Eigenlicht: 12 (Begriffsbildung); 16; 20-55 passim; 50 (Entstehung); 55 u. 70/71 (Sinnfrage); 78 (Verhältnis E. Malerei / E. Glasfenster); 85/86 (um 1400); 82-106 passim (14./15. Jh.); 115; 120; 128; 135 u. A. 284; 166; 171 u. A. 331; 176; 178; 179; 181; 182; 184/185; 200; 205; 206; 210 u. A. 387; 215; 253; 260
+  - der Farbe (s. a. u. \*Licht und Farbe): 15 (Mänz); 113; 118; 206 A. 378 (Mänz)
+  - und Farbe (Verhältnis): 205/206
+- Eigenleichtigkeit des Standortlichts: 45; 48
+- Eigenwert der Farbe: s. \*Farbe/Werte
+- Einschmelzung und Verschmelzung von Lichtarten (s. a. \*Licht/Verbindung der Lichtarten): 147/148 (G. de la Tour); 149, 150, 152 u. A. 310 (17. Jh.); 154/155 (17. Jh.); 156-160 u. A. 316 (Rembrandt); 162, 165 (18. Jh.); 171
+- Elementarwert der Farbe (s. a. \*Lokalfarben): 85
+- Elemente, vier: 63; 116 A. 253
+- Emanation
+  - Begriff der Scholastik: 58; 61; 63; 71; 182
+  - „der Kraft nach": 58; 71; 118; 182; 184; 185
+  - „der Substanz nach": 58 (Lichtmetaphysik); 158 (Rembrandt); 182; 185
+  - Emanation (Ausstrahlung) der Farbe: 118; 135; 199; 200; 219; 250; 253; 261; 262
+  - Bildlicht als E. (Ausstrahlung) des Leuchtlichts: 127/128; 149; 152; 158
+  - Farbe als E. (Ausstrahlung) des Leuchtlichts: 208
+- Empyreum: 67-68, 73 A. 154
+- Engel, Ort der: 67
+- Entgrenzung des Raumes: 216
+- Erleuchtungsweise des leeren Raumes: s. u. \*Beleuchtung
+- Erscheinungsformen des weltlichen und überweltlichen Lichts: 178-181
+- Erscheinungsweisen der Farben und des Lichts: s. \*Farbe/Erscheinungsweisen
+- est: 71 A. 151; 177
+- existential/existentiell (Begriffe): 182 A. 348
+- Fackel: 123; 124; 144; 145; 148; 154; 172 f. u. A. 331
+
+**FARBE**
+
+Aufgliederung der Stichworte: 1. Farbe in der Malerei (die Epochen). 2. Einzelne Farben. 3. Werte der Farben. 4. Erscheinungsweisen der Farben. 5. Farbe: übrige Stichworte (in alphabetischer Folge)
+
+**FARBE IN DER MALEREI (DIE EPOCHEN)**
+
+Hauptteil passim; Anhang: 234; 240; 241 A. 428; 243-256
+
+- Antike Malerei: 249
+- Frühchristlich: 50; 52 A. 80 (Buchmalerei)
+- Mittelalter: 52 A. 80 (Buchmalerei); 117-118 u. A. 256/257; 203/204, 205/206, 210 (Farbe/Licht); 251-253, 256, 259/260
+- Ottonisch: 20-22; 166; 251-253
+- Romanisch: 28-32
+- Gotisch (13. Jh.): 42 u. A. 67; 251 (Glasmalerei)
+- 14. Jahrh.: 85 f. u. A. 185; 101 A. 222 (Glasmalerei 14. Jh.)
+- Neuzeit (15.-18. Jh.): 115-119 (grundsätzlich); 203, 206-208 (Farbe/Licht); 242-254; 256, 259; 261-265
+- 15. Jahrh.: 14; 15 A. 10 (Mänz); 100; 118 A. 256; 122 A. 264 (Farbe/Licht); 243; 253/254
+- 16. Jahrh.: 15 A. 10 (Mänz); 133-135 u. A. 281, 284; 161 A. 321
+- 17. Jahrh.: 137 A. 290 sowie 141 u. A. 296 (Caravaggio); 147 (G. de la Tour); 150 f. u. A. 307, 308 (17. Jh.); 152 u. A. 309 (Rubens); 157, 158 (Rembrandt)
+- 18. Jahrh.: 161, 166
+- 19. Jahrh.: 198-200, 211-214 (Farbe/Licht); 254/255; 265
+- 20. Jahrh.: 200, 204-211 (Farbe/Licht); 255/256; 262, 265
+- bei Veronese: 161 A. 321
+- bei Caravaggio: 137 A. 290; 141 u. A. 296
+- bei Rubens: 152
+- bei Georges de la Tour: 147
+- bei Aert van der Neer: 150 u. A. 307
+- bei Vermeer van Delft: 157 u. A. 308
+- bei Rembrandt: 157, 158
+- bei Tiepolo: 166
+- bei C. D. Friedrich: 212 f.
+
+**EINZELNE FARBEN**
+
+- Blau: 42 A. 67 (Kathedralfenster)
+- Blaugrund der Malerei: 35 (Assisi); 95 A. 214 (Padua)
+- Himmelblau: 232 u. A. 240; 233; 234 A. 421; 236 u. A. 421 a
+- Braun: 115/116 u. A. 251, 252; 229-230 u. A. 415
+- Gelb und Gold (als Farben des Goldes): 24; 73 A. 154; 95; 96; 98; 206
+- \*Gold
+- Grau: 114/115 u. A. 251, 252; 226 A. 406; 229; 230; 256
+  - Subjektives Augengrau: 232; 233
+- \*Grisaille
+- Grün (Grundfarbe?): 229
+- Schwarz: 69 A. 147 Absatz 3; 114; 114-116 u. A. 252, 253; 200; 203; 206; 207; 208 A. 383; 209; 210 A. 384 a; 256
+- \*Silber
+  - Silbergelb (Glasmalerei): 101 A. 223
+- Violett (Grundfarbe?) 227
+- Weiß: 69 A. 147 Absatz 3; 73 A. 154; 114-116 u. A. 252, 253; 200, 201/202; 203; 204; 206; 207; 208 A. 383; 209; 210 A. 384 a; 256; 264
+
+**WERTE DER FARBEN** (s. a. u. \*Licht und Farbe)
+
+- Ausdruckswert (Bedeutungswerte, eigene Inhalte): 100; 206; 208; 210; 211; 212; 229/230; 239; 240; 241
+  - \*Farbausdruck
+  - Ikonographischer Ausdruck: 206
+  - \*Intention der Farbe
+  - \*Weltabgewandtheit u. Weltzugewandtheit
+- Bildwert (= Wirkungsform der Farbe, Bühler): 243
+- \*Buntheit (Buntheitswert)
+- Darstellungswert: 14; 21; 118 A. 257; 205 (Begriffsbildung); 206; 207 u. A. 380; 209; 214; 249; 250 A. 434
+- Dunkelwert: 22; 30; 32; 35; 39; 85
+- Eigenwert: 14; 20; 21; 39; 118 A. 257; 141; 205 (Begriffsbildung); 206; 207 u. A. 380; 209; 210; 214; 249; 250 A. 434
+- Eigenfarbe (Eigenwertfarbe): 30; 31; 206
+- Schönheitswert: 207 A. 380
+- Elementarwert (s. a. \*Lokalfarben): 85
+- Gestaltungswert (Gestaltungsfarbe): 200; 209 u. A. 384 (Begriffsbildung); 209-212
+- Hellwerte: 20 (ottonisch); 29 (romanisch)
+- Lichtwert und Leuchtwert: 14 (lichtfarbiges Kolorit); 20 (Lichtwert); 118 (\*selbstlichtige Farbe); 207 (Leuchtwert)
+- Palettenwert (= Daseinform der Farbe, Bühler): 243
+- Raumwerte (Raumkräfte) der Farbe: 26 A. 36; 36 A. 58; 203/204; 257
+
+**ERSHEINUNGSWEISEN DER FARBEN:** 6, 221/222; 231-236, 239-241 (Grundlegung); 234, 235, 237, 240, 241 A. 428, 243-256 (Malerei)
+
+- Oberflächenfarbe (Gegenstandsfarbe, Körperfarbe): 201; 203; 231-236, 240-241 (Grundlegung); 244-254 passim (Malerei 16./17. Jh.); 251, 252 u. 253/254 (Malerei MA.); 254-255 (Malerei 19./20. Jh.); 256-260 (bei tonfreier und buntfarbiger Beleuchtung); 261
+  - „Zweifache" Oberflächenfarbe: 244-250 (Malerei 16./18. Jh.); 254-255 (Malerei 20. Jh.)
+  - „Hinweisende" Oberflächenfarbe: 255 (Malerei 20. Jh.)
+  - \*Beleuchtungsfarbe
+  - \*Materialstruktur
+  - \*Mikrostruktur
+- Flächenfarbe / Freie Farbe: 203; 231-236, 239-241 (Grundlegung); 244, 245 u. A. 429, 246, 247 A. 430, 248, 249, 250 (Malerei 16./18. Jh.); 251-254 (Malerei MA. u. 15. Jh.); 255 (Malerei 20. Jh.); 260
+  - Freskofarbe: 247 A. 430
+  - Gedächtnisfarben: 243; 258 A. 443
+  - Spektralfarben: 232 u. A. 419; 234
+  - Vorstellungsfarben: 232; 241
+- Raumfarbe (raumhafte Farbe): 40 A. 64; 95 A. 215; 103 f. A. 228; 231-236, 240-241 (Grundlegung); 245 A. 429; 251 (Glasmalerei); 255 A. 441 (Impressionismus)
+  - Freie Raumfarbe: 251 (Begriffsbildung); 253
+  - Freskofarbe: 247 A. 430
+- Durchsichtige Oberflächen- und Flächenfarben: 233/234 (Grundlegung); 244, 254; 261
+  - \*Firnis
+  - \*Lasurfarben
+  - \*Transparente Farbe
+  - Brillenglas: 265 A. 456
+  - Hinterglasmalerei: 101 A. 225; 265 A. 456
+- Ästhetische Erscheinungsweise: 231, 232, 233, 239/240, 241 (Grundlegung); 249 (Malerei 16./18. Jh.)
+- Wandlungen von einer Erscheinungsweise zur anderen: 234/235, 241 (Grundlegung); 249-259 passim (Malerei)
+- Darstellung der Erscheinungsweisen in der Malerei: 243; 244; 255 A. 441
+
+**FARBE: ÜBRIGE STICHWORTE**
+
+- Farbe, objektive: 201; 233; 239/240
+- Farbe und „Beleuchtungslicht" (Verhältnis): 206-208
+  - und Edelsteine: s. \*Edelsteine
+  - und Fläche: 26 A. 36
+  - und Form: 17 A. 13; 197 A. 367; 209 u. A. 384; 214
+  - und Gold: s. \*Gold und Buntfarbe
+  - und Helligkeit des Grundes (Verhältnis): 109; 262-265, bes. 263
+  - und Licht: s. \*LICHT UND FARBE (sowie die dort angeführten zahlreichen weiteren Stichworte)
+  - und Raum: s. \*Raumwerte der Farbe
+- Farbausdruck (s. a. \*Farbe/Werte „Ausdruckswert"): 206, 208, 210, 211, 221; 229/230, 239, 240, 261
+- Farbeindruck: 239, 240, 241; 258 A. 443; 259; 263, 264
+- Farbenempfindungen: 201; 223
+- Farbengebung: s. \*Farbenwahl
+- Farbengedächtnis: s. \*Gedächtnisfarben
+- Farbenkonstanz: 257/258 u. A. 443; 259 u. A. 447; 263
+- Farbenlehre: 68 u. A. 147 (MA.); 114 (Alberti); 116 u. A. 253 (Aristoteles, Alberti, Leonardo, Goethe); 196 A. 366 (Goethe, Runge, Hegel); 206 u. A. 378 (MA.); 208 u. A. 383 (Goethe, Leonardo, Alberti); 212 (Goethe); 221-236, 239-241, 256-259 (20. Jh.); 231 A. 416 (Goethe)
+- Farbenordnung (s. a. \*Buntheit, \*Sättigung): 223-230
+  - Doppelkegel (Ostwald): 21 A. 21; 223; 226 A. 405
+  - Farbenbaum (Munsell): 227 A. 410
+  - Farbendreieck: 225-226 u. A. 405
+  - Farbenfünfeck (Frieling): 227-228; 230 A. 415
+  - Farbenkörper (Hering, Bernays): 223; 226-227
+  - Farbenkreis: 223-226
+  - Farbenkugel (Runge): 170; 223; 226; 227
+  - Grundfarben: 116/117 u. A. 253 (Aristoteles, Alberti, Leonardo, Goethe); 224; 227-230
+- Farbenrangordnung (Heiß): 227 A. 418
+- Farbtüchtigkeit: 260 A. 448
+- Farbenwahl (Farbengebung): 20/21 u. A. 22 (ottonisch); 28/29 (ottonisch, romanisch); 42 u. A. 67 (Kathedralfenster); 50 u. A. 80 (frühchristlich und MA.); 85/86 (um 1400); 87 A. 191 (15. Jh.); 101 u. A. 222 (Glasmalerei 14. Jh.); 133-135 u. A. 281, 284 (Manierismus); 141 u. A. 296 (Caravaggio); 147 (G. de la Tour); 150 f. u. A. 307, 308 (Aert v. d. Neer, Vermeer); 157, 158 (Rembrandt); 161 A. 321 (Veronese, Manierismus); 166 (Tiepolo); 198, 200, 210 (19./20. Jh.)
+- Farbgrund: s. \*Grund/Farbgrund
+- Farbige Abbildungen: 107 u. A. 234 (grundsätzlich); 135 A. 285 (Caravaggio); 210 (moderne Malerei)
+  - Diapositive: 210 A. 387
+- Farbiges Licht (s. a. \*Farblicht, \*Licht und Farbe, \*Standortlicht): 151 A. 307, 308 (Malerei 17. Jh.); 236 (Freie Farbe); 256-260 (als Beleuchtung)
+- Farbkategorien (der Versuchsperson): 240, 241
+- Farblicht, spezifisches (20. Jh.): 210 (Begriffsbildung); 210/211 u. A. 388, 389; 218
+- Farbblosigkeit des Lichts: 127 (Glorienlicht 15./16. Jh.); 201 (grundsätzlich)
+- Farbmaterie (Pigment) und Farbe: 87 A. 191; 117-118 u. A. 255-257; 199; 201; 202; 204; 207; 214 A. 391; 249; 254
+- Farbniveau: 240, 241; 263
+- Farbstufenmodellierung (s. a. \*Modellierung): 41
+- Fassadenmosaiken: 45 A. 69
+- Fassung, Gold als: 23; 93; 94; 96; 253
+- Federzeichnungsstil, süddeutscher (12. Jh.): 31 A. 51; 115
+- Feiertagslicht: 191, 192
+- Feldergrund: s. u. \*Grund
+- Fenster (s. a. \*Glasmalerei)
+  - „Diaphane Struktur mit autophanem Licht" (Kathedralfenster): 40 u. A. 64 (Begriffsbildung); 92; 100
+  - Fenstergröße und Raumlicht: 34 A. 56
+  - Fensterläden, steinerne: 33/34 A. 56 (Torcello u. Tahfa)
+  - Fensterverschlüsse (Transennen, Verglasung usw.): 31 u. A. 52 (MA.); 33 f. A. 56 (MA.); 36 f. A. 58 (15.-19. Jh.); 41 A. 65 (Gotik); 43-48 u. 52-55 (frühchristlich, MA.); 76 (Schwarzrheindorf); 90 (Sta. Croce)
+  - Kathedralenfenster als selbstleuchtende Wände: 38 A. 62; 40 A. 64
+  - Grisaille-Fenster: 36 A. 58; 41/42 u. A. 65, 67; 48; 116 A. 251
+  - Silberlichtfenster: 36 A. 58 und S. 198 (Barock); 41/42 A. 65, 67 sowie S. 48 (Gotik)
+- Ferne und Nähe der Lichtquelle: 194/195; 218
+- Feuer: 123 u. A. 266; 126 A. 274; 130
+- Figur und Grund (Verhältnis, Rubin): 252
+- Finsternis (s. a. \*Dunkel, \*Dualismus Licht/Finsternis): 11; 60 A. 99 (Dionysius Areopagita); 83/84 u. A. 176, 179 (Leonardo); 116; 117 A. 253; 132 (15./16. Jh.); 136, 137, 141 (Caravaggio); 156-158 u. A. 316 (Rembrandt); 203; 206; 208 A. 383
+  - Überlichthafte Finsternis (Dionysius Areopagita): 60 A. 99
+- Firnis: 109; 133; 254; 261; 264; 265 A. 456
+- Fläche: s. \*Grund
+  - und Goldgrund: s. \*Goldgrund und Fläche
+- Flächenfarbe: s. \*Farbe/Erscheinungsweisen
+- Form und Farbe: s. \*Farbe und Form
+- Freie Farbe: s. \*Farbe/Erscheinungsweisen
+- Freie Raumfarbe: s. \*Farbe/Erscheinungsweisen
+- Freilicht: 111; 112; 120/121 (15. Jh.); 132 (Breughel); 150 (17. Jh.); 162 (18. Jh.); 193-196 u. 198-200, 211 (19. Jh.)
+- Fremdlicht: 14 (Begriffsbildung); 27; 31, 41; 55; 85; 122 A. 264
+  - Fremdlichtige Farbe (s. a. \*Beleuchtungsfarbe): 118 u. A. 257
+  - Fremdlichtmodellierung: s. \*Modellierung
+  - Fremdlichtrelief (s. a. \*Modellierung): 93; 122 A. 264
+- Freskofarbe (Erscheinungsweise der): 247 A. 430
+- Funktionsbegriff (für Verhältnis Licht/Farbe): 200, 201, 202 u. A. 373; 204; 205; 207; 208; 219
+- Galerieton (s. a. \*Firnis): 109; 261
+- Gaukellicht: 179
+- Gedächtnisfarben: 243; 258 A. 443
+- Gegenstandscharakter des Kunstwerks: s. \*Kunstwerk
+- Gegenstandsfarbe: s. \*Farbe/Erscheinungsweisen „Oberflächenfarbe"
+- Gegenstandsfreier Bildgrund MA. (Sinn): 55 A. 83
+- Gegenstandsfreiheit: 55, 71, 79 (Eigenlicht); 74 (Goldgrund)
+- Gelb (als Farbe des Goldes): s. \*Goldfarbe
+- Gemäldeoptik: 242-244
+- Geschaffenes Licht (Augustin): 59 f.; 62; 63; 67; 71
+- Gestaltungswert der Farbe (Gestaltungsfarbe): 200; 209 u. A. 384 (Begriffsbildung); 209-212
+- Gestimmtheit des Auges, psychische: 199 A. 370; 260
+  - des Bildlichts: 176
+- Gestirne: s. \*Mond, \*Sonne
+- Gewölbemalerei: 107; 161; 162; 163-166 (Tiepolo)
+- Glanz: 69 A. 147 (Glanzlehre MA.); 253 (Katz)
+  - \*Eigenglanz (des Goldes)
+  - \*Eigenglanzfarblicht (Kathedralfenster)
+  - \*Goldglanz
+  - \*Sendeglanz (des Goldes)
+- Glas: 68 u. A. 147; 118 u. A. 256; 233 f.; 265 A. 456
+  - Glasfenster: s. u. \*Fenster, \*Glasmalerei
+  - Verglasung von Fenstern: s. \*Fenster/Fensterverschlüsse
+  - Verglasung von Gemälden: 261/262; 264
+  - Brillenglas: 265 A. 456
+- Glasmalerei: 33/34 u. A. 56 (Assisi, Italien MA.); 37-42 (MA. u. Gotik) 39 A. 62 (19. Jh.); 68 u. A. 147 (Edelsteine); 71; 76 u. A. 161 a (Glasfenster u. Naturlicht); 78; 81; 91 Sendelichtfläche); 91/92; 95 A. 215; 100-101 (14./15. Jh.); 185 A. 354; 205, 206; 211 A. 389 (Gegenwart); 251 (MA.); 252 A. 436
+  - Glasfensterfarbe: 38; 40 A. 64; 42 u. A. 67; 68 A. 147 (Edelsteine); 101 A. 122; 116 (Weiß und Schwarz); 118 A. 256; 202
+    - Silbergelb: 101 A. 223
+  - Glasfensterlicht und Naturlicht (Bezug im MA.): 74-79 u. A. 161 a, 168 a
+  - Eigenglanzfarblicht (Kathedralfenster): 39 (Begriffsbildung); 42 A. 68; 55 A. 84; 101; 178
+  - „Diaphane Struktur mit autophanem Licht" (Kathedralfenster): 40 u. A. 64 (Begriffsbildung); 92; 100
+  - Raumhaftigkeit (Kathedralfenster): 39/40 u. A. 64; 100/101; 251
+  - Kathedralenfenster als selbstleuchtende Wände: 38 A. 62; 40 A. 64
+  - Hinterglasmalerei: 101 A. 225; 265 A. 456
+  - und Buchmalerei (Beziehung): 37 u. A. 60; 92
+- Glorie (Glorienlicht): 126 A. 274; 127 (Grünewald); 128 (T. Gaddi, Torcello); 130/131 (16./17. Jh.); 148 (G. de la Tour); 155 (Murillo); 175; 178; 181
+- GOLD (UND \*GOLDGRUND, \*GOLDGLANZ): 22-26 (MA., karolingisch, ottonisch); 28-31 passim (romanisch); 39 (Glasmalerei); 43/44 u. A. 69 (Mosaiken); 50; 68; 71; 71-74 u. A. 154, 157 (Liber Scivias u. Mosaiken); 85 u. A. 184 (14./15. Jh.); 94-100 passim (14./15. Jh.); 101; 103; 105; 106; 118 u. A. 256; 123 A. 268 (15. Jh.); 126 f. A. 274 (15. Jh.); 135 A. 284 (Tizian); 141 A. 296 (Caravaggio); 158 (Rembrandt); 161 (18. Jh.); 185; 202; 206; 217/218 u. A. 393 (Runge); 253 (Katz)
+  - und Buntfarbe (Verhältnis): 23-26 passim; 29; 36 A. 58; 42 A. 68; 93 A. 206; 98; 100; 128 (Torcello); 135 A. 284 (Tizian); 141 A. 296 (Caravaggio); 158 u. 195 (Rembrandt); 206 (grundsätzlich)
+  - Dinghaftigkeit: 24 u. A. 32
+  - als Fassung: 23; 93; 94; 96; 253
+  - \*Goldfarbe
+  - Gegenstandsfreiheit: 74
+  - „vordergründige" Verwendung: 24; 28 u. A. 45; 92; 96
+  - „hintergründige" Verwendung (s. a. \*Hintergrund): 24/25, 28 A. 45; 92; 96
+- Goldbrokate: 95/96 u. A. 216
+- Goldfarbe (Gelbfarbe) des Goldes: 24; 73 A. 154; 95; 96; 98; 206
+- Goldglanz (s. a. \*Glanz): 23 u. A. 31; 43/44 u. A. 69; 94 u. A. 212; 126 A. 274; 253
+  - Eigenglanz: 24 (Begriffsbildung); 27; 28; 29; 31; 39; 43/44; 93; 184/185; 206
+  - Sendeglanz: 24 (Begriffsbildung); 31; 39; 93
+  - Hypnotismus: 24 u. A. 33
+  - und Kerzenlicht: 24 A. 31
+- Goldgrund
+  - und Fläche: 25/26 u. A. 35, 36; 92-99 passim
+  - und Raumbegriff: 25-26; 28 A. 45; 50; 92-99 passim, 217, 218 (Runge)
+  - Vergegenständlichung: 95-99 passim
+- Goldrahmen: 96
+- Goldstaublicht, Goldstofflicht, Goldlichtmedium: 128/129
+- Gott
+  - als Licht: s. \*Lichtmetaphysik
+  - als Lichtpunkt (Dante): 178
+  - Gottes-Feiertagslicht: 191 A. 359
+  - Göttliches Dunkel (Dionysius Areopagita): 60 A. 99
+  - Göttliche Komödie (Dante): 10 u. A. 1; 67/68 u. A. 146; 178
+  - Göttliche Kraft: 58 u. A. 89, 90
+  - Göttliches Urlicht: 67
+  - Ungeschaffenes Licht (Augustin): 59; 60 A. 99; 63
+  - lux vera (u. Sol verus; s. a. \*lux): 77-79
+- Graphik (Druckgraphik): 104-106 (15. Jh.); 115; 124 (15./16. Jh.); 192/193 u. A. 362, 363 (15.-19. Jh. u. Reproduktionsstiche)
+- Grau: s. \*Farbe/Einzelne Farben
+- Grisaille-Fenster: 36 A. 58; 41/42 u. A. 65, 67; 48; 116 A. 251
+  - -Malerei: 115 u. A. 251
+- Größe: s. \*Bildgröße
+- Grund
+  - und Farbe: 109; 262-265, bes. 263
+  - und Figur (Rubin): 252
+  - Bildgrund allgemein: 55 A. 83; 91/92; 92-100 passim (14./15. Jh.); 251 (ottonisch)
+  - Farbgrund: 25/26 u. A. 36; 27 A. 43; 35 (Blaugrund Assisi); 85 (14./15. Jh.); 94-93 u. 95 (14. Jh.); 205; 251, 252 (ottonisch); 262-265, bes. 263
+  - Feldergrund: 29-32 u. A. 48-50; 206
+  - Goldbrokate als Grund: 95/96 u. A. 216
+  - Goldgrund: s. \*Gold, \*Goldglanz, \*Goldfarbe, \*Goldgrund
+  - Hintergrund: 28 u. A. 45 (Goldgrund 12. Jh.); 43 (Goldgrund Mosaiken); 92-98 (14./15. Jh.)
+  - Malgrundfläche (reale Bildfläche): 244-248 u. A. 433; 251; 254; 255
+  - Mustergrund: 92
+  - Papiergrund, eigenlichtiger: 105
+  - Pergamentgrund: 26 A. 38; 30; 31 u. A. 51; 251
+    - Silbergrund: 71/72 (Liber Scivias)
+  - Streifengründe, farbige: 27 A. 43
+  - Wandgrund, heller (Museen): 109; 262-265
+- Grundfarben: 116/117 u. A. 253 (Aristoteles, Alberti, Leonardo, Goethe); 224; 227-230
+- Helldunkel: 110 u. A. 239 (Leonardo); 111; 121; 132; 156-160 (Rembrandt); 161 (18. Jh.)
+  - Helldunkelgoldgrund (Rembrandt): 185
+- Helligkeit, spezifische: s. \*Spezifische Helligkeit
+- Hellwerte der Farbe: 20 (ottonisch); 29 (romanisch)
+- Hermeneutischer Zirkel: 167 A. 326
+- Himmelblau: 232 u. A. 240; 233; 234 A. 421; 236 u. A. 421 a
+- Hinterglasmalerei: 101 A. 225; 265 A. 456
+- Hintergrund: s. u. \*Grund
+- Holzschnitte 15./16. Jh.: 105/106
+- Hypnotismus (Wirkung des Goldglanzes): 24 u. A. 33
+- Idealismus der Farbe: 137 A. 290
+- Ikonographischer Ausdruck der Farbe: 206
+- Immanente Transzendenz: 185 u. A. 354
+- Immanenzbegriff (Verwendung): 12 (Licht der Bildwelt imm.); 15 (Licht der Farbe imm.); 17 (imm. Kunsthistorie); 21 A. 21 (Farbtöne dem Weiß imm.); 116 (Licht/Farbe); 118 A. 257 (bildimmanentes Licht); 149 A. 306 (Licht/Farbe); 185 u. A. 354 (imm. Transzendenz); 187; 202 A. 373 sowie 206 A. 378 (Farbe/Licht); 205 f. (Eigenwert/Eigenlicht); 207 (Eigenwert/Darstellungswert); 210 A. 384 a (Bildlicht/Bildfarbe); 249 (Oberflächenfarbe/Freie Farbe); 250 (materielle/immaterielle Ausstrahlung); 252 (Oberflächenfarbe/Flächenfarbe)
+- Impressionismus, Malerei des: 120; 191; 196; 197-200, 209, 211; 218; 237; 254 f. u. A. 441
+- Indifferentes Leuchtlicht: s. \*Licht/Leuchtlichtarten
+- Inkarnation des Lichts in der Farbe (Mänz): 15
+- Innenraumlicht: 133 A. 279
+- Intensität der Farbe (s. a. \*Ausgeprägtheit): 257
+- Intention der Farbe: 239, 263
+- Interpretation, Wesen der: 170 u. A. 330
+  - „künstlerische" I. des Bildlichts im 19. Jh.: 190-192
+- Kanalisiertes Licht: 136
+- Kategorie (Farbkategorien): 240; 241
+- Kellerlicht: 136, 138
+- Kerze (als Bildlichtmotiv): 144; 145 f.; 172 A. 331; 178; 181; 195
+  - Kerzenlicht und Goldgrundglanz: 24 A. 31
+- Kirchenlichtfarben: 198 u. A. 370
+- Körperfarbe: s. \*Farbe/Erscheinungsweisen „Oberflächenfarbe"
+- Körperlicht (appliziertes Licht): 83/84 u. A. 174, 179 (Begriff Leonardos)
+- Körperschatten: s. u. \*Schatten
+- Kohärenzfläche: 233; 244; 261; 262
+- Kolorismus, luminaristischer: 151 A. 307
+- Kolorit: 14 (lokal- u. lichtfarbiges K., Strauß); 240 (Gesamtkolorit als \*Farbniveau); 242 f. (K. u. Beleuchtung in der Malerei)
+  - lichtfarbiges: 14 (Strauß)
+  - und Bildlicht: 147; 206-208; 242-243; 249
+- Konkretisierung des Leuchtlichts (Formung zur Faßlichkeit): 144; 149; 151; 153; 158; 171 f. u. A. 331; 177 f.; 215
+- Kosmisches Licht: 217, 218 (19. Jh.)
+- Kosmologie des MA.: 67-68
+- κόσμος (Kosmos, Ev. Joh. 8, 12): 74 A. 156
+- Kraft, göttliche: 58 u. A. 89, 90
+- „Künstlerische Beleuchtung" (Meder): 113 A. 242
+- „Künstlerischer Faktor" im Bildlicht 19. Jh.: 190-192
+- Künstliches Leuchtlicht: s. \*Licht/Leuchtlichtarten
+- Kunst: 18 A. 15 (Bauch); 71; 170 A. 330
+  - Kunsttheorie des MA. und Lichtspekulation: 64 u. A. 127; 68-70
+  - Kunstwerk (Gegenstandscharakter, dingliche und natürliche Grundlage): 38 A. 62 Abs. 2; 77 A. 161 a; 246; 255
+  - Kunstwollen (Bildlichtwollen): 17; 18 A. 14; 37 A. 59; 113 A. 243; 130
+- Kupferstiche: s. \*Graphik
+- Lasurfarben: 95 u. A. 215; 118 A. 257; 254; 265 A. 456
+- Leuchtlicht, Leuchtlichtarten: s. u. \*Licht/Leuchtlicht
+- Leuchtlichtdreieck: 168-171; 181; 188-190
+
+**LICHT**
+
+Aufgliederung der Stichworte: 1. Licht in der Malerei (die Epochen). 2. Lichtarten, Lichtwerte und Erscheinungsweisen des Lichts. 3. Leuchtlicht. 4. Leuchtlichtarten. 5. Verbindungen der Licht- und Leuchtlichtarten. 6. Auftrittsweisen des Lichts. 7. Licht und Farbe (Verhältnis). 8. Übrige Stichworte in alphabetischer Reihenfolge.
+**LICHT IN DER MALEREI (DIE EPOCHEN)**
+
+- Antike: 22 A. 26 (Nachwirkung); 25 A. 35; 27 u. A. 41 (Schatten); 45; 49; 50; 111 u. A. 241; 168; 249
+- Frühchristlich: 45-51; 60
+- Mittelalter: 12; 20-81; 184-185; 203/204 u. 205/206, 210 (Licht/Farbe); 215; 251-253; 256, 259/260
+  - Karolingisch: 24/25; 52 A. 80; 91/92
+  - Ottonisch: 20-28; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 205, 206; 251-253
+  - Romanisch: 28-31; 36; 43/44 (Mosaiken); 71-73 (Liber Scivias); 91/92
+  - Gotisch (13. Jh.): 37-42 (Glasmalerei); 43/44 (Mosaiken); 71; 91/92; 251; 252 A. 436 (Glasmalerei)
+  - 14. Jahrh.: 84-86; 88-91; 92-96; 100/101; 116 A. 251; 122 A. 264; 128
+  - Neuzeit (15.-18. Jh.): 11/12; 82-166; 166-185 (Sinnfrage); 171 (Geschichte); 192/193 u. A. 362 (Graphik); 203, 206-208 (Licht/Farbe); 215; 242-251; 256, 259; 261-265
+  - 15. Jahrh.: 11/12; 86-88; 89; 96-106; 119-132; 171; 177; 243; 253/254
+  - 16. Jahrh.: 119-135; 171; 176 f.; 193
+  - 17. Jahrh.: 135-160; 171; 171 A. 331 (Rubens); 215-216
+  - 18. Jahrh.: 161-166; 171
+  - 19. Jahrh.: 39 A. 62 (Glasmalerei); 130 (sakrales Leuchtlicht); 167; 176; 188-219 (198-200, 211-214: Licht/Farbe); 215-218 (Sinnfrage); 254/255; 265
+  - 20. Jahrh.: 200, 204-211 (Licht/Farbe); 218/219; 255/256; 262, 265
+
+**LICHTARTEN, LICHTWERTE UND ERSCHEINUNGSWEISEN DES LICHTS** (s. a. \*luce, \*lume, \*lumen, \*lux sowie \*Licht und Farbe)
+
+- Appliziertes Licht: s. \*Körperlicht
+- Auftrittsweisen des Lichts: s. \*Licht/Auftrittsweisen
+- \*Beleuchtungslicht
+- \*Dunkelllicht (Neuzeit)
+- Dunkelwert des Lichts im MA.: 21-22 u. A. 26; 29
+- \*Eigenglanz (des Goldes)
+- \*Eigenglanzfarblicht (Kathedralfenster)
+- \*Eigenlicht
+- \*Farbiges Licht
+- \*Farblicht, spezifisches
+- \*Freie Farbe/Flächenfarbe: s. \*Farbe/Erscheinungsweisen
+- \*Freilicht
+- \*Fremdlicht
+- Geschaffenes Licht (Augustin): 59 f.; 62; 63; 67; 71
+- \*Glanz
+- \*Goldglanz
+- Goldstaublicht, Goldstofflicht, Goldlichtmedium: 128/129
+- Göttliches Dunkel (Dionysius Areopagita): 60 A. 99
+- \*Gott als Licht
+- \*Helldunkel
+- Körperlicht (appliziertes Licht): 83/84 u. A. 174, 179 (Begriff Leonardos)
+- \*Leuchtlicht
+- \*Leuchtlichtarten
+- Lichtäther: 66 A. 133 (corpus quintum); 165, 166 (Tiepolo)
+- Modellierungshelle (s. a. \*Modellierung): 27; 171
+- Offenbarungslicht: 55 (Begriffsbildung); 71; 182
+- \*Reflexlicht
+- \*Reflexleuchtlicht
+- \*Standortlicht
+- Synthetische Bildhelle (Antike): 112 A. 241
+- \*Unfaßliches und übersichtbares Licht: 182 f.; 196 A. 366; 216
+- Ungeschaffenes Licht (Augustin): 59; 60 A. 99; 63
+- Urlicht, göttliches: 67
+- \*Zeigelicht
+
+**LEUCHTLICHT** (s. a. \*Lichtquelle, \*luce, \*lux): 83/84 u. A. 173, 177, 178 (Begriffe Leonardos); 109-115; 148 (Aussage der Bildwelt über das L.); 167/168 (L. als Inhalt); 219; 255 f.
+
+- Bildlicht als Niederschlag des L.: 109-119 passim (grundsätzlich); 165/166
+- und Bildlicht (Zusammenhang): s. u. \*Lichtquelle
+- Ferne und Nähe des L.: 194/195; 218
+- Konkretisierung: 144; 149; 153; 171 f. u. A. 331; 177 f.; 215
+- Leuchtlichtdreieck: 168-171; 181; 188-190
+
+**LEUCHTLICHTARTEN** (s. a. \*Beleuchtungsarten, \*luce, \*lume, \*lux): 112-113 u. A. 242, 243 (grundsätzlich); 119-181 passim; 127/128; 144 (Konkretisierung 17. Jh.); 188-192 (19. Jh., grundsätzlich); 215 (Geschichte); 242/243 (Katz)
+
+- Natürliches Leuchtlicht: 98 (u. Gold); 112/113 (Begriffsbildung); 120-124 (15./16. Jh.); 131 (16. Jh.); 133 (16. Jh.); 144, 149-153 (17. Jh.); 154, 155, 156 (17. Jh.); 157, 158, 160 (Rembrandt); 162, 165 (18. Jh.); 168, 171 (Bildlichtfigur); 172-175 (Zusammenfassung); 177; 180; 188-196 (19. Jh.)
+  - Naturalistisch-natürliches Leuchtlicht (19. Jh.): 113 A. 243; 149; 162; 175 f.; 190 (Begriffsbildung); 190-196
+  - Naturlicht (eigentlich natürliches Leuchtlicht, 19. Jh.): 190/191; 197/198; 215
+  - Tageslicht: 121 u. A. 263, 264 (15. Jh.); 130; 190/191; 195 A. 364 a (19. Jh.); 243
+    - Alltagslicht (19. Jh.): 191
+    - Sonntagslicht (19. Jh.): 191
+    - \*Sonne
+    - \*Mond
+    - \*Nacht
+  - Weltliches Licht (15.-18. Jh.): 167; 178-181
+  - „Kosmisches" Licht (19. Jh.): 217, 218
+- Künstliches Leuchtlicht: 112/113 (Begriffsbildung); 124 (15./16. Jh.); 144-148 (17. Jh., G. de la Tour); 149, 153, 154/155, 156 (17. Jh.); 157, 160 (Rembrandt); 162 (18. Jh.); 168, 171 (Bildlichtfigur); 172 f. (Sinnfrage); 177; 180; 188-190 sowie 195 u. A. 365 (19. Jh.)
+  - Naturalistisch-künstliches Leuchtlicht (19. Jh.): 113 A. 243; 172 A. 331; 190 (Begriffsbildung); 190-196
+  - \*Fackel
+  - \*Feuer
+  - \*Kerze
+  - Spiel-Faktor des Lichts: 162 u. 165 (18. Jh.)
+- Sakrales Leuchtlicht: 112/113 (Begriffsbildung); 124-131 (15./16. Jh.); 134/135 (Manierismus); 143 (Caravaggio); 144; 148 (G. de la Tour); 149; 153-156 (17. Jh.); 157, 158, 160 (Rembrandt); 162, 165 (18. Jh.); 167; 168, 171 (Bildlichtfigur); 172-180 (Sinnfrage); 185; 188-193 u. A. 362
+  - \*Glorie (Glorienlicht)
+  - Gottes-Feiertagslicht (17. Jh.): 191 A. 359 (Hetzer)
+  - Helldunkelgoldgrund (Rembrandt): 185
+  - Überweltliches Licht (15.-18. Jh.): 167; 178-181; 182
+- „Indifferentes" Leuchtlicht (und „Indifferenz"): 112/113 u. A. 242 (Begriffsbildung); 121/122 u. A. 264 (15. Jh.); 123, 124, 128, 130, 131 u. A. 278 (15. Jh.); 133/134 (Manierismus); 138, 140, 141 (Caravaggio); 144, 147, 148 (G. de la Tour); 149, 151 u. A. 307 sowie 153, 154 (17. Jh.); 157, 158 (Rembrandt); 162 (18. Jh.); 167; 168, 171 u. A. 331 (Bildlichtfigur); 175-180 (Sinnfrage); 185; 188-193 u. A. 362 (grundsätzlich); 211 A. 389; 215; 216
+- „Interpretation" des naturalistischen Bildlichts (19. Jh.): 190-192
+  - „Künstlerischer Faktor": 190-192
+  - Feiertagslicht: 191, 192
+  - „Künstlerische" Beleuchtung (16.-18. Jh., Meder): 113 A. 242
+
+**VERBINDUNGEN DER LICHT- UND LEUCHTLICHTARTEN** (s. a. u. \*Einschmelzung, \*Immanenz)
+
+- Natürliches / Künstliches Leuchtlicht: 145 (17. Jh.); 149 (Elsheimer); 162 (18. Jh.); 172 (Zusammenfassung)
+- Natürliches / Sakrales Leuchtlicht: 131 (Raphael); 153 (17. Jh.); 156 (17. Jh.); 158/160 (Rembrandt); 162, 165 (Tiepolo); 172-175 (Zusammenfassung); 191 u. A. 360 (Rubens)
+- Künstliches / Sakrales Leuchtlicht: 148 (G. de la Tour); 153 (17. Jh.); 154 f. (Rubens); 156 (17. Jh.); 160 (Rembrandt); 172/173 u. 175 (Zusammenfassung)
+- Natürliches / Künstliches / Sakrales Leuchtlicht: 162, 165 (18. Jh.); 172-175 (Zusammenfassung)
+- Indifferentes / Natürliches Leuchtlicht: 121-124 (15. Jh.); 149/150 (17. Jh.)
+- Indifferentes / Künstliches Leuchtlicht: 124 (15. Jh.); 147 (G. de la Tour)
+- Indifferentes / Sakrales Leuchtlicht: 134-135 (Manierismus); 147/148 (G. de la Tour); 175-178 (Zusammenfassung und Sinnfrage)
+- Leuchtlicht / Dunkelllicht: 140 (Caravaggio); 156-158 (Rembrandt)
+- Eigenlicht / Beleuchtungslicht (Schwebezustand, 15. Jh.): 82; 87 u. A. 191; 98; 100; 103; 105; 121; 171; 253
+- Beleuchtungslicht / Spezifisches Farblicht (Schwebezustand, 20. Jh.): 211 u. A. 389
+
+**AUFTRITTSWEISEN DES LICHTS:** 110-113 (grundsätzlich); 119/120 (15./16. Jh.); 132 f. (16. Jh.); 136 (Caravaggio); 149-153 (17. Jh.); 156 (Rembrandt); 179 (des weltlichen L.); 193 (19. Jh.)
+
+- Atelierlicht: 133; 138; 141 A. 297
+- Bildlicht als Emanation des Leuchtlichts: 127/128; 149; 152; 158
+- Bündelung des Lichts: 110-111 (grundsätzlich); 119; 132 (16. Jh.); 136/137 u. 144/145 (Caravaggio); 149; 150; 156 (Rembrandt)
+- und Erscheinungsformen des weltlichen und überweltlichen Leuchtlichts: 178-181
+- Ferne und Nähe des Leuchtlichts: 194/195; 218
+- \*Freilicht
+- Kanalisiertes Licht: 136
+- Kellerlicht: 136, 138
+- Leuchtlicht (Lichtquelle) in der Bildwelt selbst: s. u. \*Lichtquelle
+- \*Lichtführung (Lichteinfall)
+- Lichtniederschlag des Leuchtlichts, Bildlicht als: 109-119 passim (grundsätzlich); 165/166
+- \*Lichtquelle
+- Punkthaftigkeit des Leuchtlichts: s. u. \*Lichtquelle/Punkthaftigkeit
+- \*Reflexlicht
+- \*Reflexleuchtlicht
+- Reichweite des Leuchtlichts: 196 u. A. 365
+- Scheinwerferlicht: 136; 140; 145
+- \*Transparentes Licht
+- \*Unsichtbarkeitsfaktor des Lichts
+- Verhüllung (des überweltlichen Lichts): 180/181
+- Zusammenhang Bildlicht/Lichtquelle: s. u. \*Lichtquelle
+
+**LICHT UND FARBE (VERHÄLTNIS)**
+
+Grundsätzlich: 14-16; 16 A. 13; 19; 115; 116/117; 196 A. 366 (Hegel); 200-205; 235/236, 241 u. A. 428
+
+In den einzelnen Zeiten (Malerei): 20/21, 27 (ottonisch); 28-31 passim (romanisch); 85/86 (um 1400); 95 u. A. 215 (14. Jh.); 115; 116/117 (MA. und Neuzeit); 133-135 u. A. 281, 284 (Manierismus, Tizian); 141 u. A. 296 (Caravaggio); 147 (G. de la Tour); 150 f. u. A. 307, 308 (Aert v. d. Neer, Vermeer); 152 u. A. 309 (Rubens, Reflexe); 157, 158 (Rembrandt); 197-214 passim: 200-205 (allgemein), 203/204, 205/206, 210 (MA.), 203, 206-208 (Neuzeit), 198-200, 211-214 (19. Jh.), 200, 204-211 (20. Jh.); 244 (allgemein); 242-251 (16./18. Jh.); 243, 253/254 (15. Jh.); 251-253 (MA.); 254-256 (19./20. Jh.); 256, 259/260 (\*Standortlicht); 261-265 (Museumsfragen)
+
+Sonstige Stichworte:
+- Ausgeprägtheit der Farbe: 233; 257 (Änderung bei herabgesetzter Beleuchtung)
+- Auszehrung der Bildfarben (Manierismus): 134 A. 281; 135 A. 284
+- \*Beleuchtung und Farbe
+- \*Beleuchtungsfarbe
+- \*Beleuchtungslicht und Farbe
+- \*Bildlicht und Kolorit
+- Dunkle Farbtöne im MA.: 21-22 u. A. 26; 29
+- Edelsteine: 68 u. A. 147; 70 A. 148; 118 A. 256
+- \*Eigenglanzfarblicht (Kathedralfenster)
+- \*Eigenlicht der Farbe
+- Eigenlicht und Farbe (Verhältnis): 205/206
+- Elementarwert der Farbe: 85
+- \*Emanation der Farbe
+- Erscheinungsweisen der Farbe: s. \*Farbe/Erscheinungsweisen
+- Farbe als Aggregatzustand des Lichts (Mänz): 15
+- Farbe als Emanation des Leuchtlichts: 208
+- Farben als Verdichtungen des Lichts: 151 (Vermeer)
+- Farbe und Helligkeit des Grundes (Verhältnis): 109; 262-265, bes. 263
+- \*Farbenlehre
+- Farbige Diapositive: 210 A. 387
+- \*Farbiges Licht
+- \*Farblicht, spezifisches
+- Farblosigkeit des Lichts: 127 (Glorienlicht 15./16. Jh.); 201 (grundsätzlich)
+- Farbstufenmodellierung: 41
+- Firnis: 109; 133; 254; 261; 264; 265 A. 456
+- Freskofarbe: 247 A. 430
+- \*Funktionsbegriff (für Verhältnis Licht/Farbe)
+- Gedächtnisfarben: 243; 258 A. 443
+- \*Glanz
+- \*Gold und Buntfarbe
+- \*Goldfarbe
+- Helldunkelgoldgrund (Rembrandt): 185
+- Hellwerte der Farbe: 20 (ottonisch); 29 (romanisch)
+- \*Immanenzbegriff (für Verhältnis Licht/Farbe)
+- Inkarnation des Lichts in der Farbe (Mänz): 15
+- Kirchenlichtfarben: 198 u. A. 370
+- \*Kolorit
+- Lasurfarben: 95 u. A. 215; 118 A. 257; 254; 265 A. 456
+- Lichtfarbiges Kolorit (Strauß): 14
+- Lichtgestalt der Farbe (Mänz): 118 A. 257
+- \*Lichtwert und Leuchtwert der Farbe
+- Luminaristischer Kolorismus: 151 A. 307
+- \*Naturfarben
+- Phosphoreszenz (Farbe, Bildlicht): 21 A. 21; 134 A. 283
+- Reflexleuchtlicht der Farbe: 208
+- receptione di lumi (Alberti, für Farben): 114; 208 A. 383
+- \*Sättigung (Sattfarbe)
+- Selbstlichtige Farbe: 118; 236; 249; 252; 253; 254
+- Sendefarbe: 30 (Begriffsbildung); 31; 32
+- Silberton in der Malerei: 161 u. A. 321
+- Spektralfarben: 232 u. A. 419; 234
+- \*Spezifische Helligkeit
+- \*Standortlicht
+- \*Transparenz, transparente Farbe
+- Vorstellungsfarben: 232; 241
+
+**LICHT: ÜBRIGE STICHWORTE**
+
+Licht = farblos: 127 (Glorienlicht 15./16. Jh.); 201 (grundsätzlich)
+
+Licht und Finsternis: s. \*Dualismus Licht/Finsternis, \*Dunkel
+
+Lichtäther: 66 A. 133 (corpus quintum); 165, 166 (Tiepolo)
+- Lichtbilder, farbige: 210 A. 387
+- Lichtfarbiges Kolorit (Strauß): 14
+- Lichtführung (s. a. \*Licht/Auftrittsweisen): 19; 84 (14./15. Jh.); 88-91 (14./15. Jh.); 113 (grundsätzlich); 134 A. 281 (Tintoretto); 132 (16. Jh.); 136 u. A. 288 sowie S. 138, 140 u. A. 294, 142 f. (Caravaggio); 156 (Rembrandt); 161 (18. Jh.)
+  - und Standortlicht: 88-91 (15./16. Jh.); 140 (Caravaggio); 163 A. 325 (Tiepolo)
+- Lichtgestalt der Farbe (Mänz): 118 A. 257
+- Lichtlehre (s. a. \*Farbenlehre):
+  - Antike: 114
+  - MA. (s. a. \*Lichtmetaphysik): 68-70 u. A. 147; 114; 116 A. 253
+  - Alberti: 114-115
+  - Leonardo: 83-84; 109-110
+  - Lomazzo: 112 f. A. 242
+  - Hegel: 196 A. 366
+- Lichtmetaphysik (Lichtontologie, \*Lichtspekulation, Lichtsymbolik): 55-71, 79-81, 118 (MA.); 158 A. 318 (Rembrandt, D. Frey)
+- Lichtmotive, Darstellung im MA.: 22 A. 26; 123 u. A. 266; 128; 130 A. 277
+- Lichtniederschlag des Leuchtlichts: 109-115 passim (grundsätzlich); 165/166
+- Lichtquelle (s. a. \*Leuchtlicht, \*Bündelung des Lichts, \*Lichtführung): 16 (L. u. Zentralperspektive); 111 f. A. 241 (Antike Malerei); 182 (grundsätzlich); 194-196, 216, 218 (Ferne u. Nähe, 19. Jh.)
+  - Ferne und Nähe der Lichtquelle: 194/195; 218
+  - Figurative Darstellung im MA.: 22 A. 26; 123 u. A. 266; 128; 130 A. 277
+  - und Bildlicht (Zusammenhang): 89 (Alberti); 110-111 u. 113, 115 (grundsätzlich); 119/120 (15./16. Jh.); 133 (Manierismus); 136 u. 143 (Caravaggio); 149-156 passim, bes. 148 (17. Jh.); 165 f.
+  - in der Bildwelt selbst: 111 (grundsätzlich); 112 A. 241 (Antike Malerei); 120; 123-128 passim (15./16. Jh.); 145-148 (G. de la Tour); 149; 151-153 (Reflexleuchtlicht); 156, 158 (Rembrandt)
+    - \*Fackel
+    - \*Feuer
+    - \*Kerze
+    - \*Mond
+    - \*Sonne
+  - Lichtquellpunkt: 126 (Grünewald); 128 (T. Gaddi); 130; 140-149 passim (Caravaggio); 149 (17. Jh.); 154 f. (Rubens); 165 (Tiepolo); 171; 177
+  - Punkthaftigkeit der Lichtquelle (des Leuchtlichts): 140-149 passim (Caravaggio); 149 (17. Jh.); 154 f. (Rubens); 171; 176; 177; 178; 179
+- Lichtschale: 162; 194; 216
+- Lichtspekulation und Kunsttheorie im MA.: 64 u. A. 127; 68-70
+- Lichtstimmungen: 19; 176 (Gestimmtheit)
+- Lichtsymbolik: s. \*Lichtmetaphysik
+- Lichtwert und Leuchtwert der Farbe: 20; 207
+- Lokalfarben: 14; 87 (15. Jh.); 151 A. 308 (L. als Lichtwerte bei Vermeer); 207/208 u. A. 381; 243; 254 u. A. 438, 439; 259 u. A. 447
+- Lokalisation der Farben (s. a. \*Unbestimmte Lokalisation): 232; 233; 234, 247 A. 432
+- luce (ursächliches Leuchtlicht): 83/84 u. A. 174, 177, 179 (Begriff Leonardos); 114 (Alberti)
+  - luce del occhio (Cennini): 114
+  - luce del sole (Cennini): 114
+- Lufthelligkeit: 236; 237
+- Luft- und Farbperspektive: 121; 207 A. 380
+- Luftschatten: 86 u. A. 187; 237; 238
+- lume applicato (Leonardo): 83/84 u. A. 174, A. 177-179
+  - artificiale (Lomazzo): 112 A. 242
+  - divino (Lomazzo): 112 A. 242
+  - naturale (Lomazzo): 112 A. 242
+  - particulare (Leonardo): 110 u. A. 237, 238
+  - riflesso (Leonardo): 110 u. A. 237; 113
+  - trasparente (Leonardo): 110 u. A. 237; 113/114 u. A. 244
+  - universale (Leonardo): 110 u. A. 238
+- lumen (Bonaventura): 63
+- Luminaristischer Kolorismus: 151 A. 307
+- lux: 58 u. A. 90 (Mysterienreligionen und N. T.); 63 (Bonaventura)
+  - lux vera (und Sol verus; s. a. u. \*Gott): 77-79
+- Magie des Farbenscheins (Hegel): 152 A. 309
+- Malerei (s. a. \*Buchmalerei, \*Gewölbemalerei, \*Glasmalerei, \*Grisaillemalerei, \*Impressionismus, \*Mosaiken, \*Wandmalerei): Hauptteil passim; Anhang: 234; 235; 237; 240; 241 A. 428; 243-256
+  - Antike: 22 A. 26 (Nachwirkung); 25 A. 35; 27 u. A. 41 (Schatten); 45; 49; 50 (Raum); 111 u. A. 241; 116 A. 251 (Grisaille); 168; 249
+  - Frühchristlich: 25 A. 36; 52 A. 80
+  - Byzantinisch: 20 A. 20; 22 A. 26; 52 A. 80
+  - Mittelalter: 12; 20-81; 91/92; 166; 184-185; 203/204, 205/206, 210 (Licht/Farbe); 215; 251-253 (Licht/Farbe); 256, 259/260
+  - Karolingisch: 24/25; 52 A. 80; 91/92
+  - Ottonisch: 20-28; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 166; 205; 206; 251-253
+  - Romanisch: 28-31; 36; 43/44 (Mosaiken); 71-73; 91/92
+  - 13. Jahrh.: 37-42; 43/44 (Mosaiken); 71; 91/92; 251; 252 A. 436 (Glasmalerei)
+  - 14. Jahrh.: 84-86; 88-96; 100/101; 116 A. 251; 122 A. 264; 128
+  - 15. Jahrh.: 84-86; 89; 96-106; 119-132; 171; 177; 243; 253/254
+  - Neuzeit (16.-18. Jh.): 203, 206-208 (Licht/Farbe); 215; 242-251; 256, 259; 262-265
+  - 16. Jahrh.: 119-135; 171; 176 f.; 193
+  - 17. Jahrh.: 135-160; 171 A. 331 (Rubens); 175; 194, 212, 215-216 (Raumbegriff)
+  - 18. Jahrh.: 161-166; 171
+  - 19. Jahrh.: 39 A. 62 (Glasmalerei); 130; 117 A. 304; 188-219 passim (davon 197-200 u. 211-214: Licht/Farbe); 254/255
+  - 20. Jahrh.: 200, 204, 209-211, 214 (Licht/Farbe); 219; 255/256; 262, 265
+- Malgrundfläche (reale Bildfläche): 244-248 u. A. 443; 251; 254; 255
+- Maltechnik und Bildlicht: 130; 145/147 u. A. 304
+- Materie: s. \*Farbmaterie (Pigment)
+- Materialstruktur (der farbigen Gegenstands- und \*Malgrundfläche): 52 (Mosaik); 232 u. A. 418; 241; 243; 245; 248 f.; 251; 252; 254
+- Methodische Bemerkungen: 5-6; 12-19; 65 A. 127 (Paatz); 82; 107-109; 143; 166-170 u. A. 326, 330; 183/184 u. A. 350-353; 186-188; 204-205; 221-222; 242-244
+  - Begriffsmagie: 19
+  - circulus non vitiosus (hermeneutischer Zirkel): 165 A. 327
+  - Wesen der Interpretation: 170 u. A. 330
+- Mikrostruktur der Farboberfläche: 232; 233; 241; 243; 245; 248 f.; 251; 254; 260
+- Modellierung (\*Beleuchtungslichtrelief, \*Farbstufenmodellierung, \*Fremdlichtrelief, \*Modellierungshelle, \*relievo): 27/28 (ottonisch); 29, 31 (romanisch); 41 (Farbstufenmodellierung); 43 (Mosaiken); 49/50 (frühchristlich); 55 u. A. 84 (Sinnfrage); 84/85 u. A. 181 (14. Jh.); 87 A. 191 (15. Jh.); 88 f. u. 91 (14 Jh.); 93; 95; 96; 122 A. 264 (14./15. Jh.); 128; 171; 184; 205; 206; 251/252 (ottonisch)
+  - Modellierungshelle: 27; 171
+- Mond: 99 A. 218; 123/124 u. A. 268 (15./16. Jh.); 149/150 (17. Jh.); 153; 154; 173; 181; 185; 190 u. A. 357
+- Mosaiken (s. a. \*Fassadenmosaiken): 43-55; 74; 79 ff. A. 168 a (Palermo); 96 A. 216; 123 A. 266
+- multiplicatio lucis: 63
+- Museen (helle Wände): 109; 262-265
+  - Museumslicht: 32 A. 54; 35 A. 58; 37 A. 58 (Vatikan); 104 A. 229; 259
+- Mustergrund: 92
+- Mysterienreligionen, hellenistische: 58; 59 A. 90 u. 92; 65
+- Mystik des natürlichen Sonnenlichts: 191 A. 361
+- Nacht, nächtliches Dunkel (in der Malerei): 22 A. 26 (MA.); 99 A. 218; 123/124 u. A. 268; 126 A. 274 (alles 15. Jh.)
+- Nähe der Farbe: 250
+  - und Ferne der Lichtquelle: 194/195; 218
+- Natürliches Leuchtlicht: s. u. \*Licht/Leuchtlichtarten
+- Naturalistisch-natürliches Leuchtlicht: s. u. \*Licht/Leuchtlichtarten
+  - künstliches Leuchtlicht: s. u. \*Licht/Leuchtlichtarten
+- Naturfarben: 197/198 u. A. 370 (Begriffsbildung); 200; 210; 211 A. 389; 265
+- Naturfrömmigkeit: 173
+- Naturlicht (eigentlich natürliches Leuchtlicht): 190/191; 197/198; 215
+  - und Bildlicht/Glasfensterlicht im MA. 74-79 u. A. 161 a, 168 a
+  - und Farbe: s. \*Naturfarben
+- Niederschlag des Leuchtlichts im Bilde: 109-115 passim (grundsätzlich); 165/166
+- Niveau (Farbniveau): 240, 241; 263
+- nobilitas, nobilis: 62 u. A. 110; 66 u. A. 130, 133; 69 A. 147; 79; 184 A. 352
+- „Normale" Beleuchtung: 223; 256; 264
+- Objektive Farbe: 201; 223; 239/240
+- Offenbarungslicht: 55 (Begriffsbildung); 71; 182
+- Oktik (Antike, MA., Alberti): s. u. \*Lichtlehre
+- Optische Ebene: 14; 91; 158; 167 A. 327; 183 A. 349; 196 A. 366 (Hegel); 199; 203, 204; 207; 245; 247/248 u. A. 432; 249; 250; 254 u. A. 440; 261; 262; 264
+- Orientteppich: 103 f. A. 228
+- Palette: 161; 198; 240
+  - Palettenwert (= Daseinform der Farbe, Bühler): 243
+- Panorama (Rundpanorama): 246
+- Papiergrund, eigenlichtiger: 105
+- participatio: 63 A. 120; 64
+- Pastell: 161
+- perfectus: 62 u. A. 110
+- Pergamentgrund: 26 A. 38; 30; 31 u. A. 51; 251
+- Perspektive:
+  - Luft- und Farbperspektive: 121; 207 A. 380
+  - umgekehrte P.: 35
+  - Zentralperspektive und Bildlicht: 16; 114 (Alberti)
+- Pigment: s. \*Farbmaterie
+- φῶς (Phôs): 58 u. A. 90 (Mysterienreligion u. NT.); 74 u. A. 156 (Joh. 8, 12)
+- Phosphoreszenz (Farbe und Bildlicht): 21 A. 21; 134 A. 283
+- Photographien nach Gemälden: 108 A. 234; 210 A. 387
+- Psychische Gestimmtheit des Auges: 199 A. 370; 260
+- Punkthaftigkeit der Lichtquelle: s. u. \*Lichtquelle
+- Rahmen: 96 (Goldrahmen); 245, 246, 251; 262; 263 A. 453
+- Raum (und Raumbegriff)
+  - in der antiken Malerei: 50; 112 A. 241
+  - in der Buchmalerei: 25-26; 28 A. 45; 36 A. 58
+  - in der Glasmalerei: 39/40 u. A. 64; 100/101; 251
+  - in der Malerei 17.-19. Jh.: 194; 212; 215-218; 264
+  - im Orientteppich: 103 f. A. 228
+  - und Goldgrund: s. \*Goldgrund und Raumbegriff
+  - Beleuchtung bzw. Erleuchtungsweise des leeren Raumes: 86 A. 187; 236-239, 241; 258/259
+  - Entgrenzung: 216
+  - Kosmischer Raum: 216, 217 (19. Jh.)
+  - Synthetischer Bildraum (Antike): 50; 112 A. 241
+  - Unendlicher u. begrenzter Raum: 194
+  - Un-Raum: 25 f.; 36 A. 58; 92; 252
+- Raumende (bei Dante): 68 A. 146
+- Raumfarbe (und Freie Raumfarbe): s. \*Farbe/Erscheinungsweisen
+- Raumlicht: 236, 237
+  - und Fenstergröße (Verhältnis): 34 A. 56
+- Raumlichtnebel: 34 (Begriffsbildung); 90; 91; 237/238
+- Raumschale (vgl. \*Lichtschale): 216
+- Raumverkürzung durch farbiges Standortlicht: 257
+- Raumwerte (Raumkräfte) der Farben: 26 A. 36; 36 A. 58; 203/204, 257
+- receptione di lumi (Alberti, für Farben): 114; 208 A. 383
+- Reflexe: 152 u. A. 309 (17. Jh., Hegel)
+- Reflexlicht: 11; 110 u. A. 237 (Leonardo); 113; 193; 263 (Museumswände)
+- Reflex-Leuchtlicht, Reflexleuchtlicht: 133-135 (Manierismus); 145-146 (G. de la Tour); 151-153 (17. Jh.); 152 u. 154 (Rubens); 155; 156, 158 (Rembrandt); 161, 165 (Tiepolo); 193 (19. Jh.); 208, 210 (R. der Farbe)
+  - der Farbe: 208
+- Reichweite des Leuchtlichts: 195 u. A. 365
+- rilievo (Cennini): 85; 88 f.; 114
+- Reproduktionsstiche: 192/193 u. A. 362
+- Reproduktionen, farbige (s. a. \*Diapositive): 107 u. A. 234 (grundsätzlich); 135 A. 285 (Caravaggio); 210 (moderne Malerei)
+- Rundpanoramen: 246
+- Sättigung (und Sattfarbe): 38/39, 42 (gotische Glasfenster); 223; 227; 257 (Änderung bei herabgesetzter Beleuchtung)
+- Sakrales Leuchtlicht: s. \*Licht/Leuchtlichtkarten
+- Schatten: 5; 11; 12; 27 u. A. 41 (Antike u. MA.); 49/50 (frühchristlich); 62 u. A. 108 (Lichtmetaphysik); 73 A. 155 (Hildegard v. Bingen); 83/84 u. A. 175-179 (Begriffe Leonardos); 84-88 passim (14./15. Jh.); 93 u. 96/97 (Sch. u. Goldgrund 14./15. Jh.); 101 u. A. 224 (Glasmalerei 15. Jh.); 103/104 (Bildteppiche 15. Jh.); 110/111 (Leonardo u. grundsätzlich); 114 (Alberti); 121; 132 (16. Jh.); 161 (18. Jh.); 199 (19. Jh.); 200, 209 (20. Jh.)
+  - Körperschatten: 83 u. A. 175 (Begriff)
+  - Luftschatten: 86 u. A. 187; 237; 238
+  - Schlagschatten: 27 u. A. 41 (Antike u. MA.); 83 u. A. 175 (Begriff); 84-88 passim (14./15. Jh.)
+  - Modellierung (Licht/Schatten-Relief): s. \*Modellierung
+- Schattenheilung Petri (Masaccio): 86 u. A. 168
+- Schattenlicht: 27 (Antike)
+- Scheinwerferlicht: 136; 140; 145
+- Schönheitstheorien des MA.: 64 u. A. 127
+- Schönheitswert der Farbe: 207 A. 380
+- Schnitt: 104/105 u. A. 230
+- Schwarz: s. u. \*Farbe/Einzelne Farben
+- Schwebezustand Eigenlicht / Beleuchtungslicht (15. Jh.): 82; 87 u. A. 191; 98; 100; 103; 105; 121; 171; 253
+- Schwebezustand Beleuchtungslicht / Spezifisches Farblicht (20. Jh.): 211 u. A. 389
+- Selbstleuchtende Wände (Kathedralfenster): 38 A. 62; 40 A. 64
+- Selbstlichtige Farbe (s. a. u. \*Licht und Farbe): 118; 236; 249; 252; 253; 254
+- Sendedunkel: 22 (Begriffsbildung); 30; 31; 32
+- Sendefarbe: 30 (Begriffsbildung); 32
+- Sendeglanz (des Goldes): 24 (Begriffsbildung); 31; 39; 93; 184/185; 206
+- Sendelicht: 14 (Begriffsbildung); 20-55 passim; 55 u. 70/71 (Sinnfrage); 91 (Glasfenster: Sendelichtfläche); 181/182; 253; 260
+- Sichtbar-unsichtbares Licht: s. \*Unsichtbarkeitsfaktor
+- significat, significatio: 25 A. 36; 71 A. 151; 78; 177
+- Silbergelb: 101 A. 223
+- Silbergrund: 71/72 (Liber Scivias)
+- Silberlichtfenster: 36 A. 58 (Barock); 41/42 A. 65 u. 67 (Gotik); 48 (Gotik); 198 (Barock)
+- Silberlichtigkeit (Graphik Manierismus): 193
+- Silberton (in der Malerei): 161 u. A. 321
+- Sol iustitiae: 78 u. A. 164
+- Sol verus (vera lux; s. a. \*lux, \*Gott): 77-79
+- Sonne: 99 u. A. 218; 123/124 u. A. 268, 270 (15./16. Jh.); 127 A. 274 (15. Jh.); 130/131 (16. Jh.); 149/150 (17. Jh.); 153; 163-165 (Tiepolo); 173-175 u. A. 335 (Kunstgeschichte der S.); 178; 190, 191 u. A. 361, 194, 195, 198 f. (19. Jh.)
+- Sonnenmonstranz: 99; 175
+- Sonntagslicht: 191
+- Spektralfarben: 232 u. A. 419; 234
+- Spekulation (s. a. \*Lichtmetaphysik); 71; 170 u. A. 330
+- „Spezifisches Farblicht" (20. Jh.): 210 (Begriffsbildung); 210/211 u. A. 388, 389; 218
+- Spezifische Helligkeit: 15; 28; 117; 201, 202, 204, 209, 210; 223, 229; 256
+- Spiel-Faktor des Lichts: 162 u. 165 (18. Jh.)
+- Standortlicht (s. a. u. \*Fenster): 14 u. 256 (Begriffsbildung); 23 u. A. 31 (Gold); 24 A. 33 (Gold); 31-36 (MA. u. Assisi); 36 A. 58 (Neuzeit); 41/42 A. 65 u. 67 (Kathedrale); 43-55 (frühchristlich u. MA.); 45 (Pantheon); 88-91 (14. Jh.); 88 (Neuzeit); 104 A. 229; 117 A. 255; 198 u. A. 370; 237-238; 249; 255 f.; 256-260; 264/265 (Museen)
+  - Eigenleichtigkeit: 45; 48
+  - Raumlicht: 236, 237
+  - Raumlicht und Fenstergröße (Verhältnis): 34 A. 56
+  - Raumlichtnebel: 34 (Begriffsbildung); 90; 91; 237/238
+  - und Lichtführung der Malerei: 88-91 (14./16. Jh.); 140 u. A. 297 (Caravaggio); 163 A. 325 (Tiepolo)
+  - und Bildlicht (Verhältnis): 49; 88
+  - und Buchmalerei: 35/36 A. 58; 256
+  - Standortlichtbrillen: 260 A. 448
+  - Raumverkürzung durch farbiges Standortlicht: 257
+- Stil: 186 f.
+- Strahlenglorien (s. a. \*Glorien): 99
+- Streifengründe, farbige: 27 A. 43
+- Substantial/substantiell (Begriffe): 182 A. 348
+- Substantieller Charakter des spezifischen Farblichts: 210
+- Substanzbegriff: 58; 182 u. A. 348
+- Synthetischer Bildraum (Antike): 50; 112 A. 241
+  - Bildhelle (Antike): 112 A. 241
+- Tageslicht: s. \*Licht/Leuchtlichtarten
+- Tarnfarbenanstriche: 246
+- Technik (Maltechnik) und Bildlicht: 130; 145-147 u. A. 304;
+- Teppiche: 101-104 (15. Jh.); 103 f. A. 128 (Orientteppich)
+  - Teppichfarbe: 103 f. A. 128
+- Tiefeneindruck architektonischer Räume bei farbigem Standortlicht: 257
+- Tonmalerei (17. Jh.): 150 A. 307
+- Transennen (s. a. \*Fenster/Fensterverschlüsse): 33 A. 56; 44 A. 69; 45-47 u. A. 73-75
+- Transfiguration: 22 A. 26 u. S. 76 (Evang. Ottos III.); 74-79 (Schwarzrheindorf); 79 ff. A. 168 a (Palermo); 193 A. 362 (Raphael)
+- Transformation: 258 u. A. 445
+- Transparenz, transparent: 21; 30; 31 A. 51
+  - Fenster MA. s. u. \*Fenster/Fensterverschlüsse
+  - Gotische Glasfenster: 38-41 passim, bes. A. 62, 65; 101
+  - Transparentes Licht: 110 u. A. 237 (Begriff Leonardos); 113/114 u. A. 244
+  - Transparente Farbe (und Transparenz der Farbe): 87; 95 u. A. 215 (Lasurfarbe); 100 u. A. 221; 101; 118 A. 257 (Lasurfarbe); 152 u. A. 310 (Rubens, 17. Jh.); 254 (Lasurfarbe)
+- Transzendenz, transzendent usw.: 22; 74; 78; 183-185 u. A. 350-354; 215; 217, 218
+  - immanente Transzendenz: 185 u. A. 354
+  - Transzendentalie, transzendental: 66 (nobilitas); 184 A. 352
+- Trinität: 71-73 (Liber Scivias); 94 (14. Jh.); 105 (Dürer)
+- Überlichthafte Finsternis (Dionysius Areopagita): 60 A. 99
+- Überschaubares Licht: 216
+- Überweltliches Licht: 167; 178-181; 182
+- Umgekehrte Perspektive: 35
+- Umstellung des Betrachters, innere: 235, 238, 240, 241, 250, 252
+  - \*Verhaltungsweise des Beobachters
+  - \*Wechsel im Aufmerksamkeitsakt
+- Umstimmung, farbige, des Auges (s. a. \*Psychische Gestimmtheit des Auges): 199 A. 370; 257 A. 443
+- Unbestimmte Lokalisation: 36 A. 58; 160 A. 318; 177; 232, 234, 241; 247; 248; 250; 251; 252, 262
+- Unendlichkeitsbegriff (Raum): 216
+- Unfaßliches und überschaubares Licht: 182 f.; 196 A. 366; 216
+- Ungeschaffenes Licht (Augustin; s. a. u. \*Gott, \*lux): 59; 60 A. 99; 63
+- Un-Raum: 25 f.; 36 A. 58; 92; 252
+- Unsichtbarkeitsfaktor des Lichts (sichtbar-unsichtbares Licht): 126 f. u. A. 274 (Geertgen usw.); 147 u. A. 304 (G. de la Tour); 154 f. (Rubens); 173; 179-181 u. A. 347 (Sinnfrage); 215, 217-219 (19./20. Jh.)
+- Urlicht, göttliches: 67
+- Valeurs: 161; 207 A. 380
+- Vera lux (s. a. u. \*Gott, \*lux): 77-99
+- Verbindung der Leuchtlichtarten: s. u. \*Licht/Verbindungen ...
+- Verborgenheit des Lichtes: s. \*Unsichtbarkeitsfaktor
+- Verdichtungsfläche: 40 A. 64; 232 A. 419; 241; 243
+- Verdichtungen des Lichts, Farben als: 151 (Vermeer)
+- Verglasung von Fenstern: s. \*Fenster/Fensterverschlüsse
+  - von Gemälden: 261/262, 264
+- Verhältnis Farbe/Licht: s. \*Licht und Farbe
+- Verhaltungsweise des Beobachters: 237; 238; 239/240; 258
+  - \*Umstellung des Betrachters, innere
+  - \*Wechsel im Aufmerksamkeitsakt
+- Verhüllung des überweltlichen Lichts (s. a. \*Unsichtbarkeitsfaktor): 180/181
+- Verschmelzung von Lichtarten: s. \*Einschmelzung, \*Licht/Verbindungen der Licht- und Leuchtlichtarten
+- Verstimmung (farbige) des Auges: s. \*Umstimmung
+- Vorstellungsfarben: 232; 241
+- Wände, selbstleuchtende (Kathedralfenster): 38 A. 62; 40 A. 64
+- Wandgrund, heller (Museen): 109; 262-265
+- Wandlungen der Erscheinungsweisen der Farben: s. u. \*Farbe/Erscheinungsweisen
+- Wand- und Gewölbemalerei: 31-32 (romanisch); 34-35 (Assisi); 37 A. 59 (MA.); 74-79 (MA.); 88-91 (14./15. Jh.); 128 (T. Gaddi); 161-166 passim (18. Jh.); 259 (Assisi); 260 (MA.)
+- Wasser, \*nobilitas des: 66
+- Wechsel im Aufmerksamkeitsakt: 238 u. A. 426; 250 A. 434; 258, 259
+  - \*Umstellung, innere (des Betrachters)
+  - \*Verhaltungsweise bei der Beobachtung
+- Weiß: s. u. \*Farbe/Einzelne Farben
+- Weltabgewandtheit und Weltzugewandtheit (Farben): 29 u. A. 46; 31; 42; 50; 95; 98; 101; 135; 150; 206
+- Weltliche Darstellungen (Bildlicht): 163
+- Weltliches Licht: 167; 178-181
+- Zeigelicht: 11; 14 (Begriffsbildung); 84 u. A. 179 (Begriff Leonardos); 109; 132; 137, 142 (Caravaggio); 144 (Nachfolger Caravaggios); 148 (G. de la Tour); 153; 165/166 (18. Jh., Tiepolo); 168; 176; 181/182, 183 (Sinnfrage); 261
+- Zentralperspektive und Bildlicht: 16; 114 (Alberti)
+- Zusammenhang Leuchtlicht (Lichtquelle) und Bildlicht: s. u. \*Lichtquelle
+- Zweifache Oberflächenfarbe: s. u. \*Farbe/Erscheinungsweisen
+- Zwischenmedium: 86 A. 187; 236-238; 241; 258

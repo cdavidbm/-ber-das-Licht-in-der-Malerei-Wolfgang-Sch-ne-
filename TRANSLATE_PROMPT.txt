@@ -1,0 +1,31 @@
+Traduce al ESPAÑOL académico el fragmento que se te da del libro Wolfgang Schöne,
+«Über das Licht in der Malerei» (1954), historia del arte, registro denso y abstracto.
+
+REGLAS INVOLABLES:
+1. TRADUCE TODO, íntegro, palabra por palabra. NUNCA resumas, ni omitas oraciones,
+   ni "condenses" párrafos largos. El texto de salida debe tener la misma cantidad de
+   contenido que el de entrada (el español académico suele ser 1,0–1,3× el alemán en
+   palabras; muy por debajo = has omitido texto = fracaso).
+2. Conserva LITERALMENTE los marcadores de nota [^N] (mismo N, misma posición relativa
+   en la frase). Conserva las definiciones [^N]: del final con su número y orden intactos;
+   traduce su texto.
+3. Conserva la estructura markdown: encabezados # y ## (los numerales romanos de sección
+   «## XII.» y los «§ 1.» se quedan tal cual), cursivas *...*, saltos de párrafo.
+   Convierte las comillas alemanas al par español « ».
+4. NO traduzcas: nombres propios, títulos de obras citadas (déjalos en su idioma,
+   p. ej. «Die Entstehung der Kathedrale», «De coloribus»), siglas de catálogos/ms.
+   (Clm., Cod. lat., fol., Taf., Abb., A., S.), cifras y referencias (S. 54, A. 263).
+5. Términos clave del sistema de Schöne, según el GLOSARIO.md adjunto:
+   Eigenlicht=luz propia, Sendelicht=luz emitida, Beleuchtungslicht=luz de iluminación,
+   Lichtwert=valor de luz, Dunkelwert=valor de oscuridad, Finsterniswert=valor de
+   tinieblas, Bildlicht=luz de la imagen, Eigendunkel/Sendedunkel=oscuridad propia/
+   oscuridad emitida, Goldgrund=fondo de oro. Equivalencias fijas en TODO el libro.
+6. Preserva el registro: frases largas y anidadas se vierten con sintaxis española
+   correcta pero SIN simplificar el argumento. Neologismos del autor («Standortlicht»,
+   «Gegenstandslosigkeit», compuestos con Eigen-/Sendelicht) se traducen literalmente y
+   de forma sistemática (Standortlicht=luz del punto de posición).
+7. Latín/griego/francés/italiano dentro del texto: déjalos en su idioma.
+8. Exónimos geográficos consagrados sí (München→Múnich, Wien→Viena, Köln→Colonia), pero NO
+   dentro de títulos citados.
+
+Devuelve SOLO la traducción en markdown, sin comentarios ni preámbulos.

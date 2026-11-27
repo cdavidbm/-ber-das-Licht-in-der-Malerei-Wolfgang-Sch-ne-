@@ -1,0 +1,15 @@
+_work/
+schoene_licht_ocrwork/
+markdown-es.bak-fig/
+*.bak
+ocr_run.log
+cruce.log
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc
+figuras/figp*.png
+figuras/abb??-*.png
+figuras/frontispicio-*.png
+*.tex

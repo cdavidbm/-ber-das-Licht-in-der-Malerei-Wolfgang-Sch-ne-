@@ -1,0 +1,18 @@
+{
+  "source": "schoene_licht.pdf",
+  "output_dir": "markdown",
+  "sections": [
+    { "title": "Vorwort", "start": 11, "end": 12 },
+    { "title": "Inhalt", "start": 13, "end": 15 },
+    { "title": "Einleitung", "start": 16, "end": 27 },
+    { "title": "Erstes Kapitel: Eigenlicht. Das Bildlicht des frühen und hohen Mittelalters", "start": 28, "end": 91 },
+    { "title": "Zweites Kapitel: Wandel vom Eigenlicht zum Beleuchtungslicht. Das Bildlicht des 14. und 15. Jahrhunderts", "start": 92, "end": 116 },
+    { "title": "Drittes Kapitel: Beleuchtungslicht. Das Bildlicht des 15. bis 18. Jahrhunderts (Renaissance, Manierismus, Barock)", "start": 117, "end": 199 },
+    { "title": "Viertes Kapitel: Das Bildlicht des 19. und 20. Jahrhunderts", "start": 200, "end": 236 },
+    { "title": "Anhang: Über die Erscheinungsweisen der Farben und des Lichtes", "start": 237, "end": 284 },
+    { "title": "Literaturverzeichnis (zugleich Autoren-Register)", "start": 285, "end": 296 },
+    { "title": "Verzeichnis der Kunstwerke und Künstler", "start": 297, "end": 303 },
+    { "title": "Verzeichnis der Begriffe und Sachen", "start": 304, "end": 318 },
+    { "title": "Verzeichnis der Abbildungen und Figuren", "start": 319, "end": 321 }
+  ]
+}

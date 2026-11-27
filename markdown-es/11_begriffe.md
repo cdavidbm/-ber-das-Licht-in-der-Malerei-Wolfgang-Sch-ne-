@@ -1,0 +1,932 @@
+# Índice de conceptos y materias
+
+## Observación preliminar
+
+Un asterisco (\*) delante de una palabra o concepto significa que esa palabra (concepto) ha sido recogida como entrada en el índice y puede consultarse en su lugar correspondiente en el orden alfabético. Los números simples remiten a las páginas de mi tratado; los números precedidos de una A mayúscula, a los números de las notas. Los números impresos en cursiva (es decir, los números que en la tipografía aparecen más pequeños) sirven para destacar los pasajes correspondientes. Según esto, significan p. ej.:
+
+a) 14; 160-178 = texto página 14 y especialmente texto páginas 160-178.
+
+b) 151 A. 308 = nota 308 en la página 151.
+
+c) 143 y A. 297 = página 143 (texto) y nota 297 ibídem.
+
+- Imagen refleja: 58
+- Ilustraciones: v. \*Reproducciones, \*Fotografías
+- Adaptación cromática: 257 A. 443
+- Equivalencia: 71; 106; 178
+- Modo de aparición estético de los colores: v. \*Color/Modos de aparición
+- Estado de agregación, el color como estado de agregación de la luz (Mänz): 15
+- Luz cotidiana: 191
+- Analogía, análogo: 12; 58; 62; 64; 70; 71; 80; 106; 117 A. 254
+- Luz de la imagen antigua: v. \*Luz/Pintura antigua
+- Luz aplicada (luz corpórea): 83/84 y A. 174, 179 (concepto de Leonardo)
+- Arquitectura (acortamiento espacial por la luz del punto de posición cromática): 257
+- Clases de la luz luminosa: v. \*Luz/Clases de luz luminosa
+- Luz de taller: 133; 138; 141 A. 297
+- Modos de presentación de la luz: v. \*Luz/Modos de presentación
+- Atención: v. \*Cambio en el acto de atención
+- Ojo, reajuste cromático del: 257 A. 443
+  - disposición psíquica: 199 A. 370; 260
+  - gris subjetivo del ojo: 232; 233
+- Valor expresivo del color: v. \*Color/Valores
+- Carácter acusado del color: 233; 257 (modificación con iluminación reducida)
+- Luz del espacio exterior: 133 A. 279
+- Irradiación: v. \*Emanación
+- Extenuación de los colores de la imagen (manierismo): 134 A. 281; 135 A. 284
+- Valores significativos de los colores: v. \*Color/Valores (valor expresivo)
+- Iluminación y color (relación): 14; 15; 235/236, 241, 242 s.; 249
+  - iluminación «normal»: 223; 256; 264
+  - iluminación exenta de tono: 256/257, 264
+  - iluminación cromática: 199 A. 370; 256, 257-259; 264/265
+- Iluminación (modo de iluminación) del espacio vacío: 86 A. 187; 236-239, 241, 258/259
+- Clases de iluminación en la pintura (v. t. \*Luz/Clases de luz luminosa): 242/243 (Katz)
+- Impresión de iluminación: 235/236, 241; 242; 249; 255
+- Color de iluminación: 113; 118 y A. 257, 200; 207; 235/236, 241; 249; 254
+- Luz de iluminación (v. t. \*Luz ajena): 14 (formación del concepto); 15; 16; 81; 82-106 passim (ss. XIV/XV); 84 y A. 178 (concepto de Leonardo); 109-119 (en principio); 119-132 passim (ss. XV/XVI); 132 (luz de iluminación elemental); 132-135 (s. XVI); 135-166 passim (ss. XVII/XVIII), esp. 143, 166; 196 y 209 (fin); 211 y A. 389; 215
+  - y color (relación): 147, 206-208, 242/243; 249
+- Relieve de luz de iluminación (v. t. \*Modelado): 85
+- Superficie de la imagen: v. \*Superficie del fondo pictórico
+- Tamaño de la imagen (diferencia entre cuadros grandes y pequeños): 108 y A. 235
+- Fondo de la imagen: v. en \*Fondo
+- Objeto de la imagen (representación, contenidos de la imagen) y luz/color (relación): 148; 242
+- Luz de la imagen, como fenómeno exclusivamente artístico: 18 y 252
+  - en sentido propio: 12; 14 (formación del concepto); 17; 70; 71 A. 151, 135 (manierismo); 136 (Caravaggio); 158 (Rembrandt); 249
+  - y colorido: 147, 206-208, 242/243, 249
+  - y fuente de luz/luz luminosa (conexión): v. en \*Fuente de luz
+  - y técnica pictórica: 130, 145-147 y A. 304
+  - y luz natural (relación en la Edad Media): 74-79 y A. 161a, 168a
+  - y luz del punto de posición (relación recíproca): 49; 88
+  - de representaciones profanas: 163
+- Figura de la luz de la imagen (triángulo de la luz luminosa): 168-171, 181; 188-190
+- Espacio de la imagen: v. en \*Espacio
+- Tapices figurados (tapicería): 101-104
+- Valor de imagen del color (= forma de efecto, Bühler): 243
+- Pardo: v. en \*Color/Colores individuales
+- Gafas: 260 A. 448 (gafas de luz del punto de posición); 265 A. 456 (cristal de gafas)
+- Brocados (brocados de oro): 95/96 y A. 216
+- Miniatura (v. t. \*Estilo de dibujo a pluma)
+  - Bizantina: 20 A. 20; 22 A. 26; 52 A. 80
+  - Paleocristiana: 25 A. 36; 52 A. 80
+  - Carolingia: 24/25; 52 A. 80; 91/92
+  - Otoniana: 20-28, 29 A. 46; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 166; 205; 206; 251-253
+  - Románica: 28-31; 36 y A. 58; 71-73; 91/92; 115; 206
+  - Siglo XIII: 37 y A. 60; 42 A. 68
+  - Siglos XIV y XV: 92; 94; 98 y A. 218 párrafo 2; 122 A. 264
+  - y vidriera (relación): 37 y A. 60; 92
+  - y concepto de espacio: 25-26; 28 A. 45; 36 A. 58
+  - y luz del punto de posición: 35/36 A. 58; 256
+- Concentración en haz de la luz: 110-111 (en principio); 119; 132 (s. XVI); 136/137 y 144/145 (Caravaggio); 149; 150; 156 (Rembrandt)
+- Cromaticidad: 199; 202; 203; 204; 207; 209/210; 225; 227-230; 256/257; 263; 265 A. 454
+- Vidrios de ojo de buey: 36 A. 58
+- Changeant (en el manierismo): 134 A. 281
+- circulus non vitiosus: 167 A. 326
+- Representación de los modos de aparición del color en la pintura: 243; 244; 255 A. 441
+  - de motivos lumínicos en la Edad Media: 22 A. 26; 123 y A. 266; 128; 130 A. 277
+- Valor representativo del color: v. \*Color/Valores
+- Estructura diáfana: 39; 40 A. 64; 41; 251
+- «Estructura diáfana con luz autófana»: 40 y A. 64 (formación del concepto); 92; 100
+- Diapositivas en color: 210 A. 387
+- Obra gráfica impresa: v. \*Obra gráfica
+- Dualismo luz/tinieblas (luz y oscuridad): 22; 60 A. 99; 84 (Leonardo); 85; 109; 115; 132 (ss. XV/XVI); 141 (Caravaggio); 144 (seguidores de Caravaggio); 157/158 y A. 316 (Rembrandt); 161 (s. XVIII); 182 (cuestión del sentido); 199 y 211 (impresionismo); 206 (ss. XVI/XVIII); 200, 210, 211 (s. XX)
+- Oscuridad (lo oscuro, v. t. \*Tinieblas)
+  - representación (luz nocturna): v. \*Noche
+  - tonos de color oscuros en la Edad Media: 21-22 y A. 26; 29
+  - como valor de luz en la Edad Media: 21-22; 30
+  - oscuridad propia (valor de oscuridad de la luz en la Edad Media): 22 (formación del concepto); 30; 31; 60 A. 99
+  - oscuridad emitida: 22 (formación del concepto); 30; 32
+  - luz oscura (Edad Moderna): 140, 142 (Caravaggio); 156/157 y A. 316 (Rembrandt, Caravaggio); 161 (s. XVIII)
+  - \*Claroscuro
+  - oscuridad divina (Dionysius Areopagita): 60 A. 99
+- Cruce (de la relación mundo de la imagen/espectador por la incidencia de la luz): 11/12 (Signorelli, formación del concepto); 87 (s. XV); 142 (Caravaggio); 165 (Tiepolo); 180 (cuestión del sentido)
+- Colores de superficie y de plano transparentes: v. \*Color/Modos de aparición
+- δύναμις (Dynamis): 58 y A. 89, 90
+- Plano óptico: v. \*Plano óptico
+- Piedras preciosas: 68 y A. 147; 70 A. 148; 118 A. 256
+- Oscuridad propia (valor de oscuridad de la luz en la Edad Media): 22 (formación del concepto); 30; 31; 60 A. 99
+- Color propio (color de valor propio): 30; 31; 206
+- Brillo propio (v. t. \*Brillo de oro, \*Brillo): 24 (formación del concepto); 27; 28; 29; 31; 39; 43/44; 93; 184/185; 206
+- Luz cromática de brillo propio (ventanales de catedral): 39 (formación del concepto); 42 A. 68; 55 A. 84; 101; 178
+- Luz propia: 12 (formación del concepto); 16; 20-55 passim; 50 (origen); 55 y 70/71 (cuestión del sentido); 78 (relación luz propia de la pintura / luz propia de las vidrieras); 85/86 (hacia 1400); 82-106 passim (ss. XIV/XV); 115; 120; 128; 135 y A. 284; 166; 171 y A. 331; 176; 178; 179; 181; 182; 184/185; 200; 205; 206; 210 y A. 387; 215; 253; 260
+  - del color (v. t. en \*Luz y color): 15 (Mänz); 113; 118; 206 A. 378 (Mänz)
+  - y color (relación): 205/206
+- Ligereza propia de la luz del punto de posición: 45; 48
+- Valor propio del color: v. \*Color/Valores
+- Fundición y fusión de clases de luz (v. t. \*Luz/Combinación de las clases de luz): 147/148 (G. de la Tour); 149, 150, 152 y A. 310 (s. XVII); 154/155 (s. XVII); 156-160 y A. 316 (Rembrandt); 162, 165 (s. XVIII); 171
+- Valor elemental del color (v. t. \*Colores locales): 85
+- Elementos, los cuatro: 63; 116 A. 253
+- Emanación
+  - concepto de la escolástica: 58; 61; 63; 71; 182
+  - «según la fuerza»: 58; 71; 118; 182; 184; 185
+  - «según la sustancia»: 58 (metafísica de la luz); 158 (Rembrandt); 182; 185
+  - emanación (irradiación) del color: 118; 135; 199; 200; 219; 250; 253; 261; 262
+  - la luz de la imagen como emanación (irradiación) de la luz luminosa: 127/128; 149; 152; 158
+  - el color como emanación (irradiación) de la luz luminosa: 208
+- Empíreo: 67-68, 73 A. 154
+- Ángeles, lugar de los: 67
+- Deslimitación del espacio: 216
+- Modo de iluminación del espacio vacío: v. en \*Iluminación
+- Formas de aparición de la luz mundana y supramundana: 178-181
+- Modos de aparición de los colores y de la luz: v. \*Color/Modos de aparición
+- est: 71 A. 151; 177
+- existential/existentiell (conceptos): 182 A. 348
+- Antorcha: 123; 124; 144; 145; 148; 154; 172 s. y A. 331
+
+**COLOR**
+
+Subdivisión de las entradas: 1. El color en la pintura (las épocas). 2. Colores individuales. 3. Valores de los colores. 4. Modos de aparición de los colores. 5. Color: demás entradas (en orden alfabético)
+
+**EL COLOR EN LA PINTURA (LAS ÉPOCAS)**
+
+Parte principal passim; Apéndice: 234; 240; 241 A. 428; 243-256
+
+- Pintura antigua: 249
+- Paleocristiana: 50; 52 A. 80 (miniatura)
+- Edad Media: 52 A. 80 (miniatura); 117-118 y A. 256/257; 203/204, 205/206, 210 (color/luz); 251-253, 256, 259/260
+- Otoniana: 20-22; 166; 251-253
+- Románica: 28-32
+- Gótica (s. XIII): 42 y A. 67; 251 (vidriera)
+- Siglo XIV: 85 s. y A. 185; 101 A. 222 (vidriera s. XIV)
+- Edad Moderna (ss. XV-XVIII): 115-119 (en principio); 203, 206-208 (color/luz); 242-254; 256, 259; 261-265
+- Siglo XV: 14; 15 A. 10 (Mänz); 100; 118 A. 256; 122 A. 264 (color/luz); 243; 253/254
+- Siglo XVI: 15 A. 10 (Mänz); 133-135 y A. 281, 284; 161 A. 321
+- Siglo XVII: 137 A. 290 así como 141 y A. 296 (Caravaggio); 147 (G. de la Tour); 150 s. y A. 307, 308 (s. XVII); 152 y A. 309 (Rubens); 157, 158 (Rembrandt)
+- Siglo XVIII: 161, 166
+- Siglo XIX: 198-200, 211-214 (color/luz); 254/255; 265
+- Siglo XX: 200, 204-211 (color/luz); 255/256; 262, 265
+- en Veronese: 161 A. 321
+- en Caravaggio: 137 A. 290; 141 y A. 296
+- en Rubens: 152
+- en Georges de la Tour: 147
+- en Aert van der Neer: 150 y A. 307
+- en Vermeer van Delft: 157 y A. 308
+- en Rembrandt: 157, 158
+- en Tiepolo: 166
+- en C. D. Friedrich: 212 s.
+
+**COLORES INDIVIDUALES**
+
+- Azul: 42 A. 67 (ventanales de catedral)
+- Fondo azul de la pintura: 35 (Asís); 95 A. 214 (Padua)
+- Azul celeste: 232 y A. 240; 233; 234 A. 421; 236 y A. 421 a
+- Pardo: 115/116 y A. 251, 252; 229-230 y A. 415
+- Amarillo y oro (como colores del oro): 24; 73 A. 154; 95; 96; 98; 206
+- \*Oro
+- Gris: 114/115 y A. 251, 252; 226 A. 406; 229; 230; 256
+  - Gris subjetivo del ojo: 232; 233
+- \*Grisalla
+- Verde (¿color fundamental?): 229
+- Negro: 69 A. 147 párrafo 3; 114; 114-116 y A. 252, 253; 200; 203; 206; 207; 208 A. 383; 209; 210 A. 384 a; 256
+- \*Plata
+  - Amarillo de plata (vidriera): 101 A. 223
+- Violeta (¿color fundamental?) 227
+- Blanco: 69 A. 147 párrafo 3; 73 A. 154; 114-116 y A. 252, 253; 200, 201/202; 203; 204; 206; 207; 208 A. 383; 209; 210 A. 384 a; 256; 264
+
+**VALORES DE LOS COLORES** (v. t. en \*Luz y color)
+
+- Valor expresivo (valores significativos, contenidos propios): 100; 206; 208; 210; 211; 212; 229/230; 239; 240; 241
+  - \*Expresión del color
+  - Expresión iconográfica: 206
+  - \*Intención del color
+  - \*Apartamiento del mundo y orientación hacia el mundo
+- Valor de imagen (= forma de efecto del color, Bühler): 243
+- \*Cromaticidad (valor de cromaticidad)
+- Valor de representación: 14; 21; 118 A. 257; 205 (formación del concepto); 206; 207 y A. 380; 209; 214; 249; 250 A. 434
+- Valor de oscuridad: 22; 30; 32; 35; 39; 85
+- Valor propio: 14; 20; 21; 39; 118 A. 257; 141; 205 (formación del concepto); 206; 207 y A. 380; 209; 210; 214; 249; 250 A. 434
+- Color propio (color de valor propio): 30; 31; 206
+- Valor de belleza: 207 A. 380
+- Valor elemental (v. t. \*Colores locales): 85
+- Valor de configuración (color configurador): 200; 209 y A. 384 (formación del concepto); 209-212
+- Valores de claridad: 20 (otoniano); 29 (románico)
+- Valor de luz y valor luminoso: 14 (colorido de color lumínico); 20 (valor de luz); 118 (\*color autoluminoso); 207 (valor luminoso)
+- Valor de paleta (= forma de existencia del color, Bühler): 243
+- Valores espaciales (fuerzas espaciales) del color: 26 A. 36; 36 A. 58; 203/204; 257
+
+**MODOS DE APARICIÓN DE LOS COLORES:** 6, 221/222; 231-236, 239-241 (fundamentación); 234, 235, 237, 240, 241 A. 428, 243-256 (pintura)
+
+- Color de superficie (color de objeto, color corpóreo): 201; 203; 231-236, 240-241 (fundamentación); 244-254 passim (pintura ss. XVI/XVII); 251, 252 y 253/254 (pintura de la Edad Media); 254-255 (pintura ss. XIX/XX); 256-260 (bajo iluminación exenta de tono y cromática); 261
+  - Color de superficie «dúplice»: 244-250 (pintura ss. XVI/XVIII); 254-255 (pintura s. XX)
+  - Color de superficie «indicativo»: 255 (pintura s. XX)
+  - \*Color de iluminación
+  - \*Estructura material
+  - \*Microestructura
+- Color de plano / Color libre: 203; 231-236, 239-241 (fundamentación); 244, 245 y A. 429, 246, 247 A. 430, 248, 249, 250 (pintura ss. XVI/XVIII); 251-254 (pintura de la Edad Media y s. XV); 255 (pintura s. XX); 260
+  - Color del fresco: 247 A. 430
+  - Colores de la memoria: 243; 258 A. 443
+  - Colores espectrales: 232 y A. 419; 234
+  - Colores de la representación: 232; 241
+- Color espacial (color de carácter espacial): 40 A. 64; 95 A. 215; 103 s. A. 228; 231-236, 240-241 (fundamentación); 245 A. 429; 251 (vidriera); 255 A. 441 (impresionismo)
+  - Color espacial libre: 251 (formación del concepto); 253
+  - Color del fresco: 247 A. 430
+- Colores de superficie y de plano transparentes: 233/234 (fundamentación); 244, 254; 261
+  - \*Barniz
+  - \*Colores de veladura
+  - \*Color transparente
+  - Cristal de gafas: 265 A. 456
+  - Pintura bajo vidrio: 101 A. 225; 265 A. 456
+- Modo de aparición estético: 231, 232, 233, 239/240, 241 (fundamentación); 249 (pintura ss. XVI/XVIII)
+- Transformaciones de un modo de aparición a otro: 234/235, 241 (fundamentación); 249-259 passim (pintura)
+- Representación de los modos de aparición en la pintura: 243; 244; 255 A. 441
+
+**COLOR: DEMÁS ENTRADAS**
+
+- Color, objetivo: 201; 233; 239/240
+- Color y «luz de iluminación» (relación): 206-208
+  - y piedras preciosas: v. \*Piedras preciosas
+  - y superficie: 26 A. 36
+  - y forma: 17 A. 13; 197 A. 367; 209 y A. 384; 214
+  - y oro: v. \*Oro y color cromático
+  - y claridad del fondo (relación): 109; 262-265, esp. 263
+  - y luz: v. \*LUZ Y COLOR (así como las numerosas entradas adicionales allí citadas)
+  - y espacio: v. \*Valores espaciales del color
+- Expresión del color (v. t. \*Color/Valores «Valor de expresión»): 206, 208, 210, 211, 221; 229/230, 239, 240, 261
+- Impresión de color: 239, 240, 241; 258 A. 443; 259; 263, 264
+- Sensaciones cromáticas: 201; 223
+- Coloración: v. \*Elección de los colores
+- Memoria cromática: v. \*Colores de la memoria
+- Constancia del color: 257/258 y A. 443; 259 y A. 447; 263
+- Teoría de los colores: 68 y A. 147 (Edad Media); 114 (Alberti); 116 y A. 253 (Aristóteles, Alberti, Leonardo, Goethe); 196 A. 366 (Goethe, Runge, Hegel); 206 y A. 378 (Edad Media); 208 y A. 383 (Goethe, Leonardo, Alberti); 212 (Goethe); 221-236, 239-241, 256-259 (s. XX); 231 A. 416 (Goethe)
+- Ordenación de los colores (v. t. \*Cromaticidad, \*Saturación): 223-230
+  - Doble cono (Ostwald): 21 A. 21; 223; 226 A. 405
+  - Árbol de los colores (Munsell): 227 A. 410
+  - Triángulo de los colores: 225-226 y A. 405
+  - Pentágono de los colores (Frieling): 227-228; 230 A. 415
+  - Cuerpo de los colores (Hering, Bernays): 223; 226-227
+  - Círculo cromático: 223-226
+  - Esfera de los colores (Runge): 170; 223; 226; 227
+  - Colores fundamentales: 116/117 y A. 253 (Aristóteles, Alberti, Leonardo, Goethe); 224; 227-230
+- Jerarquía de los colores (Heiß): 227 A. 418
+- Aptitud cromática: 260 A. 448
+- Elección de los colores (coloración): 20/21 y A. 22 (otoniana); 28/29 (otoniana, románica); 42 y A. 67 (ventanales de catedral); 50 y A. 80 (paleocristiana y Edad Media); 85/86 (hacia 1400); 87 A. 191 (s. XV); 101 y A. 222 (pintura sobre vidrio, s. XIV); 133-135 y A. 281, 284 (manierismo); 141 y A. 296 (Caravaggio); 147 (G. de la Tour); 150 s. y A. 307, 308 (Aert v. d. Neer, Vermeer); 157, 158 (Rembrandt); 161 A. 321 (Veronese, manierismo); 166 (Tiepolo); 198, 200, 210 (ss. XIX/XX)
+- Fondo de color: v. \*Fondo/Fondo de color
+- Ilustraciones en color: 107 y A. 234 (en principio); 135 A. 285 (Caravaggio); 210 (pintura moderna)
+  - Diapositivas: 210 A. 387
+- Luz coloreada (v. t. \*Luz-color, \*Luz y color, \*Luz del punto de posición): 151 A. 307, 308 (pintura, s. XVII); 236 (color libre); 256-260 (como iluminación)
+- Categorías de color (del sujeto experimental): 240, 241
+- Luz-color, específica (s. XX): 210 (formación del concepto); 210/211 y A. 388, 389; 218
+- Incoloridad de la luz: 127 (luz de gloria, ss. XV/XVI); 201 (en principio)
+- Materia cromática (pigmento) y color: 87 A. 191; 117-118 y A. 255-257; 199; 201; 202; 204; 207; 214 A. 391; 249; 254
+- Nivel cromático: 240, 241; 263
+- Modelado por gradaciones de color (v. t. \*Modelado): 41
+- Mosaicos de fachada: 45 A. 69
+- Engaste, el oro como: 23; 93; 94; 96; 253
+- Estilo de dibujo a pluma, alemán meridional (s. XII): 31 A. 51; 115
+- Luz festiva: 191, 192
+- Fondo de campos: v. bajo \*Fondo
+- Ventanas (v. t. \*Pintura sobre vidrio)
+  - «Estructura diáfana con luz autófana» (ventanales de catedral): 40 y A. 64 (formación del concepto); 92; 100
+  - Tamaño de las ventanas y luz espacial: 34 A. 56
+  - Contraventanas, de piedra: 33/34 A. 56 (Torcello y Tahfa)
+  - Cerramientos de ventanas (transenas, acristalamiento, etc.): 31 y A. 52 (Edad Media); 33 s. A. 56 (Edad Media); 36 s. A. 58 (ss. XV-XIX); 41 A. 65 (gótico); 43-48 y 52-55 (paleocristiano, Edad Media); 76 (Schwarzrheindorf); 90 (Sta. Croce)
+  - Ventanales de catedral como muros autoluminosos: 38 A. 62; 40 A. 64
+  - Ventanales en grisalla: 36 A. 58; 41/42 y A. 65, 67; 48; 116 A. 251
+  - Ventanales de luz plateada: 36 A. 58 y S. 198 (barroco); 41/42 A. 65, 67 así como S. 48 (gótico)
+- Lejanía y cercanía de la fuente de luz: 194/195; 218
+- Fuego: 123 y A. 266; 126 A. 274; 130
+- Figura y fondo (relación, Rubin): 252
+- Tinieblas (v. t. \*Oscuridad, \*Dualismo luz/tinieblas): 11; 60 A. 99 (Dionisio Areopagita); 83/84 y A. 176, 179 (Leonardo); 116; 117 A. 253; 132 (ss. XV/XVI); 136, 137, 141 (Caravaggio); 156-158 y A. 316 (Rembrandt); 203; 206; 208 A. 383
+  - Tinieblas superluminosas (Dionisio Areopagita): 60 A. 99
+- Barniz: 109; 133; 254; 261; 264; 265 A. 456
+- Superficie: v. \*Fondo
+  - y fondo de oro: v. \*Fondo de oro y superficie
+- Color planar: v. \*Color/Modos de aparición
+- Forma y color: v. \*Color y forma
+- Color libre: v. \*Color/Modos de aparición
+- Color espacial libre: v. \*Color/Modos de aparición
+- Luz al aire libre: 111; 112; 120/121 (s. XV); 132 (Breughel); 150 (s. XVII); 162 (s. XVIII); 193-196 y 198-200, 211 (s. XIX)
+- Luz ajena: 14 (formación del concepto); 27; 31, 41; 55; 85; 122 A. 264
+  - Color de luz ajena (v. t. \*Color de iluminación): 118 y A. 257
+  - Modelado de luz ajena: v. \*Modelado
+  - Relieve de luz ajena (v. t. \*Modelado): 93; 122 A. 264
+- Color al fresco (modo de aparición del): 247 A. 430
+- Concepto de función (para la relación luz/color): 200, 201, 202 y A. 373; 204; 205; 207; 208; 219
+- Tono de galería (v. t. \*Barniz): 109; 261
+- Luz ilusoria: 179
+- Colores de la memoria: 243; 258 A. 443
+- Carácter objetual de la obra de arte: v. \*Obra de arte
+- Color de objeto: v. \*Color/Modos de aparición «Color superficial»
+- Fondo de la imagen libre de objeto, Edad Media (sentido): 55 A. 83
+- Libertad respecto del objeto: 55, 71, 79 (luz propia); 74 (fondo de oro)
+- Amarillo (como color del oro): v. \*Color del oro
+- Óptica del cuadro: 242-244
+- Luz creada (Agustín): 59 s.; 62; 63; 67; 71
+- Valor configurador del color (color configurador): 200; 209 y A. 384 (formación del concepto); 209-212
+- Temple del ojo, psíquico: 199 A. 370; 260
+  - de la luz de la imagen: 176
+- Astros: v. \*Luna, \*Sol
+- Pintura de bóveda: 107; 161; 162; 163-166 (Tiepolo)
+- Brillo: 69 A. 147 (teoría del brillo, Edad Media); 253 (Katz)
+  - \*Brillo propio (del oro)
+  - \*Luz-color de brillo propio (ventanales de catedral)
+  - \*Brillo del oro
+  - \*Brillo emitido (del oro)
+- Vidrio: 68 y A. 147; 118 y A. 256; 233 s.; 265 A. 456
+  - Ventanales de vidrio: v. bajo \*Ventanas, \*Pintura sobre vidrio
+  - Acristalamiento de ventanas: v. \*Ventanas/Cerramientos de ventanas
+  - Acristalamiento de cuadros: 261/262; 264
+  - Cristal de gafas: 265 A. 456
+- Pintura sobre vidrio: 33/34 y A. 56 (Asís, Italia, Edad Media); 37-42 (Edad Media y gótico) 39 A. 62 (s. XIX); 68 y A. 147 (piedras preciosas); 71; 76 y A. 161 a (ventanales de vidrio y luz natural); 78; 81; 91 (superficie de luz emitida); 91/92; 95 A. 215; 100-101 (ss. XIV/XV); 185 A. 354; 205, 206; 211 A. 389 (actualidad); 251 (Edad Media); 252 A. 436
+  - Color de vidriera: 38; 40 A. 64; 42 y A. 67; 68 A. 147 (piedras preciosas); 101 A. 122; 116 (blanco y negro); 118 A. 256; 202
+    - Amarillo de plata: 101 A. 223
+  - Luz de vidriera y luz natural (relación en la Edad Media): 74-79 y A. 161 a, 168 a
+  - Luz-color de brillo propio (ventanales de catedral): 39 (formación del concepto); 42 A. 68; 55 A. 84; 101; 178
+  - «Estructura diáfana con luz autófana» (ventanales de catedral): 40 y A. 64 (formación del concepto); 92; 100
+  - Espacialidad (ventanales de catedral): 39/40 y A. 64; 100/101; 251
+  - Ventanales de catedral como muros autoluminosos: 38 A. 62; 40 A. 64
+  - Pintura bajo vidrio: 101 A. 225; 265 A. 456
+  - y miniatura de libros (relación): 37 y A. 60; 92
+- Gloria (luz de gloria): 126 A. 274; 127 (Grünewald); 128 (T. Gaddi, Torcello); 130/131 (ss. XVI/XVII); 148 (G. de la Tour); 155 (Murillo); 175; 178; 181
+- ORO (Y \*FONDO DE ORO, \*BRILLO DEL ORO): 22-26 (Edad Media, carolingio, otoniano); 28-31 passim (románico); 39 (pintura sobre vidrio); 43/44 y A. 69 (mosaicos); 50; 68; 71; 71-74 y A. 154, 157 (Liber Scivias y mosaicos); 85 y A. 184 (ss. XIV/XV); 94-100 passim (ss. XIV/XV); 101; 103; 105; 106; 118 y A. 256; 123 A. 268 (s. XV); 126 s. A. 274 (s. XV); 135 A. 284 (Tiziano); 141 A. 296 (Caravaggio); 158 (Rembrandt); 161 (s. XVIII); 185; 202; 206; 217/218 y A. 393 (Runge); 253 (Katz)
+  - y color cromático (relación): 23-26 passim; 29; 36 A. 58; 42 A. 68; 93 A. 206; 98; 100; 128 (Torcello); 135 A. 284 (Tiziano); 141 A. 296 (Caravaggio); 158 y 195 (Rembrandt); 206 (en principio)
+  - Coseidad: 24 y A. 32
+  - como engaste: 23; 93; 94; 96; 253
+  - \*Color del oro
+  - Libertad respecto del objeto: 74
+  - uso «en primer plano»: 24; 28 y A. 45; 92; 96
+  - uso «en segundo plano» (v. t. \*Segundo plano): 24/25, 28 A. 45; 92; 96
+- Brocados de oro: 95/96 y A. 216
+- Color del oro (color amarillo) del oro: 24; 73 A. 154; 95; 96; 98; 206
+- Brillo del oro (v. t. \*Brillo): 23 y A. 31; 43/44 y A. 69; 94 y A. 212; 126 A. 274; 253
+  - Brillo propio: 24 (formación del concepto); 27; 28; 29; 31; 39; 43/44; 93; 184/185; 206
+  - Brillo emitido: 24 (formación del concepto); 31; 39; 93
+  - Hipnotismo: 24 y A. 33
+  - y luz de vela: 24 A. 31
+- Fondo de oro
+  - y superficie: 25/26 y A. 35, 36; 92-99 passim
+  - y concepto de espacio: 25-26; 28 A. 45; 50; 92-99 passim, 217, 218 (Runge)
+  - Objetualización: 95-99 passim
+- Marco de oro: 96
+- Luz de polvo de oro, luz de materia de oro, medio de luz de oro: 128/129
+- Dios
+  - como luz: v. \*Metafísica de la luz
+  - como punto de luz (Dante): 178
+  - Luz festiva de Dios: 191 A. 359
+  - Oscuridad divina (Dionisio Areopagita): 60 A. 99
+  - Divina Comedia (Dante): 10 y A. 1; 67/68 y A. 146; 178
+  - Fuerza divina: 58 y A. 89, 90
+  - Luz originaria divina: 67
+  - Luz increada (Agustín): 59; 60 A. 99; 63
+  - lux vera (y Sol verus; v. t. \*lux): 77-79
+- Gráfica (grabado): 104-106 (s. XV); 115; 124 (ss. XV/XVI); 192/193 y A. 362, 363 (ss. XV-XIX y grabados de reproducción)
+- Gris: v. \*Color/Colores individuales
+- Ventanales en grisalla: 36 A. 58; 41/42 y A. 65, 67; 48; 116 A. 251
+  - Pintura en grisalla: 115 y A. 251
+- Tamaño: v. \*Tamaño de la imagen
+- Fondo
+  - y color: 109; 262-265, esp. 263
+  - y figura (Rubin): 252
+  - Fondo de la imagen en general: 55 A. 83; 91/92; 92-100 passim (ss. XIV/XV); 251 (otoniano)
+  - Fondo de color: 25/26 y A. 36; 27 A. 43; 35 (fondo azul, Asís); 85 (ss. XIV/XV); 94-93 y 95 (s. XIV); 205; 251, 252 (otoniano); 262-265, esp. 263
+  - Fondo de campos: 29-32 y A. 48-50; 206
+  - Brocados de oro como fondo: 95/96 y A. 216
+  - Fondo de oro: v. \*Oro, \*Brillo del oro, \*Color del oro, \*Fondo de oro
+  - Segundo plano: 28 y A. 45 (fondo de oro, s. XII); 43 (fondo de oro, mosaicos); 92-98 (ss. XIV/XV)
+  - Superficie del fondo pictórico (superficie real de la imagen): 244-248 y A. 433; 251; 254; 255
+  - Fondo de motivos: 92
+  - Fondo de papel, de luz propia: 105
+  - Fondo de pergamino: 26 A. 38; 30; 31 y A. 51; 251
+    - Fondo de plata: 71/72 (Liber Scivias)
+  - Fondos en franjas, coloreados: 27 A. 43
+  - Fondo mural, claro (museos): 109; 262-265
+- Colores fundamentales: 116/117 y A. 253 (Aristóteles, Alberti, Leonardo, Goethe); 224; 227-230
+- Claroscuro: 110 y A. 239 (Leonardo); 111; 121; 132; 156-160 (Rembrandt); 161 (s. XVIII)
+  - Fondo de oro en claroscuro (Rembrandt): 185
+- Claridad, específica: v. \*Claridad específica
+- Valores de claridad del color: 20 (otoniano); 29 (románico)
+- Círculo hermenéutico: 167 A. 326
+- Azul celeste: 232 y A. 240; 233; 234 A. 421; 236 y A. 421 a
+- Pintura bajo vidrio: 101 A. 225; 265 A. 456
+- Segundo plano: v. bajo \*Fondo
+- Xilografías, ss. XV/XVI: 105/106
+- Hipnotismo (efecto del brillo del oro): 24 y A. 33
+- Idealismo del color: 137 A. 290
+- Expresión iconográfica del color: 206
+- Trascendencia inmanente: 185 y A. 354
+- Concepto de inmanencia (uso): 12 (luz del mundo de la imagen inm.); 15 (luz del color inm.); 17 (historia del arte inm.); 21 A. 21 (tonos de color inm. al blanco); 116 (luz/color); 118 A. 257 (luz inmanente a la imagen); 149 A. 306 (luz/color); 185 y A. 354 (trascendencia inm.); 187; 202 A. 373 así como 206 A. 378 (color/luz); 205 s. (valor propio/luz propia); 207 (valor propio/valor de representación); 210 A. 384 a (luz de la imagen/color de la imagen); 249 (color superficial/color libre); 250 (irradiación material/inmaterial); 252 (color superficial/color planar)
+- Impresionismo, pintura del: 120; 191; 196; 197-200, 209, 211; 218; 237; 254 s. y A. 441
+- Luz luminosa indiferente: v. \*Luz/Clases de luz luminosa
+- Encarnación de la luz en el color (Mänz): 15
+- Luz de espacio interior: 133 A. 279
+- Intensidad del color (v. t. \*Carácter acusado): 257
+- Intención del color: 239, 263
+- Interpretación, esencia de la: 170 y A. 330
+  - i. «artística» de la luz de la imagen en el s. XIX: 190-192
+- Luz canalizada: 136
+- Categoría (categorías de color): 240; 241
+- Luz de sótano: 136, 138
+- Vela (como motivo de luz de la imagen): 144; 145 s.; 172 A. 331; 178; 181; 195
+  - Luz de vela y brillo del fondo de oro: 24 A. 31
+- Colores de la luz de iglesia: 198 y A. 370
+- Color corporal: v. \*Color/Modos de aparición «Color superficial»
+- Luz corporal (luz aplicada): 83/84 y A. 174, 179 (concepto de Leonardo)
+- Sombra corporal: v. bajo \*Sombra
+- Superficie de coherencia: 233; 244; 261; 262
+- Colorismo, luminarista: 151 A. 307
+- Colorido: 14 (c. de color local y de color de luz, Strauß); 240 (colorido de conjunto como \*Nivel cromático); 242 s. (c. e iluminación en la pintura)
+  - de color de luz: 14 (Strauß)
+  - y luz de la imagen: 147; 206-208; 242-243; 249
+- Concreción de la luz luminosa (conformación hacia la aprehensibilidad): 144; 149; 151; 153; 158; 171 s. y A. 331; 177 s.; 215
+- Luz cósmica: 217, 218 (s. XIX)
+- Cosmología de la Edad Media: 67-68
+- κόσμος (Kosmos, Ev. Joh. 8, 12): 74 A. 156
+- Fuerza, divina: 58 y A. 89, 90
+- «Iluminación artística» (Meder): 113 A. 242
+- «Factor artístico» en la luz de la imagen, s. XIX: 190-192
+- Luz luminosa artificial: v. \*Luz/Clases de luz luminosa
+- Arte: 18 A. 15 (Bauch); 71; 170 A. 330
+  - Teoría del arte de la Edad Media y especulación sobre la luz: 64 y A. 127; 68-70
+  - Obra de arte (carácter objetual, fundamento cósico y natural): 38 A. 62 párr. 2; 77 A. 161 a; 246; 255
+  - Voluntad artística (voluntad de luz de la imagen): 17; 18 A. 14; 37 A. 59; 113 A. 243; 130
+- Grabados en cobre: v. \*Gráfica
+- Colores de veladura: 95 y A. 215; 118 A. 257; 254; 265 A. 456
+- Luz luminosa, clases de luz luminosa: v. bajo \*Luz/Luz luminosa
+- Triángulo de la luz luminosa: 168-171; 181; 188-190
+
+**LUZ**
+
+Subdivisión de las entradas: 1. La luz en la pintura (las épocas). 2. Clases de luz, valores de luz y modos de aparición de la luz. 3. Luz luminosa. 4. Clases de luz luminosa. 5. Combinaciones de las clases de luz y de luz luminosa. 6. Modos de presentación de la luz. 7. Luz y color (relación). 8. Demás entradas en orden alfabético.
+**LA LUZ EN LA PINTURA (LAS ÉPOCAS)**
+
+- Antigüedad: 22 A. 26 (influencia perdurable); 25 A. 35; 27 y A. 41 (sombra); 45; 49; 50; 111 y A. 241; 168; 249
+- Paleocristiana: 45-51; 60
+- Edad Media: 12; 20-81; 184-185; 203/204 y 205/206, 210 (luz/color); 215; 251-253; 256, 259/260
+  - Carolingia: 24/25; 52 A. 80; 91/92
+  - Otoniana: 20-28; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 205, 206; 251-253
+  - Románica: 28-31; 36; 43/44 (mosaicos); 71-73 (Liber Scivias); 91/92
+  - Gótica (s. XIII): 37-42 (pintura sobre vidrio); 43/44 (mosaicos); 71; 91/92; 251; 252 A. 436 (pintura sobre vidrio)
+  - Siglo XIV: 84-86; 88-91; 92-96; 100/101; 116 A. 251; 122 A. 264; 128
+  - Edad Moderna (ss. XV-XVIII): 11/12; 82-166; 166-185 (cuestión del sentido); 171 (historia); 192/193 y A. 362 (gráfica); 203, 206-208 (luz/color); 215; 242-251; 256, 259; 261-265
+  - Siglo XV: 11/12; 86-88; 89; 96-106; 119-132; 171; 177; 243; 253/254
+  - Siglo XVI: 119-135; 171; 176 s.; 193
+  - Siglo XVII: 135-160; 171; 171 A. 331 (Rubens); 215-216
+  - Siglo XVIII: 161-166; 171
+  - Siglo XIX: 39 A. 62 (pintura sobre vidrio); 130 (luz luminosa sacra); 167; 176; 188-219 (198-200, 211-214: luz/color); 215-218 (cuestión del sentido); 254/255; 265
+  - Siglo XX: 200, 204-211 (luz/color); 218/219; 255/256; 262, 265
+
+**CLASES DE LUZ, VALORES DE LUZ Y MODOS DE APARICIÓN DE LA LUZ** (v. t. \*luce, \*lume, \*lumen, \*lux así como \*Luz y color)
+
+- Luz aplicada: v. \*Luz corporal
+- Modos de presentación de la luz: v. \*Luz/Modos de presentación
+- \*Luz de iluminación
+- \*Luz oscura (Edad Moderna)
+- Valor de oscuridad de la luz en la Edad Media: 21-22 y A. 26; 29
+- \*Brillo propio (del oro)
+- \*Luz-color de brillo propio (ventanales de catedral)
+- \*Luz propia
+- \*Luz coloreada
+- \*Luz-color, específica
+- \*Color libre/Color de plano: v. \*Color/Modos de aparición
+- \*Luz al aire libre
+- \*Luz ajena
+- Luz creada (Agustín): 59 s.; 62; 63; 67; 71
+- \*Brillo
+- \*Brillo del oro
+- Luz de polvo de oro, luz de materia de oro, medio de luz de oro: 128/129
+- Oscuridad divina (Dionisio Areopagita): 60 A. 99
+- \*Dios como luz
+- \*Claroscuro
+- Luz corporal (luz aplicada): 83/84 y A. 174, 179 (concepto de Leonardo)
+- \*Luz luminosa
+- \*Clases de luz luminosa
+- Éter lumínico: 66 A. 133 (corpus quintum); 165, 166 (Tiepolo)
+- Claridad de modelado (v. t. \*Modelado): 27; 171
+- Luz de revelación: 55 (formación del concepto); 71; 182
+- \*Luz refleja
+- \*Luz luminosa refleja
+- \*Luz del punto de posición
+- Claridad sintética de la imagen (Antigüedad): 112 A. 241
+- \*Luz inaprehensible y supravisible: 182 s.; 196 A. 366; 216
+- Luz increada (Agustín): 59; 60 A. 99; 63
+- Luz originaria, divina: 67
+- \*Luz mostradora
+
+**LUZ LUMINOSA** (v. t. \*Fuente de luz, \*luce, \*lux): 83/84 y A. 173, 177, 178 (conceptos de Leonardo); 109-115; 148 (enunciado del mundo de la imagen sobre la l. l.); 167/168 (l. l. como contenido); 219; 255 s.
+
+- Luz de la imagen como precipitado de la l. l.: 109-119 passim (en principio); 165/166
+- y luz de la imagen (conexión): v. bajo \*Fuente de luz
+- Lejanía y cercanía de la l. l.: 194/195; 218
+- Concreción: 144; 149; 153; 171 s. y A. 331; 177 s.; 215
+- Triángulo de la luz luminosa: 168-171; 181; 188-190
+
+**CLASES DE LUZ LUMINOSA** (v. t. \*Clases de iluminación, \*luce, \*lume, \*lux): 112-113 y A. 242, 243 (en principio); 119-181 passim; 127/128; 144 (concreción, s. XVII); 188-192 (s. XIX, en principio); 215 (historia); 242/243 (Katz)
+
+- Luz luminosa natural: 98 (y oro); 112/113 (formación del concepto); 120-124 (ss. XV/XVI); 131 (s. XVI); 133 (s. XVI); 144, 149-153 (s. XVII); 154, 155, 156 (s. XVII); 157, 158, 160 (Rembrandt); 162, 165 (s. XVIII); 168, 171 (figura de la luz de la imagen); 172-175 (resumen); 177; 180; 188-196 (s. XIX)
+  - Luz luminosa naturalista-natural (s. XIX): 113 A. 243; 149; 162; 175 s.; 190 (formación del concepto); 190-196
+  - Luz de la naturaleza (luz luminosa propiamente natural, s. XIX): 190/191; 197/198; 215
+  - Luz diurna: 121 y A. 263, 264 (s. XV); 130; 190/191; 195 A. 364 a (s. XIX); 243
+    - Luz cotidiana (s. XIX): 191
+    - Luz dominical (s. XIX): 191
+    - \*Sol
+    - \*Luna
+    - \*Noche
+  - Luz mundana (ss. XV-XVIII): 167; 178-181
+  - Luz «cósmica» (s. XIX): 217, 218
+- Luz luminosa artificial: 112/113 (formación del concepto); 124 (ss. XV/XVI); 144-148 (s. XVII, G. de la Tour); 149, 153, 154/155, 156 (s. XVII); 157, 160 (Rembrandt); 162 (s. XVIII); 168, 171 (figura de la luz de la imagen); 172 s. (cuestión del sentido); 177; 180; 188-190 así como 195 y A. 365 (s. XIX)
+  - Luz luminosa naturalista-artificial (s. XIX): 113 A. 243; 172 A. 331; 190 (formación del concepto); 190-196
+  - \*Antorcha
+  - \*Fuego
+  - \*Vela
+  - Factor de juego de la luz: 162 y 165 (s. XVIII)
+- Luz luminosa sacra: 112/113 (formación del concepto); 124-131 (ss. XV/XVI); 134/135 (manierismo); 143 (Caravaggio); 144; 148 (G. de la Tour); 149; 153-156 (s. XVII); 157, 158, 160 (Rembrandt); 162, 165 (s. XVIII); 167; 168, 171 (figura de la luz de la imagen); 172-180 (cuestión del sentido); 185; 188-193 y A. 362
+  - \*Gloria (luz de gloria)
+  - Luz festiva de Dios (s. XVII): 191 A. 359 (Hetzer)
+  - Fondo de oro en claroscuro (Rembrandt): 185
+  - Luz supramundana (ss. XV-XVIII): 167; 178-181; 182
+- Luz luminosa «indiferente» (e «indiferencia»): 112/113 y A. 242 (formación del concepto); 121/122 y A. 264 (s. XV); 123, 124, 128, 130, 131 y A. 278 (s. XV); 133/134 (manierismo); 138, 140, 141 (Caravaggio); 144, 147, 148 (G. de la Tour); 149, 151 y A. 307 así como 153, 154 (s. XVII); 157, 158 (Rembrandt); 162 (s. XVIII); 167; 168, 171 y A. 331 (figura de la luz de la imagen); 175-180 (cuestión del sentido); 185; 188-193 y A. 362 (en principio); 211 A. 389; 215; 216
+- «Interpretación» de la luz de la imagen naturalista (s. XIX): 190-192
+  - «Factor artístico»: 190-192
+  - Luz festiva: 191, 192
+  - Iluminación «artística» (ss. XVI-XVIII, Meder): 113 A. 242
+
+**COMBINACIONES DE LAS CLASES DE LUZ Y DE LUZ LUMINOSA** (v. t. bajo \*Fundición, \*Inmanencia)
+
+- Luz luminosa natural / artificial: 145 (s. XVII); 149 (Elsheimer); 162 (s. XVIII); 172 (resumen)
+- Luz luminosa natural / sacra: 131 (Rafael); 153 (s. XVII); 156 (s. XVII); 158/160 (Rembrandt); 162, 165 (Tiepolo); 172-175 (resumen); 191 y A. 360 (Rubens)
+- Luz luminosa artificial / sacra: 148 (G. de la Tour); 153 (s. XVII); 154 s. (Rubens); 156 (s. XVII); 160 (Rembrandt); 172/173 y 175 (resumen)
+- Luz luminosa natural / artificial / sacra: 162, 165 (s. XVIII); 172-175 (resumen)
+- Luz luminosa indiferente / natural: 121-124 (s. XV); 149/150 (s. XVII)
+- Luz luminosa indiferente / artificial: 124 (s. XV); 147 (G. de la Tour)
+- Luz luminosa indiferente / sacra: 134-135 (manierismo); 147/148 (G. de la Tour); 175-178 (resumen y cuestión del sentido)
+- Luz luminosa / luz oscura: 140 (Caravaggio); 156-158 (Rembrandt)
+- Luz propia / luz de iluminación (estado de equilibrio, s. XV): 82; 87 y A. 191; 98; 100; 103; 105; 121; 171; 253
+- Luz de iluminación / luz-color específica (estado de equilibrio, s. XX): 211 y A. 389
+
+**MODOS DE PRESENTACIÓN DE LA LUZ:** 110-113 (en principio); 119/120 (ss. XV/XVI); 132 s. (s. XVI); 136 (Caravaggio); 149-153 (s. XVII); 156 (Rembrandt); 179 (de la l. mundana); 193 (s. XIX)
+
+- Luz de taller: 133; 138; 141 A. 297
+- Luz de la imagen como emanación de la luz luminosa: 127/128; 149; 152; 158
+- Concentración en haz de la luz: 110-111 (en principio); 119; 132 (s. XVI); 136/137 y 144/145 (Caravaggio); 149; 150; 156 (Rembrandt)
+- y formas de aparición de la luz luminosa mundana y supramundana: 178-181
+- Lejanía y cercanía de la luz luminosa: 194/195; 218
+- \*Luz al aire libre
+- Luz canalizada: 136
+- Luz de sótano: 136, 138
+- Luz luminosa (fuente de luz) en el mundo de la imagen mismo: v. bajo \*Fuente de luz
+- \*Conducción de la luz (incidencia de la luz)
+- Precipitado lumínico de la luz luminosa, la luz de la imagen como: 109-119 passim (en principio); 165/166
+- \*Fuente de luz
+- Puntualidad de la luz luminosa: v. bajo \*Fuente de luz/Puntualidad
+- \*Luz refleja
+- \*Luz luminosa refleja
+- Alcance de la luz luminosa: 196 y A. 365
+- Luz de proyector: 136; 140; 145
+- \*Luz transparente
+- \*Factor de invisibilidad de la luz
+- Velamiento (de la luz supramundana): 180/181
+- Conexión luz de la imagen/fuente de luz: v. bajo \*Fuente de luz
+
+**LUZ Y COLOR (RELACIÓN)**
+
+En principio: 14-16; 16 A. 13; 19; 115; 116/117; 196 A. 366 (Hegel); 200-205; 235/236, 241 y A. 428
+
+En las distintas épocas (pintura): 20/21, 27 (otoniana); 28-31 passim (románica); 85/86 (hacia 1400); 95 y A. 215 (s. XIV); 115; 116/117 (Edad Media y Edad Moderna); 133-135 y A. 281, 284 (manierismo, Tiziano); 141 y A. 296 (Caravaggio); 147 (G. de la Tour); 150 s. y A. 307, 308 (Aert v. d. Neer, Vermeer); 152 y A. 309 (Rubens, reflejos); 157, 158 (Rembrandt); 197-214 passim: 200-205 (en general), 203/204, 205/206, 210 (Edad Media), 203, 206-208 (Edad Moderna), 198-200, 211-214 (s. XIX), 200, 204-211 (s. XX); 244 (en general); 242-251 (ss. XVI/XVIII); 243, 253/254 (s. XV); 251-253 (Edad Media); 254-256 (ss. XIX/XX); 256, 259/260 (\*Luz del punto de posición); 261-265 (cuestiones museísticas)
+
+Otras entradas:
+- Carácter acusado del color: 233; 257 (modificación con iluminación reducida)
+- Extenuación de los colores de la imagen (manierismo): 134 A. 281; 135 A. 284
+- \*Iluminación y color
+- \*Color de iluminación
+- \*Luz de iluminación y color
+- \*Luz de la imagen y colorido
+- Tonos de color oscuros en la Edad Media: 21-22 y A. 26; 29
+- Piedras preciosas: 68 y A. 147; 70 A. 148; 118 A. 256
+- \*Luz-color de brillo propio (ventanales de catedral)
+- \*Luz propia del color
+- Luz propia y color (relación): 205/206
+- Valor elemental del color: 85
+- \*Emanación del color
+- Modos de aparición del color: v. \*Color/Modos de aparición
+- El color como estado de agregación de la luz (Mänz): 15
+- El color como emanación de la luz luminosa: 208
+- Los colores como condensaciones de la luz: 151 (Vermeer)
+- Color y claridad del fondo (relación): 109; 262-265, esp. 263
+- \*Teoría de los colores
+- Diapositivas en color: 210 A. 387
+- \*Luz coloreada
+- \*Luz-color, específica
+- Incoloridad de la luz: 127 (luz de gloria, ss. XV/XVI); 201 (en principio)
+- Modelado por gradaciones de color: 41
+- Barniz: 109; 133; 254; 261; 264; 265 A. 456
+- Color del fresco: 247 A. 430
+- \*Concepto de función (para la relación luz/color)
+- Colores de la memoria: 243; 258 A. 443
+- \*Brillo
+- \*Oro y color cromático
+- \*Color del oro
+- Fondo de oro en claroscuro (Rembrandt): 185
+- Valores de claridad del color: 20 (otoniano); 29 (románico)
+- \*Concepto de inmanencia (para la relación luz/color)
+- Encarnación de la luz en el color (Mänz): 15
+- Colores de la luz de iglesia: 198 y A. 370
+- \*Colorido
+- Colores de veladura: 95 y A. 215; 118 A. 257; 254; 265 A. 456
+- Colorido de color de luz (Strauß): 14
+- Forma lumínica del color (Mänz): 118 A. 257
+- \*Valor de luz y valor luminoso del color
+- Colorismo luminarista: 151 A. 307
+- \*Colores naturales
+- Fosforescencia (color, luz de la imagen): 21 A. 21; 134 A. 283
+- Luz luminosa refleja del color: 208
+- receptione di lumi (Alberti, para colores): 114; 208 A. 383
+- \*Saturación (color saturado)
+- Color autoluminoso: 118; 236; 249; 252; 253; 254
+- Color emitido: 30 (formación del concepto); 31; 32
+- Tono plateado en la pintura: 161 y A. 321
+- Colores espectrales: 232 y A. 419; 234
+- \*Claridad específica
+- \*Luz del punto de posición
+- \*Transparencia, color transparente
+- Colores de la representación: 232; 241
+
+**LUZ: DEMÁS ENTRADAS**
+
+Luz = incolora: 127 (luz de gloria, ss. XV/XVI); 201 (en principio)
+
+Luz y tinieblas: v. \*Dualismo luz/tinieblas, \*Oscuridad
+
+Éter lumínico: 66 A. 133 (corpus quintum); 165, 166 (Tiepolo)
+- Imágenes luminosas, en color: 210 A. 387
+- Colorido de color de luz (Strauß): 14
+- Conducción de la luz (v. t. \*Luz/Modos de presentación): 19; 84 (ss. XIV/XV); 88-91 (ss. XIV/XV); 113 (en principio); 134 A. 281 (Tintoretto); 132 (s. XVI); 136 y A. 288 así como S. 138, 140 y A. 294, 142 s. (Caravaggio); 156 (Rembrandt); 161 (s. XVIII)
+  - y luz del punto de posición: 88-91 (ss. XV/XVI); 140 (Caravaggio); 163 A. 325 (Tiepolo)
+- Forma lumínica del color (Mänz): 118 A. 257
+- Teoría de la luz (v. t. \*Teoría de los colores):
+  - Antigüedad: 114
+  - Edad Media (v. t. \*Metafísica de la luz): 68-70 y A. 147; 114; 116 A. 253
+  - Alberti: 114-115
+  - Leonardo: 83-84; 109-110
+  - Lomazzo: 112 s. A. 242
+  - Hegel: 196 A. 366
+- Metafísica de la luz (ontología de la luz, \*especulación sobre la luz, simbólica de la luz): 55-71, 79-81, 118 (Edad Media); 158 A. 318 (Rembrandt, D. Frey)
+- Motivos lumínicos, representación en la Edad Media: 22 A. 26; 123 y A. 266; 128; 130 A. 277
+- Precipitado lumínico de la luz luminosa: 109-115 passim (en principio); 165/166
+- Fuente de luz (v. t. \*Luz luminosa, \*Concentración en haz de la luz, \*Conducción de la luz): 16 (f. de l. y perspectiva central); 111 s. A. 241 (pintura antigua); 182 (en principio); 194-196, 216, 218 (lejanía y cercanía, s. XIX)
+  - Lejanía y cercanía de la fuente de luz: 194/195; 218
+  - Representación figurativa en la Edad Media: 22 A. 26; 123 y A. 266; 128; 130 A. 277
+  - y luz de la imagen (conexión): 89 (Alberti); 110-111 y 113, 115 (en principio); 119/120 (ss. XV/XVI); 133 (manierismo); 136 y 143 (Caravaggio); 149-156 passim, esp. 148 (s. XVII); 165 s.
+  - en el mundo de la imagen mismo: 111 (en principio); 112 A. 241 (pintura antigua); 120; 123-128 passim (ss. XV/XVI); 145-148 (G. de la Tour); 149; 151-153 (luz luminosa refleja); 156, 158 (Rembrandt)
+    - \*Antorcha
+    - \*Fuego
+    - \*Vela
+    - \*Luna
+    - \*Sol
+  - Punto fuente de luz: 126 (Grünewald); 128 (T. Gaddi); 130; 140-149 passim (Caravaggio); 149 (s. XVII); 154 s. (Rubens); 165 (Tiepolo); 171; 177
+  - Puntualidad de la fuente de luz (de la luz luminosa): 140-149 passim (Caravaggio); 149 (s. XVII); 154 s. (Rubens); 171; 176; 177; 178; 179
+- Cuenco de luz: 162; 194; 216
+- Especulación sobre la luz y teoría del arte en la Edad Media: 64 y A. 127; 68-70
+- Temples lumínicos: 19; 176 (temple)
+- Simbólica de la luz: v. \*Metafísica de la luz
+- Valor de luz y valor luminoso del color: 20; 207
+- Colores locales: 14; 87 (s. XV); 151 A. 308 (c. l. como valores de luz en Vermeer); 207/208 y A. 381; 243; 254 y A. 438, 439; 259 y A. 447
+- Localización de los colores (v. t. \*Localización indeterminada): 232; 233; 234, 247 A. 432
+- luce (luz luminosa causal): 83/84 y A. 174, 177, 179 (concepto de Leonardo); 114 (Alberti)
+  - luce del occhio (Cennini): 114
+  - luce del sole (Cennini): 114
+- Claridad del aire: 236; 237
+- Perspectiva aérea y cromática: 121; 207 A. 380
+- Sombra aérea: 86 y A. 187; 237; 238
+- lume applicato (Leonardo): 83/84 y A. 174, A. 177-179
+  - artificiale (Lomazzo): 112 A. 242
+  - divino (Lomazzo): 112 A. 242
+  - naturale (Lomazzo): 112 A. 242
+  - particulare (Leonardo): 110 y A. 237, 238
+  - riflesso (Leonardo): 110 y A. 237; 113
+  - trasparente (Leonardo): 110 y A. 237; 113/114 y A. 244
+  - universale (Leonardo): 110 y A. 238
+- lumen (Bonaventura): 63
+- Colorismo luminarista: 151 A. 307
+- lux: 58 y A. 90 (religiones mistéricas y N. T.); 63 (Bonaventura)
+  - lux vera (y Sol verus; v. t. bajo \*Dios): 77-79
+- Magia de la apariencia cromática (Hegel): 152 A. 309
+- Pintura (v. t. \*Miniatura, \*Pintura de bóveda, \*Pintura sobre vidrio, \*Pintura en grisalla, \*Impresionismo, \*Mosaicos, \*Pintura mural): Parte principal passim; Apéndice: 234; 235; 237; 240; 241 A. 428; 243-256
+  - Antigüedad: 22 A. 26 (influencia perdurable); 25 A. 35; 27 y A. 41 (sombra); 45; 49; 50 (espacio); 111 y A. 241; 116 A. 251 (grisalla); 168; 249
+  - Paleocristiana: 25 A. 36; 52 A. 80
+  - Bizantina: 20 A. 20; 22 A. 26; 52 A. 80
+  - Edad Media: 12; 20-81; 91/92; 166; 184-185; 203/204, 205/206, 210 (luz/color); 215; 251-253 (luz/color); 256, 259/260
+  - Carolingia: 24/25; 52 A. 80; 91/92
+  - Otoniana: 20-28; 36 A. 58; 37 A. 59; 39; 52 A. 80; 60; 71; 91/92; 166; 205; 206; 251-253
+  - Románica: 28-31; 36; 43/44 (mosaicos); 71-73; 91/92
+  - Siglo XIII: 37-42; 43/44 (mosaicos); 71; 91/92; 251; 252 A. 436 (pintura sobre vidrio)
+  - Siglo XIV: 84-86; 88-96; 100/101; 116 A. 251; 122 A. 264; 128
+  - Siglo XV: 84-86; 89; 96-106; 119-132; 171; 177; 243; 253/254
+  - Edad Moderna (ss. XVI-XVIII): 203, 206-208 (luz/color); 215; 242-251; 256, 259; 262-265
+  - Siglo XVI: 119-135; 171; 176 s.; 193
+  - Siglo XVII: 135-160; 171 A. 331 (Rubens); 175; 194, 212, 215-216 (concepto de espacio)
+  - Siglo XVIII: 161-166; 171
+  - Siglo XIX: 39 A. 62 (pintura sobre vidrio); 130; 117 A. 304; 188-219 passim (de ello 197-200 y 211-214: luz/color); 254/255
+  - Siglo XX: 200, 204, 209-211, 214 (luz/color); 219; 255/256; 262, 265
+- Superficie del fondo pictórico (superficie real de la imagen): 244-248 y A. 443; 251; 254; 255
+- Técnica pictórica y luz de la imagen: 130; 145/147 y A. 304
+- Materia: v. \*Materia cromática (pigmento)
+- Estructura material (de la superficie objetual cromática y de la \*superficie del fondo pictórico): 52 (mosaico); 232 y A. 418; 241; 243; 245; 248 s.; 251; 252; 254
+- Observaciones metodológicas: 5-6; 12-19; 65 A. 127 (Paatz); 82; 107-109; 143; 166-170 y A. 326, 330; 183/184 y A. 350-353; 186-188; 204-205; 221-222; 242-244
+  - Magia conceptual: 19
+  - circulus non vitiosus (círculo hermenéutico): 165 A. 327
+  - Esencia de la interpretación: 170 y A. 330
+- Microestructura de la superficie cromática: 232; 233; 241; 243; 245; 248 s.; 251; 254; 260
+- Modelado (\*Relieve de luz de iluminación, \*Modelado por gradaciones de color, \*Relieve de luz ajena, \*Claridad de modelado, \*relievo): 27/28 (otoniano); 29, 31 (románico); 41 (modelado por gradaciones de color); 43 (mosaicos); 49/50 (paleocristiano); 55 y A. 84 (cuestión del sentido); 84/85 y A. 181 (s. XIV); 87 A. 191 (s. XV); 88 s. y 91 (s. XIV); 93; 95; 96; 122 A. 264 (ss. XIV/XV); 128; 171; 184; 205; 206; 251/252 (otoniano)
+  - Claridad de modelado: 27; 171
+- Luna: 99 A. 218; 123/124 y A. 268 (ss. XV/XVI); 149/150 (s. XVII); 153; 154; 173; 181; 185; 190 y A. 357
+- Mosaicos (v. t. \*Mosaicos de fachada): 43-55; 74; 79 ss. A. 168 a (Palermo); 96 A. 216; 123 A. 266
+- multiplicatio lucis: 63
+- Museos (muros claros): 109; 262-265
+  - Luz de museo: 32 A. 54; 35 A. 58; 37 A. 58 (Vaticano); 104 A. 229; 259
+- Fondo decorado con motivos: 92
+- Religiones mistéricas, helenísticas: 58; 59 A. 90 y 92; 65
+- Mística de la luz solar natural: 191 A. 361
+- Noche, oscuridad nocturna (en la pintura): 22 A. 26 (Edad Media); 99 A. 218; 123/124 y A. 268; 126 A. 274 (todo s. XV)
+- Cercanía del color: 250
+  - y lejanía de la fuente de luz: 194/195; 218
+- Luz luminosa natural: v. bajo \*Luz/Clases de luz luminosa
+- Luz luminosa naturalista-natural: v. bajo \*Luz/Clases de luz luminosa
+  - luz luminosa artificial: v. bajo \*Luz/Clases de luz luminosa
+- Colores naturales: 197/198 y A. 370 (formación del concepto); 200; 210; 211 A. 389; 265
+- Piedad natural: 173
+- Luz de la naturaleza (propiamente luz luminosa natural): 190/191; 197/198; 215
+  - y luz de la imagen/luz de vidriera en la Edad Media: 74-79 y A. 161 a, 168 a
+  - y color: v. \*Colores naturales
+- Precipitado de la luz luminosa en la imagen: 109-115 passim (en principio); 165/166
+- Nivel (nivel cromático): 240, 241; 263
+- nobilitas, nobilis: 62 y A. 110; 66 y A. 130, 133; 69 A. 147; 79; 184 A. 352
+- Iluminación «normal»: 223; 256; 264
+- Color objetivo: 201; 223; 239/240
+- Luz de revelación: 55 (formación del concepto); 71; 182
+- Óptica (Antigüedad, Edad Media, Alberti): v. bajo \*Teoría de la luz
+- Plano óptico: 14; 91; 158; 167 A. 327; 183 A. 349; 196 A. 366 (Hegel); 199; 203, 204; 207; 245; 247/248 y A. 432; 249; 250; 254 y A. 440; 261; 262; 264
+- Alfombra oriental: 103 s. A. 228
+- Paleta: 161; 198; 240
+  - Valor de paleta (= forma de existencia del color, Bühler): 243
+- Panorama (panorama circular): 246
+- Fondo de papel, de luz propia: 105
+- participatio: 63 A. 120; 64
+- Pastel: 161
+- perfectus: 62 y A. 110
+- Fondo de pergamino: 26 A. 38; 30; 31 y A. 51; 251
+- Perspectiva:
+  - Perspectiva aérea y cromática: 121; 207 A. 380
+  - p. invertida: 35
+  - Perspectiva central y luz de la imagen: 16; 114 (Alberti)
+- Pigmento: v. \*Materia cromática
+- φῶς (Phôs): 58 y A. 90 (religión mistérica y N. T.); 74 y A. 156 (Joh. 8, 12)
+- Fosforescencia (color y luz de la imagen): 21 A. 21; 134 A. 283
+- Fotografías de pinturas: 108 A. 234; 210 A. 387
+- Disposición psíquica del ojo: 199 A. 370; 260
+- Puntualidad de la fuente de luz: v. bajo \*Fuente de luz
+- Marco: 96 (marco dorado); 245, 246, 251; 262; 263 A. 453
+- Espacio (y concepto de espacio)
+  - en la pintura antigua: 50; 112 A. 241
+  - en la miniatura: 25-26; 28 A. 45; 36 A. 58
+  - en la pintura sobre vidrio: 39/40 y A. 64; 100/101; 251
+  - en la pintura de los ss. XVII-XIX: 194; 212; 215-218; 264
+  - en la alfombra oriental: 103 s. A. 228
+  - y fondo de oro: v. \*Fondo de oro y concepto de espacio
+  - Iluminación o modo de alumbrado del espacio vacío: 86 A. 187; 236-239, 241; 258/259
+  - Deslimitación: 216
+  - Espacio cósmico: 216, 217 (s. XIX)
+  - Espacio pictórico sintético (Antigüedad): 50; 112 A. 241
+  - Espacio infinito y limitado: 194
+  - No-espacio: 25 s.; 36 A. 58; 92; 252
+- Fin del espacio (en Dante): 68 A. 146
+- Color espacial (y color espacial libre): v. \*Color/Modos de aparición
+- Luz espacial: 236, 237
+  - y tamaño de las ventanas (relación): 34 A. 56
+- Niebla de luz espacial: 34 (formación del concepto); 90; 91; 237/238
+- Cuenco espacial (cf. \*Cuenco de luz): 216
+- Acortamiento espacial por la luz del punto de posición cromática: 257
+- Valores espaciales (fuerzas espaciales) de los colores: 26 A. 36; 36 A. 58; 203/204, 257
+- receptione di lumi (Alberti, para colores): 114; 208 A. 383
+- Reflejos: 152 y A. 309 (s. XVII, Hegel)
+- Luz refleja: 11; 110 y A. 237 (Leonardo); 113; 193; 263 (muros de museo)
+- Luz luminosa refleja, luz luminosa de reflejo: 133-135 (manierismo); 145-146 (G. de la Tour); 151-153 (s. XVII); 152 y 154 (Rubens); 155; 156, 158 (Rembrandt); 161, 165 (Tiepolo); 193 (s. XIX); 208, 210 (l. l. r. del color)
+  - del color: 208
+- Alcance de la luz luminosa: 195 y A. 365
+- rilievo (Cennini): 85; 88 s.; 114
+- Grabados de reproducción: 192/193 y A. 362
+- Reproducciones, en color (v. t. \*Diapositivas): 107 y A. 234 (en principio); 135 A. 285 (Caravaggio); 210 (pintura moderna)
+- Panoramas circulares: 246
+- Saturación (y color saturado): 38/39, 42 (ventanales góticos); 223; 227; 257 (modificación con iluminación reducida)
+- Luz luminosa sacra: v. \*Luz/Clases de luz luminosa
+- Sombra: 5; 11; 12; 27 y A. 41 (Antigüedad y Edad Media); 49/50 (paleocristiana); 62 y A. 108 (metafísica de la luz); 73 A. 155 (Hildegard v. Bingen); 83/84 y A. 175-179 (conceptos de Leonardo); 84-88 passim (ss. XIV/XV); 93 y 96/97 (s. y fondo de oro ss. XIV/XV); 101 y A. 224 (pintura sobre vidrio s. XV); 103/104 (tapices figurados s. XV); 110/111 (Leonardo y en principio); 114 (Alberti); 121; 132 (s. XVI); 161 (s. XVIII); 199 (s. XIX); 200, 209 (s. XX)
+  - Sombra corpórea: 83 y A. 175 (concepto)
+  - Sombra aérea: 86 y A. 187; 237; 238
+  - Sombra arrojada: 27 y A. 41 (Antigüedad y Edad Media); 83 y A. 175 (concepto); 84-88 passim (ss. XIV/XV)
+  - Modelado (relieve de luz/sombra): v. \*Modelado
+- Curación por la sombra de san Pedro (Masaccio): 86 y A. 168
+- Luz de sombra: 27 (Antigüedad)
+- Luz de proyector: 136; 140; 145
+- Teorías de la belleza de la Edad Media: 64 y A. 127
+- Valor de belleza del color: 207 A. 380
+- Corte: 104/105 y A. 230
+- Negro: v. bajo \*Color/Colores individuales
+- Estado de equilibrio luz propia / luz de iluminación (s. XV): 82; 87 y A. 191; 98; 100; 103; 105; 121; 171; 253
+- Estado de equilibrio luz de iluminación / luz-color específica (s. XX): 211 y A. 389
+- Muros autoluminosos (ventanales de catedral): 38 A. 62; 40 A. 64
+- Color autoluminoso (v. t. bajo \*Luz y color): 118; 236; 249; 252; 253; 254
+- Oscuridad emitida: 22 (formación del concepto); 30; 31; 32
+- Color emitido: 30 (formación del concepto); 32
+- Brillo emitido (del oro): 24 (formación del concepto); 31; 39; 93; 184/185; 206
+- Luz emitida: 14 (formación del concepto); 20-55 passim; 55 y 70/71 (cuestión del sentido); 91 (vidriera: superficie de luz emitida); 181/182; 253; 260
+- Luz visible-invisible: v. \*Factor de invisibilidad
+- significat, significatio: 25 A. 36; 71 A. 151; 78; 177
+- Amarillo de plata: 101 A. 223
+- Fondo de plata: 71/72 (Liber Scivias)
+- Ventanales de luz plateada: 36 A. 58 (barroco); 41/42 A. 65 y 67 (gótico); 48 (gótico); 198 (barroco)
+- Luminosidad plateada (obra gráfica del manierismo): 193
+- Tono plateado (en la pintura): 161 y A. 321
+- Sol iustitiae: 78 y A. 164
+- Sol verus (vera lux; v. t. \*lux, \*Dios): 77-79
+- Sol: 99 y A. 218; 123/124 y A. 268, 270 (ss. XV/XVI); 127 A. 274 (s. XV); 130/131 (s. XVI); 149/150 (s. XVII); 153; 163-165 (Tiepolo); 173-175 y A. 335 (historia del arte del s.); 178; 190, 191 y A. 361, 194, 195, 198 s. (s. XIX)
+- Custodia solar: 99; 175
+- Luz dominical: 191
+- Colores espectrales: 232 y A. 419; 234
+- Especulación (v. t. \*Metafísica de la luz); 71; 170 y A. 330
+- «Luz-color específica» (s. XX): 210 (formación del concepto); 210/211 y A. 388, 389; 218
+- Claridad específica: 15; 28; 117; 201, 202, 204, 209, 210; 223, 229; 256
+- Factor de juego de la luz: 162 y 165 (s. XVIII)
+- Luz del punto de posición (v. t. bajo \*Ventanas): 14 y 256 (formación del concepto); 23 y A. 31 (oro); 24 A. 33 (oro); 31-36 (Edad Media y Asís); 36 A. 58 (Edad Moderna); 41/42 A. 65 y 67 (catedral); 43-55 (paleocristiano y Edad Media); 45 (Panteón); 88-91 (s. XIV); 88 (Edad Moderna); 104 A. 229; 117 A. 255; 198 y A. 370; 237-238; 249; 255 s.; 256-260; 264/265 (museos)
+  - Ligereza propia: 45; 48
+  - Luz espacial: 236, 237
+  - Luz espacial y tamaño de las ventanas (relación): 34 A. 56
+  - Niebla de luz espacial: 34 (formación del concepto); 90; 91; 237/238
+  - y conducción de la luz de la pintura: 88-91 (ss. XIV/XVI); 140 y A. 297 (Caravaggio); 163 A. 325 (Tiepolo)
+  - y luz de la imagen (relación): 49; 88
+  - y miniatura: 35/36 A. 58; 256
+  - Gafas de luz del punto de posición: 260 A. 448
+  - Acortamiento espacial por la luz del punto de posición cromática: 257
+- Estilo: 186 s.
+- Glorias radiantes (v. t. \*Glorias): 99
+- Fondos de franjas, cromáticos: 27 A. 43
+- Substantial/substantiell (conceptos): 182 A. 348
+- Carácter sustancial de la luz-color específica: 210
+- Concepto de sustancia: 58; 182 y A. 348
+- Espacio pictórico sintético (Antigüedad): 50; 112 A. 241
+  - Claridad pictórica (Antigüedad): 112 A. 241
+- Luz diurna: v. \*Luz/Clases de luz luminosa
+- Pinturas de camuflaje: 246
+- Técnica (técnica pictórica) y luz de la imagen: 130; 145-147 y A. 304;
+- Tapices: 101-104 (s. XV); 103 s. A. 128 (alfombra oriental)
+  - Color de tapiz: 103 s. A. 128
+- Impresión de profundidad de espacios arquitectónicos con luz del punto de posición cromática: 257
+- Pintura tonal (s. XVII): 150 A. 307
+- Transenas (v. t. \*Ventanas/Cerramientos de ventanas): 33 A. 56; 44 A. 69; 45-47 y A. 73-75
+- Transfiguración: 22 A. 26 y S. 76 (Evang. Ottos III.); 74-79 (Schwarzrheindorf); 79 ss. A. 168 a (Palermo); 193 A. 362 (Rafael)
+- Transformación: 258 y A. 445
+- Transparencia, transparente: 21; 30; 31 A. 51
+  - Ventanas de la Edad Media v. bajo \*Ventanas/Cerramientos de ventanas
+  - Ventanales góticos: 38-41 passim, esp. A. 62, 65; 101
+  - Luz transparente: 110 y A. 237 (concepto de Leonardo); 113/114 y A. 244
+  - Color transparente (y transparencia del color): 87; 95 y A. 215 (color de veladura); 100 y A. 221; 101; 118 A. 257 (color de veladura); 152 y A. 310 (Rubens, s. XVII); 254 (color de veladura)
+- Trascendencia, trascendente, etc.: 22; 74; 78; 183-185 y A. 350-354; 215; 217, 218
+  - trascendencia inmanente: 185 y A. 354
+  - Trascendental (sust.), trascendental: 66 (nobilitas); 184 A. 352
+- Trinidad: 71-73 (Liber Scivias); 94 (s. XIV); 105 (Dürer)
+- Tinieblas superluminosas (Dionisio Areopagita): 60 A. 99
+- Luz abarcable con la vista: 216
+- Luz supramundana: 167; 178-181; 182
+- Perspectiva invertida: 35
+- Reajuste del espectador, interior: 235, 238, 240, 241, 250, 252
+  - \*Modo de comportamiento del observador
+  - \*Cambio en el acto de atención
+- Reajuste, cromático, del ojo (v. t. \*Disposición psíquica del ojo): 199 A. 370; 257 A. 443
+- Localización indeterminada: 36 A. 58; 160 A. 318; 177; 232, 234, 241; 247; 248; 250; 251; 252, 262
+- Concepto de infinitud (espacio): 216
+- Luz inaprehensible y abarcable con la vista: 182 s.; 196 A. 366; 216
+- Luz increada (Agustín; v. t. bajo \*Dios, \*lux): 59; 60 A. 99; 63
+- No-espacio: 25 s.; 36 A. 58; 92; 252
+- Factor de invisibilidad de la luz (luz visible-invisible): 126 s. y A. 274 (Geertgen, etc.); 147 y A. 304 (G. de la Tour); 154 s. (Rubens); 173; 179-181 y A. 347 (cuestión del sentido); 215, 217-219 (ss. XIX/XX)
+- Luz originaria, divina: 67
+- Valeurs: 161; 207 A. 380
+- Vera lux (v. t. bajo \*Dios, \*lux): 77-99
+- Combinación de las clases de luz luminosa: v. bajo \*Luz/Combinaciones...
+- Ocultamiento de la luz: v. \*Factor de invisibilidad
+- Superficie de condensación: 40 A. 64; 232 A. 419; 241; 243
+- Condensaciones de la luz, los colores como: 151 (Vermeer)
+- Acristalamiento de ventanas: v. \*Ventanas/Cerramientos de ventanas
+  - de cuadros: 261/262, 264
+- Relación color/luz: v. \*Luz y color
+- Modo de comportamiento del observador: 237; 238; 239/240; 258
+  - \*Reajuste del espectador, interior
+  - \*Cambio en el acto de atención
+- Velamiento de la luz supramundana (v. t. \*Factor de invisibilidad): 180/181
+- Fusión de clases de luz: v. \*Fundición, \*Luz/Combinaciones de las clases de luz y de luz luminosa
+- Desajuste (cromático) del ojo: v. \*Reajuste
+- Colores de la representación: 232; 241
+- Muros, autoluminosos (ventanales de catedral): 38 A. 62; 40 A. 64
+- Fondo mural, claro (museos): 109; 262-265
+- Transformaciones de los modos de aparición de los colores: v. bajo \*Color/Modos de aparición
+- Pintura mural y de bóveda: 31-32 (románica); 34-35 (Asís); 37 A. 59 (Edad Media); 74-79 (Edad Media); 88-91 (ss. XIV/XV); 128 (T. Gaddi); 161-166 passim (s. XVIII); 259 (Asís); 260 (Edad Media)
+- Agua, \*nobilitas del: 66
+- Cambio en el acto de atención: 238 y A. 426; 250 A. 434; 258, 259
+  - \*Reajuste, interior (del espectador)
+  - \*Modo de comportamiento durante la observación
+- Blanco: v. bajo \*Color/Colores individuales
+- Extrañamiento del mundo y orientación hacia el mundo (colores): 29 y A. 46; 31; 42; 50; 95; 98; 101; 135; 150; 206
+- Representaciones profanas (luz de la imagen): 163
+- Luz mundana: 167; 178-181
+- Luz mostradora: 11; 14 (formación del concepto); 84 y A. 179 (concepto de Leonardo); 109; 132; 137, 142 (Caravaggio); 144 (seguidores de Caravaggio); 148 (G. de la Tour); 153; 165/166 (s. XVIII, Tiepolo); 168; 176; 181/182, 183 (cuestión del sentido); 261
+- Perspectiva central y luz de la imagen: 16; 114 (Alberti)
+- Conexión luz luminosa (fuente de luz) y luz de la imagen: v. bajo \*Fuente de luz
+- Color superficial doble: v. \*Color/Modos de aparición
+- Medio intermedio: 86 A. 187; 236-238; 241; 258
+
+
