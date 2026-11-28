@@ -31,5 +31,3 @@
 - Fig. d) (S. 228). Pentágono de mezcla de colores con eje de grises, según Frieling (redibujo).
 - Fig. e) y f) (S. 230). Figuras para ilustrar las cualidades negro, blanco, gris (según Bernays).
 - Fig. g) (S. 230). Figura para ilustrar la posición del marrón entre lo cromático y lo acromático (Schöne).
-
-

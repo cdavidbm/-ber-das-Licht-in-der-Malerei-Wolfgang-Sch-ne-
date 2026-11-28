@@ -9,4 +9,3 @@ El apéndice está elaborado de segunda mano. Ello está en la naturaleza de la 
 Navidad de 1953, Timmendorferstrand
 
 SCH.
-

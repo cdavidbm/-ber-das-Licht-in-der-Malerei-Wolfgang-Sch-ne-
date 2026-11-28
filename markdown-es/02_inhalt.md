@@ -79,4 +79,3 @@
     - II. Los artistas y sus obras — 283
   - Índice de conceptos y materias — 288
   - Índice de láminas y figuras — 303
-

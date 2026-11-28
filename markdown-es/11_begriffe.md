@@ -928,5 +928,3 @@ Luz y tinieblas: v. \*Dualismo luz/tinieblas, \*Oscuridad
 - Conexión luz luminosa (fuente de luz) y luz de la imagen: v. bajo \*Fuente de luz
 - Color superficial doble: v. \*Color/Modos de aparición
 - Medio intermedio: 86 A. 187; 236-238; 241; 258
-
-

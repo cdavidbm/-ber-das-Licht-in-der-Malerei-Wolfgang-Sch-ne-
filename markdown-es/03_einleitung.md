@@ -91,16 +91,6 @@ En la bibliografía he encontrado solo muy poco sobre la luz de la imagen. Si ya
 
 ## Notas
 
-    > Y hondo y más hondo penetró a través del resplandor
-    > de la alta luz, que en sí misma es verdadera.
-    >
-    > Desde entonces mi visión fue de más alto rango
-    > que la palabra humana, que flaquea ante tal contemplación,
-    > así como la memoria ante tal desbordamiento.» (Gildemeister)
-
-
-[^16a]: El pequeño libro de Heinz Graef «Wunder des Lichts» (Friburgo de Brisgovia, 1953), que solo llego a conocer durante la impresión, tiene ciertamente por objeto la luz misma, en sentido propio, pero apenas avanza hacia análisis más profundos.
-
 [^1]: > «Pues mi rostro se hizo de pronto claro y luminoso,
     > y hondo y más hondo penetraba en el resplandor
     > de la alta luz que es verdad en sí misma.
@@ -108,20 +98,39 @@ En la bibliografía he encontrado solo muy poco sobre la luz de la imagen. Si ya
     > De allí en adelante fue mi ver de rango más alto
     > que la palabra humana, que a tal ver no alcanza,
     > como la memoria tampoco a tal exceso.» (Gildemeister)
+
 [^2]: Goethes Farbenlehre, edición de Insel-Verlag, Leipzig s. f., S. 647 (bajo: «Aphorismen»).
+
 [^3]: «Si una escultura recibe la luz desde abajo, entonces se verá como algo informe y desconcertante. Esto no ocurre en la pintura, ella lleva consigo todo lo que le pertenece.»
+
 [^4]: Ortega y Gasset: Um einen Goethe von innen bittend (1932). Traducido del español por Helene Weyl. Stuttgart 1949, S. 49.
+
 [^5]: Con «Edad Moderna» se designa en este trabajo la época desde el Renacimiento hasta el final del Barroco.
+
 [^6]: Sobre el concepto de plano óptico, véanse los pasajes indicados en el índice.
+
 [^7]: Ernst Strauß: Untersuchungen zum Kolorit in der spätgotischen deutschen Malerei (ca. 1460 — ca. 1510) an Beispielen der schwäbischen, fränkischen und bayerischen Schule. Tesis doctoral Múnich 1927, Múnich 1928, S. 16-17.
+
 [^8]: Georg Simmel: Rembrandt, ein kunstphilosophischer Versuch. 2.ª ed. Leipzig 1919, S. 182.
+
 [^9]: Erich von der Bercken: Untersuchungen zur Geschichte der Farbengebung in der venezianischen Malerei. Tesis doctoral Friburgo 1912, Parchim 1914, S. 180-181.
+
 [^10]: Harry Mänz: Die Farbgebung in der italienischen Malerei des Protobarock und Manierismus. Versuch einer Stiluntersuchung. Tesis doctoral, Múnich 1933, Berlín 1934. Los pasajes citados en S. 18, 16, 12. (Cf. mis notas 378 y 386.) — Este trabajo, que lamentablemente no llegó a mi conocimiento sino inmediatamente antes de la conclusión de mi manuscrito, merece una mención especial, tanto más cuanto que parece haber permanecido bastante desconocido (solo Roosen-Runge y Adalbert Klein lo citan en sus bibliografías). Debe contarse entre las poquísimas investigaciones verdaderamente fructíferas en el ámbito del color de la imagen y de la luz de la imagen, y llega a resultados que superan de un solo golpe la investigación anterior al respecto en el campo de la pintura italiana. Para casi todos los pintores italianos importantes de los siglos XV y XVI contiene análisis profundos y convincentes de los fenómenos de la luz y del color (entre otros, para Baroccio, Fra Bartolomeo, Botticelli, Bronzino, Correggio, Ghirlandajo, Giorgione, Leonardo, Mantegna, Michelangelo, Parmiggianino, Perugino, Piero della Francesca, Pontormo, Raphael, Rosso, del Sarto, Tintoretto, Tizian, Veronese) y, en un apéndice, aborda además con similar detenimiento la pintura alemana de la época de Dürer (Dürer, Grünewald, Altdorfer). Lo que allí se dice de modo introductorio y fundamental sobre el color como medio artístico, y luego en particular, p. ej., sobre las Estancias de Raphael, la bóveda Sixtina de Michelangelo, el Altar de Isenheim de Grünewald y otras cosas más, supera ampliamente en importancia todo cuanto conozco por lo demás; no tengo en absoluto noticia de que, p. ej., el color de la imagen de Michelangelo haya sido tomado alguna vez tan en serio por la investigación como creación cromática como sucede aquí. Lamentablemente, la abundancia de observaciones, extraídas de un conocimiento inusualmente amplio y penetrante (Mänz ha visto manifiestamente por sí mismo la mayor parte de cuanto puede verse en Europa y mantiene siempre a la vista la totalidad de la pintura europea), se presenta en un texto que dentro de cada uno de los veinte capítulos no emplea un solo recurso de articulación (todo el texto discurre sin párrafos, sin espaciado tipográfico alguno ni nada semejante, sin notas) y que lamentablemente tampoco se hace accesible mediante un índice, lo que vuelve muy difícil de leer este extenso trabajo. Sin embargo, quien se ocupe del color y de la luz en la pintura no debe arredrarse ante su cuidadosa lectura. — Harry Mänz estudió historia del arte con Pinder y se formó al mismo tiempo como escenógrafo con Preetorius. Como tal ejerció también luego su actividad. Cayó en la guerra.
+
 [^11]: v. en la secc. XXX, S. 204 ff., y antes el final de la secc. VII, S. 27 f.
+
 [^12]: Muy claramente lo ha puesto de relieve la exégesis de Siebenhüner sobre Alberti (Herbert Siebenhüner: Über den Kolorismus der Frührenaissance, vornehmlich dargestellt an dem «trattato della pittura» des L.B. Alberti und einem Werke des Piero della Francesca. Tesis doctoral, Leipzig 1935, Schramberg 1935, S. 11-37).
+
 [^13]: De qué modo el color, en cuanto medio artístico, se distingue fundamentalmente de los medios artísticos del llamado lenguaje de las formas lo ha expuesto de manera especialmente acertada Harry Mänz en su trabajo ya mencionado (véase Anm. 10), en el primer apartado sobre «Die Wirkungsweise des künstlerischen Materials»: «El color y la luz, que en su efecto artístico no son en modo alguno una misma cosa, como lo enseña una y otra vez la historia de la intuición y de la creación figurativa humanas, pertenecen sin embargo estrechamente el uno a la otra tanto en la naturaleza como en la creación del espíritu humano, en la obra de arte ... Originariamente y en su posición frente a otros elementos configuradores como el espacio y la masa, parecen estar emparentados entre sí. La luz es más o menos coloreada, el color es más o menos portador de luz; el hombre recibe el color a través de la luz y configura la luz en color. Pero la luz es para él una fuerza de la naturaleza, y con ello reside al mismo tiempo algo así como una energía vital en el color» ... (S. 5). Tras unas palabras sobre la Edad Media, en la que la luz y el color, a partir de su oposición a la materia, habrían sido convertidos en digno portador de la esencia divina, pasa luego Mänz a hablar de la «oposición fundamental del color a la sustancia de la forma» y expone al respecto: «La sustancia de la forma para la escultura y la arquitectura, por ejemplo, la masa, yace inanimada en cantidades y experimenta una animación solo en la conformación, pero también aquí esencialmente con medios extensivos, es decir, extensión en el espacio. El color, en cambio, es ya en cuanto elemento de naturaleza dinámica, su modo de operar es intensivo, e incluso puede incrementarse en fuerza en el grado en que disminuye su cualidad: una mancha de color rojo en un campo negro puede intensificarse con la creciente contracción del tamaño de la superficie, es decir, volverse más luminosa y activa mediante la agudización del contraste de borde. Esta capacidad del color de irradiar o de resplandecer, de avanzar hacia adelante o de retraerse, constituye su energía interior, que lo separa por principio del modo de operar puramente existencial y extensivo de la sustancia de la forma. Decide aquí, cuando el artista recurre a este elemento, en mayor medida el Quale que el Quantum. Con ello, este Quale pasa a actuar en el Quantum, en la medida en que su efecto se realiza en el espacio tridimensional como avance o retroceso del color, pero de manera inmediata y, con ello, perpendicular al plano de la imagen, mientras que la forma aspira al símil del escorzo, es decir, a un efecto mediato, para actuar en la misma dimensión, o bien se realiza como imagen de movimiento en sentido ornamental u orgánico en la superficie de la imagen. La forma proyecta el espacio sobre la superficie mediante la perspectiva lineal, aérea y lumínica; su efecto espacial tiene en mayor medida el carácter de un símil que la dinámica del color que conquista inmediatamente el espacio en virtud de la capacidad de irradiación de su contenido de luz y de la intensidad de su cualidad. El color salta por encima de los límites de su extensión efectiva. Así, a la obra humana en la imagen le queda siempre una parte de inmediata potencia de la naturaleza. Él conduce directamente una corriente elemental de energía de la naturaleza hacia el sistema de su obra espiritual ... Algo más: la luz y el color pertenecen precisamente a un mundo en el que el hombre no es el centro, sino solo una parte condicionada y receptora. Con la plasticidad de la masa y del cuerpo espacial puede identificarse el hombre hasta cierto grado ... Pero la fuente de la luz y del color se halla enteramente fuera de su cuerpo» (S. 56).
+
 [^14]: Christian Töwe: Die Formen der entwickelnden Kunstgeschichtsschreibung, zugleich ein Beitrag zur Deutung des Entwicklungsbegriffs. Berlín 1939, S. 108-111 (sobre el concepto de voluntad artística); S.7 Anm. 2 (distinción entre, por un lado, acontecer = historia y, por otro, escritura de la historia = historiografía); S. 60 Anm. 3 y S. 146-154 (sobre los límites del concepto de desarrollo en la historiografía del arte).
+
 [^15]: Kurt Bauch: Die Kunstgeschichte und die heutige Philosophie (en: Martin Heideggers Einfluß auf die Wissenschaften, Berna 1949, S. 88-93), S. 89: La investigación trabaja «precisamente en aquello que el arte es, y la investigación de todas las conexiones históricas no acontece por sí misma, sino, a la inversa, para conocerlas de tal modo que aquello que es arte en la historia, purificado y liberado de ellas, salga a la luz, que, así pues, de lo pasado y perecedero emerja aquello que en ello todavía es algo para nosotros hoy, lo no pasado e imperecedero, a saber, el arte. Tácitamente subyace algo de ello a toda investigación, aun cuando esto rara vez se reconozca: esta hace presente el arte».
+
 [^16]: De: Materialien zur Geschichte der Farbenlehre, tercera parte «Zwischenzeit», secc. 11.
+
+[^16a]: El pequeño libro de Heinz Graef «Wunder des Lichts» (Friburgo de Brisgovia, 1953), que solo llego a conocer durante la impresión, tiene ciertamente por objeto la luz misma, en sentido propio, pero apenas avanza hacia análisis más profundos.
+
 [^17]: Adalbert Klein: Farbe in der Malerei. Tesis doctoral, Bonn 1940, 2.ª ed., Wurzburgo 1944, S.23.
+
 [^18]: Carta a su hermano Daniel del 7 de noviembre de 1802 (Ph. Otto Runge: Hinterlassene Schriften, I, Hamburgo 1840, S. 17).

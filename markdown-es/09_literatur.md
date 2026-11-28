@@ -333,4 +333,3 @@ c) 143 u. A. 297 = página 143 (texto) y nota 297 ibídem.
 - Wulff, Oskar: Tizians Kolorit in seiner Entfaltung und Nachwirkung. Zeitschrift für Ästhetik und allgemeine Kunstwissenschaft, XXXI, 1937, S. 117-142, 225-243. — 118 A. 257; 137 A. 290
 - Zinn, Ernst: — 173 A. 335; 183 A. 351
 - Zola, Emile: Mes haines, sección «Proudhon et Courbet». En: Œuvres complètes, volumen «Mes haines». París s. f. (1928). — 198 y A. 369
-

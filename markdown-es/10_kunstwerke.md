@@ -536,5 +536,3 @@ c) 143 y A. 297 = página 143 (texto) y nota 297 ibídem.
 - Zurbaran: 141; 145
   - Elección del papa por san Buenaventura, Dresde: 153
   - El apóstol san Lucas ante el Crucificado, Madrid: 153
-
-
